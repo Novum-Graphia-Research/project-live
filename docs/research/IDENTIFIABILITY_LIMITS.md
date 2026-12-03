@@ -1,0 +1,2 @@
+# Identifiability limits
+2026-12-03. DOI10.1098/rsif.2019.0043 and DOI10.1093/bioinformatics/btac755 show model-conditional limits to inferring hidden quantities even when measured outputs fit. Human contextual evidence may help distinguish hypotheses, but testimony is fallible and cannot guarantee identification. Candidate offline incident reconstruction with observationally equivalent explanations, independent contextual evidence and abstention, measure calibration and false attribution. No claim specific clinical risk. No personal data.
