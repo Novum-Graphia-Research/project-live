@@ -49,6 +49,7 @@ Planned empirical work is distinguished from completed work throughout the
 | [Research programme](docs/research/RESEARCH_PROGRAMME.md) | [Research records and open questions](docs/research/README.md) |
 | [Surfer OS direction](docs/SURFER_OS.md) | [Engineering overview and setup](docs/engineering/README.md), [full blueprint](PROJECT_BLUEPRINT.md), [system architecture](docs/architecture/SYSTEM.md) |
 | [Requirements and evidence](docs/requirements/LEDGER.md) | [Validation record](docs/assurance/WP_REFACTOR_VALIDATION.md), [decisions](docs/decisions/README.md), [backlog](docs/BACKLOG.md) |
+| [Funding watch](docs/funding/README.md) | Shared opportunities, eligibility, deadline calendar, update feed and source-review status |
 
 ## Participate
 
