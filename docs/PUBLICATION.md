@@ -69,6 +69,15 @@ this check because they require a separate publication review. Existing public
 bibliographic names are not treated as private by default. Reserved example email
 domains and GitHub noreply addresses are permitted.
 
+Commit-message checks also recognize the exact, complete Dependabot sign-off
+line containing its public GitHub support identity. This exception applies only
+to that line in commit messages, including the commit-msg hook. It does not
+exempt a bot's PR, commit diff, file content, other GitHub addresses or surrounding
+message text. Every intermediate commit and all other tripwires are still checked.
+The line is not proof of bot authorship or authorization. This narrowly scoped
+exception fixes false positives observed in dependency PRs #35–37; it introduces
+no allowlist of private details and grants no workflow permission.
+
 These are deliberately limited heuristics, not an anonymizer, a complete secret
 scanner or proof of consent. They can miss private material and flag legitimate
 public material. Resolve a finding by preparing a safe public version; do not
