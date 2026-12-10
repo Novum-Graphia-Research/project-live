@@ -28,3 +28,9 @@ The coordinator confirms scope and severity, limits access to people needed for 
 - No signing, publishing or deployment credentials are needed for current synthetic CI. Future releases need separately authorized, least-privilege credentials, protected environments, reproducible artifacts, provenance and recovery/rotation procedures.
 
 See the dated [measured baseline and exact administrator actions](docs/security/BASELINE.md), [governance](GOVERNANCE.md), and [contributor workflow](CONTRIBUTING.md). These documents and AGENTS.md are expected behaviour, not enforced security boundaries or a security certification.
+
+## Publication and personal information
+
+The [publication policy](docs/PUBLICATION.md) covers private correspondence,
+contact details, identifiable narratives, local checks and exposure handling.
+Public professional information does not authorize publication of private exchanges.
