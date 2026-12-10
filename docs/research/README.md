@@ -15,6 +15,7 @@ beneficial, difficult and uneventful transitions.
 | Reading | Purpose and status |
 | --- | --- |
 | [Research programme](RESEARCH_PROGRAMME.md) | Our questions, current investigations, work to date and next steps. |
+| [DT-Report reach map](DT_REPORT_REACH.md) | Public evidence of journal, association, community and industry circulation; country coverage and limits. |
 | [Diabetes study concept](https://github.com/thebookoftheway3/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/HUMAN_AUTOMATION_COADAPTATION.md) | Candidate survey and longitudinal design. Archived exploratory work from closed, unmerged [PR #22](https://github.com/thebookoftheway3/project-live/pull/22). |
 | [Technology-mediated learning](https://github.com/thebookoftheway3/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/TECHNOLOGY_MEDIATED_LEARNING.md) | Learning opportunities, feature histories and transfer; same archived research snapshot. |
 | [Relational capability programme](https://github.com/thebookoftheway3/project-live/blob/c40e261f20b3c3ddf179aa0cea28639bd8dc4387/docs/research/RELATIONAL_CAPABILITY/README.md) | Broader formal questions and proposed research work packages; unmerged proposal in [PR #27](https://github.com/thebookoftheway3/project-live/pull/27). |
