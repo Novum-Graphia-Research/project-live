@@ -1,26 +1,26 @@
 # Human adaptation and capability continuity
 
-**Research entry point · 10 December 2026.** Supports [R00 and R04](../requirements/LEDGER.md).
+**Project LIVE research records · 10 December 2026.** Supports [R00 and R04](../requirements/LEDGER.md).
 
 How do people and diabetes technologies develop effective ways of working together,
 and what happens to those capabilities when the technology changes?
 
-This research includes learning, attention, valued activities, recovery and
-continuity. It considers beneficial, difficult and uneventful transitions. A
-research partner can contribute without reviewing or adopting Surfer OS.
+Project LIVE is investigating this question through literature research, conceptual
+development, formal examples and empirical study design. Our programme includes
+learning, attention, valued activities, recovery and continuity. It considers
+beneficial, difficult and uneventful transitions.
 
 ## Suggested reading order
 
 | Reading | Purpose and status |
 | --- | --- |
-| [Collaboration brief](COLLABORATION_BRIEF.md) | A short synthesis and a proposed first study for discussion. |
+| [Research programme](RESEARCH_PROGRAMME.md) | Our questions, current investigations, work to date and next steps. |
 | [Diabetes study concept](https://github.com/thebookoftheway3/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/HUMAN_AUTOMATION_COADAPTATION.md) | Candidate survey and longitudinal design. Archived exploratory work from closed, unmerged [PR #22](https://github.com/thebookoftheway3/project-live/pull/22). |
 | [Technology-mediated learning](https://github.com/thebookoftheway3/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/TECHNOLOGY_MEDIATED_LEARNING.md) | Learning opportunities, feature histories and transfer; same archived research snapshot. |
 | [Relational capability programme](https://github.com/thebookoftheway3/project-live/blob/c40e261f20b3c3ddf179aa0cea28639bd8dc4387/docs/research/RELATIONAL_CAPABILITY/README.md) | Broader formal questions and proposed research work packages; unmerged proposal in [PR #27](https://github.com/thebookoftheway3/project-live/pull/27). |
 
-Read the brief first. The remaining documents are optional depth, not prerequisites
-for a first conversation. Links pin the reviewed snapshots; PRs show subsequent
-discussion and current status.
+Read the programme first, then follow the questions that interest you. Links pin
+specific research snapshots; PRs show subsequent discussion and current status.
 
 ## Focused technical and institutional questions
 
@@ -36,13 +36,17 @@ These are exploratory records, with differing levels of source access and review
 They are leads for critical assessment, not an audited systematic review. Formal
 examples illustrate assumptions; they do not establish clinical mechanisms.
 
-## What exists and what remains
+## Work to date and next steps
 
-Existing work includes research questions, competing hypotheses, literature leads,
-candidate survey items, longitudinal design options and illustrative mathematical
-examples. Instrument validation, an agreed protocol, partner roles, a costed budget
-and funding applications remain to be developed. No collaboration, survey inclusion
-or funded study is asserted here.
+We have formulated research questions and competing hypotheses, investigated
+literature across domains, developed illustrative mathematical examples, and drafted
+candidate survey items and longitudinal designs. The next work is to audit and
+extend the evidence, challenge the models and refine measurements. The empirical
+phase requires instrument development, a specified protocol, resources and the
+appropriate approvals; participant data have not been collected in this programme.
+
+Project LIVE drives this research programme. Collaboration can extend its expertise,
+reach and empirical capacity. The research continues as we develop those opportunities.
 
 The engineering [WP1–WP4 verification plan](../GRANT_VERIFICATION_PLAN.md) evaluates
 different deliverables. Its targets are not endpoints or achieved results for this

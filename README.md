@@ -1,19 +1,40 @@
-# Project LIVE — Surfer OS research
+# Project LIVE
 
 **Open-source research for people with diabetes. North star: how much human life does the system give back?**
+
+Project LIVE investigates how people and technology develop capabilities together:
+what people learn to understand and do, how much attention this requires, and what
+happens when the technology changes. We develop the research questions, examine
+existing evidence, construct models and counterexamples, and design ways to study
+these relationships over time.
+
+Our work connects research on human–technology capability with **Surfer OS**, our
+engineering programme for context-aware systems. This repository records the
+questions we are pursuing, work already done, unresolved problems and next steps.
+
+## Questions we are investigating
+
+- How do practical knowledge and coordination develop during ordinary technology use?
+- Which capabilities transfer to a changed configuration, and which depend on its
+  information, feedback or protective functions?
+- How can outcomes, attention costs, agency and recovery change independently?
+- How can systems preserve and extend what people can do while returning attention
+  to the rest of their lives?
+
+Start with the [research programme](docs/research/RESEARCH_PROGRAMME.md) for the
+current investigations and next steps, or follow the work packages for engineering.
 
 ## Choose a starting point
 
 | Your interest | Start here |
 | --- | --- |
-| Human adaptation, attention and continuity across technology changes | [Research overview](docs/research/README.md) and [short collaboration brief](docs/research/COLLABORATION_BRIEF.md) |
+| Human adaptation, attention and continuity across technology changes | [Research programme](docs/research/RESEARCH_PROGRAMME.md) and [research records](docs/research/README.md) |
 | Surfer OS software, hardware and synthetic experiments | Work packages below and [product direction](docs/SURFER_OS.md) |
 | Evidence, implementation status and verification | [Requirements ledger](docs/requirements/LEDGER.md) and [validation record](docs/assurance/WP_REFACTOR_VALIDATION.md) |
 
-The human–technology research asks how capabilities develop and transfer across
-configurations. Its findings should remain useful regardless of whether a person
-uses a Project LIVE product. The overview identifies exploratory proposals and
-archived research separately from the engineering baseline.
+Research findings should remain useful regardless of whether a person uses a
+Project LIVE product. The research records identify exploratory work and its
+evidence status separately from the engineering baseline.
 
 ## Surfer OS engineering
 
