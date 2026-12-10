@@ -3,8 +3,8 @@
   <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
   <title>Project LIVE funding updates</title>
   <updated>2026-12-10T12:00:00Z</updated>
-  <link href="https://raw.githubusercontent.com/thebookoftheway3/project-live/main/docs/funding/updates.atom" rel="self" />
-  <link href="https://github.com/thebookoftheway3/project-live/tree/main/docs/funding" />
+  <link href="https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom" rel="self" />
+  <link href="https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding" />
   <author>
     <name>Project LIVE contributors</name>
   </author>

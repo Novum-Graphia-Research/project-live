@@ -14,6 +14,8 @@ PRIVATE_PATH = re.compile(
     r"(?:^|/)(?:correspondence|patient-records|private-drafts)(?:/|$)|\.(?:eml|msg|mbox|vcf)$", re.I
 )
 EXAMPLE_DOMAINS = {"example.com", "example.org", "example.net"}
+# Public service identity, matched only as a complete commit-message line.
+DEPENDABOT_SIGNOFF = re.compile(r"(?m)^Signed-off-by: dependabot\[bot\] <support@github\.com>$")
 
 
 def findings(text):
@@ -30,6 +32,11 @@ def findings(text):
     if PRIVATE_KEY.search(text):
         found.add("private key")
     return sorted(found)
+
+
+def commit_message_findings(text):
+    """Permit the exact public bot sign-off; scan all remaining message text."""
+    return findings(DEPENDABOT_SIGNOFF.sub("", text))
 
 
 def git(*args):
@@ -77,7 +84,7 @@ def check_range(base, head):
         sha = commit.decode()
         label = f"commit {index}"
         message = git("show", "-s", "--format=%B", sha).decode("utf-8", errors="replace")
-        problems.extend(f"{label} message: {rule}" for rule in findings(message))
+        problems.extend(f"{label} message: {rule}" for rule in commit_message_findings(message))
         parents = git("show", "-s", "--format=%P", sha).split()
         # Every parent matters: a merge can introduce material on either side.
         for parent in parents:
@@ -102,7 +109,9 @@ def main():
             problems = check_range(*args.range)
         else:
             with open(args.message_file, encoding="utf-8") as source:
-                problems = [f"commit message: {rule}" for rule in findings(source.read())]
+                problems = [
+                    f"commit message: {rule}" for rule in commit_message_findings(source.read())
+                ]
     except (OSError, UnicodeError, subprocess.CalledProcessError):
         print("Publication check could not complete; stop and inspect locally.", file=sys.stderr)
         return 2

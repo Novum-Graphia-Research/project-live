@@ -4,7 +4,8 @@
 
 The project direction is public open-source research for people with diabetes. Revision 2 is the governing specification. Original source documents and the earlier private bootstrap are preserved separately; the public repository begins with a clean history without participant device details.
 
-- Public project address: `thebookoftheway3/project-live`.
+- Public project address at this snapshot: `thebookoftheway3/project-live`.
+  Current home: [`Novum-Graphia-Research/project-live`](https://github.com/Novum-Graphia-Research/project-live).
 - Public upstream forks: `thebookoftheway3/LoopWorkspace` and `thebookoftheway3/Loop`.
 - Loop forks have unchanged `research/project-live` branches at the pinned research baseline. Their GitHub Actions remain disabled; no signing or deployment credentials were added.
 - LoopWorkspace `v3.14.9`: `548b33245198eaae165c094c9c68fe333cb69c05`.
@@ -15,7 +16,7 @@ The project direction is public open-source research for people with diabetes. R
 
 - Seven baseline unit tests passed locally on Python 3.12.14.
 - Synthetic replay produced six records, all with pump authorization denied.
-- Public root commit `99199a173fddb2b84fd9e25833c538a9d12eec63` passed CI on Python 3.11 and 3.12: https://github.com/thebookoftheway3/project-live/actions/runs/40099087438 .
+- Public root commit `99199a173fddb2b84fd9e25833c538a9d12eec63` passed CI on Python 3.11 and 3.12: https://github.com/Novum-Graphia-Research/project-live/actions/runs/40099087438 .
 - Xcode 26.4.1 (17E202) and Swift 6.3.1 were detected. A successful simulator build is still pending.
 - Python 3.11 or later is required. Contributors should select an appropriate runtime rather than assuming the system Python meets the requirement.
 

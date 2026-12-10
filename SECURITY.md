@@ -4,7 +4,7 @@ Project LIVE is experimental, strictly non-actuating shadow research. It is not 
 
 ## Reporting a vulnerability
 
-Prefer GitHub's **Report a vulnerability** option in [Security advisories](https://github.com/thebookoftheway3/project-live/security/advisories) when available and suitable. **Private vulnerability reporting was verified disabled on 24 October 2026.** Creating this file does not enable it. See the [administrator checklist](docs/security/BASELINE.md#administrator-action-checklist).
+Prefer GitHub's **Report a vulnerability** option in [Security advisories](https://github.com/Novum-Graphia-Research/project-live/security/advisories) when available and suitable. **Private vulnerability reporting was verified disabled on 24 October 2026.** Creating this file does not enable it. See the [administrator checklist](docs/security/BASELINE.md#administrator-action-checklist).
 
 Until a working private channel is available, open an issue containing only a request for a private security-reporting channel and mention `@thebookoftheway3`. Do not include vulnerability details, exploit code, health information, secrets or affected people's identities. Wait for the maintainer to establish a private channel before sending sensitive material. No private email address is designated. This fallback has an availability limitation; it is not confidential disclosure. GitHub documents the distinction between a policy file and [private reporting](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately).
 

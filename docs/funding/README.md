@@ -16,17 +16,18 @@ calls. This is a shared discovery resource, not a budget or application pipeline
 
 | Need | Follow |
 | --- | --- |
-| Deadline and opening reminders | Subscribe by URL to the [funding calendar](https://raw.githubusercontent.com/thebookoftheway3/project-live/main/docs/funding/calendar.ics) in a calendar application. A downloaded import is only a snapshot. |
-| New calls and changed records | Add the [Atom feed](https://raw.githubusercontent.com/thebookoftheway3/project-live/main/docs/funding/updates.atom) to a feed reader. New revisions have new entry identifiers. |
-| Propose a missing call or correction | Use the [funding opportunity issue form](https://github.com/thebookoftheway3/project-live/issues/new?template=funding_opportunity.yml). Cite the official announcement. |
-| Inspect maintenance health | Check [Funding watch workflow runs](https://github.com/thebookoftheway3/project-live/actions/workflows/funding-watch.yml) and the verification dates in the register. A stale-source failure means review is needed. |
+| Deadline and opening reminders | Subscribe by URL to the [funding calendar](https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/calendar.ics) in a calendar application. A downloaded import is only a snapshot. |
+| New calls and changed records | Add the [Atom feed](https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom) to a feed reader. New revisions have new entry identifiers. |
+| Propose a missing call or correction | Use the [funding opportunity issue form](https://github.com/Novum-Graphia-Research/project-live/issues/new?template=funding_opportunity.yml). Cite the official announcement. |
+| Inspect maintenance health | Check [Funding watch workflow runs](https://github.com/Novum-Graphia-Research/project-live/actions/workflows/funding-watch.yml) and the verification dates in the register. A stale-source failure means review is needed. |
 
-**Activation:** the links above target `main`. While this change is a draft PR,
-the files can be reviewed on the branch, but the main-branch subscriptions and
-scheduled workflow are not active yet. After merge, check both subscription URLs
-and a workflow run. Record successful calendar/feed client checks before claiming
-delivery has been validated. No hosted website, mailing list or subscriber
-database is required.
+**Operational status — 10 December 2026:** the registry, generated subscriptions
+and scheduled workflow are present on `main`. A [manual post-transfer run](https://github.com/Novum-Graphia-Research/project-live/actions/runs/48653095492)
+passed generated-file and source-age checks at `e11ca5ee`. Both raw subscription
+URLs were retrieved at the new location. This verifies publication and an actual
+workflow execution, not future schedule delivery or current funder availability.
+Calendar/feed client refresh and notifications remain untested. No hosted website,
+mailing list or subscriber database is required.
 
 Calendar events include reminders 60, 30, 14, 7 and 1 day before a deadline.
 Calendar clients may ignore imported alarms or refresh slowly: configure local
@@ -91,6 +92,12 @@ Git history preserves prior revisions; the Atom feed shows the current revision
 of each record, so readers should not treat it as a complete historical archive.
 
 ## Continuity and limits
+
+The repository moved to **Novum-Graphia-Research** on 10 December 2026. Use the
+calendar and Atom URLs above for new subscriptions and update existing
+subscriptions to these addresses. Calendar event UIDs, sequence values and Atom
+entry IDs are preserved by this move; no funding deadline or source-verification
+date changes as part of the migration.
 
 The initial register has eight dated calls plus rolling leads and international
 watchlist sources. It is not a complete worldwide grants database. Directory
