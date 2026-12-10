@@ -2,6 +2,14 @@
 
 Project LIVE exists to return human life, attention and capability through better systems. It creates reusable knowledge and software for humanity, beginning with diabetes. No contributor, company, model, maintainer or existing architecture is immune to correction.
 
+## Programme and company
+
+Project LIVE is developed by **Novum Graphia Research AB**. The company affiliation
+does not change existing contributor rights or imply independent governance.
+A [company GitHub organization and repository transition](docs/governance/ORGANIZATION_OPTIONS.md)
+is proposed; repository ownership and permissions remain as recorded below until
+the transfer is executed and verified.
+
 ## Current authority and roles
 
 This is initially a maintainer-led project. The repository is owned by the personal GitHub account **[@thebookoftheway3](https://github.com/thebookoftheway3)**, the sole verified administrator and current maintainer. That account currently handles security coordination and release decisions as well. No committee, additional maintainer or independent security team is established. See the dated [security baseline](docs/security/BASELINE.md) for verified access and enforcement.
