@@ -207,4 +207,32 @@ Next: Triage individual calls. Do not mistake award start dates for submission d
 Verified: 2026-12-10. Check the official call before relying on this record.
 https://professional.diabetes.org/research-grants/current-funding-opportunities</content>
   </entry>
+  <entry>
+    <id>urn:uuid:306db41a-c191-538c-8735-8ce0c30964d7</id>
+    <title>European Innovation Council programme watch</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en" />
+    <content type="text">Initial programme watch; no assumption that a particular maturity stage fits Project LIVE.
+
+Deadline: unknown (unknown). Programme directory; individual cutoffs and preliminary stages require separate records.
+Who: Pathfinder, Transition and Accelerator have different maturity, consortium and prior-result requirements. Check each scheme rather than treating EIC as one grant.
+Where: EU and eligible associated countries; scheme-specific rules
+Next: Triage the adopted 2027 work programme and live portal; distinguish short proposal, stage one, full proposal and batching dates.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:536f76cc-110b-554b-b2c3-721b87f7eaee</id>
+    <title>Horizon Europe Cluster 1 Health topic watch</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-1-health_en" />
+    <content type="text">Initial topic-discovery watch; no specific topic fit or deadline asserted.
+
+Deadline: unknown (unknown). Work programme and topic directory, not a single call deadline.
+Who: Topic and action-specific research consortia. Inspect expected outcomes, eligible participants and required expertise before assessing fit.
+Where: EU and eligible associated countries; topic-specific participation rules
+Next: Search the 2026-27 work programme and Funding and Tenders portal for suitable health-technology, self-management and care-system topics; register all submission stages.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-1-health_en</content>
+  </entry>
 </feed>

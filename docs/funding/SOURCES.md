@@ -8,6 +8,8 @@ date without verifying it with the funder.
 | Geography / audience | Official source | What to check |
 | --- | --- | --- |
 | European open technology | [NLnet applications and theme funds](https://nlnet.nl/propose/) | Current theme, open licences, European dimension, human-authorship policy and exact cutoff. |
+| European research and innovation | [EIC 2027 programmes](https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en) | Pathfinder, Transition and Accelerator differ in maturity, prior results and applicant composition; check each application stage. |
+| European health research | [Horizon Europe Cluster 1 Health](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-1-health_en) | Discover suitable topics in the work programme, then verify every deadline and consortium condition in the Funding and Tenders portal. |
 | Sweden — companies and consortia | [Vinnova calls](https://www.vinnova.se/sok-finansiering/) | New calls, applicant age/entity restrictions, national establishment, consortium composition and opening dates. |
 | International SME R&D | [Eurostars Swedish national rules](https://www.vinnova.se/eurostars/) and the international link from each call | Central deadline plus every partner country's requirements; national eligibility cannot be inferred from consortium eligibility. |
 | European diabetes research | [EFSD programmes](https://www.europeandiabetesfoundation.org/programmes/) and [general regulations](https://www.europeandiabetesfoundation.org/help-and-resources/general-regulations/) | Non-profit hosts, investigator conditions, industry involvement and career-specific calls. |

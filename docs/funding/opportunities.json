@@ -254,6 +254,42 @@
       "updated_at": "2026-12-10T12:00:00Z",
       "revision": 1,
       "change": "Initial international community watchlist."
+    },
+    {
+      "id": "eic-programmes-watch",
+      "title": "European Innovation Council programme watch",
+      "track": "Research and company innovation",
+      "geography": "EU and eligible associated countries; scheme-specific rules",
+      "eligibility": "Pathfinder, Transition and Accelerator have different maturity, consortium and prior-result requirements. Check each scheme rather than treating EIC as one grant.",
+      "deadline": null,
+      "deadline_status": "unknown",
+      "time_basis": "Programme directory; individual cutoffs and preliminary stages require separate records",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": ["https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en"],
+      "next_action": "Triage the adopted 2027 work programme and live portal; distinguish short proposal, stage one, full proposal and batching dates.",
+      "last_verified": "2026-12-10",
+      "updated_at": "2026-12-10T12:00:00Z",
+      "revision": 1,
+      "change": "Initial programme watch; no assumption that a particular maturity stage fits Project LIVE."
+    },
+    {
+      "id": "horizon-health-watch",
+      "title": "Horizon Europe Cluster 1 Health topic watch",
+      "track": "Collaborative research",
+      "geography": "EU and eligible associated countries; topic-specific participation rules",
+      "eligibility": "Topic and action-specific research consortia. Inspect expected outcomes, eligible participants and required expertise before assessing fit.",
+      "deadline": null,
+      "deadline_status": "unknown",
+      "time_basis": "Work programme and topic directory, not a single call deadline",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": ["https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-1-health_en"],
+      "next_action": "Search the 2026-27 work programme and Funding and Tenders portal for suitable health-technology, self-management and care-system topics; register all submission stages.",
+      "last_verified": "2026-12-10",
+      "updated_at": "2026-12-10T12:00:00Z",
+      "revision": 1,
+      "change": "Initial topic-discovery watch; no specific topic fit or deadline asserted."
     }
   ]
 }
