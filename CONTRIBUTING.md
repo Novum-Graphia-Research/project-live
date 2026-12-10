@@ -20,6 +20,13 @@ State the problem and resulting behaviour in the PR, link its requirement/issue/
 
 Report checks actually run, failures, omitted validation and remaining uncertainty. Respond to review with evidence; preserve dissent and negative results. The maintainer reviews scope, checks and unresolved feedback before an explicit merge decision. Passing CI does not authorize automatic merge, release or deployment. The current sole maintainer cannot provide independent review of their own PR; see the [gap and transition plan](docs/security/BASELINE.md).
 
+## Before publishing
+
+Follow the [publication policy](docs/PUBLICATION.md), install the local hooks and
+check outgoing commits before their first upload. Private correspondence and
+identifiable context stay outside Git. A public draft PR is already publication;
+CI is a secondary check, not protection against the first disclosure.
+
 ## Local checks
 
 Use Python 3.11 or later:
