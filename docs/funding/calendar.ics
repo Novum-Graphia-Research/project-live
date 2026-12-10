@@ -5,21 +5,26 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Project LIVE funding opportunities
 BEGIN:VEVENT
 UID:urn:uuid:4d91a426-e05e-5907-be2b-6d6c3a0b91b3
-DTSTAMP:20261210T120000Z
-LAST-MODIFIED:20261210T120000Z
-SEQUENCE:1
+DTSTAMP:20261211T000000Z
+LAST-MODIFIED:20261211T000000Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SUMMARY:NLnet January 2027 call — deadline
+SUMMARY:NLnet January 2027 call: Restack and CodeSupply — deadline
 DESCRIPTION:Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET expl
- icitly stated by funder.\nWho: Primarily technical development released un
- der open licences. Select an eligible theme fund\; open source alone is no
- t sufficient.\nWhere: Fund-specific\; EU-supported funds require a Europea
- n dimension\nNext: Check fund scope and NLnet's generative-AI policy befor
- e preparing any application\; human authorship is required\, with a specif
- ic accessibility exception.\nVerified: 2026-12-10. Check the official call
-  before relying on this record.\nhttps://nlnet.nl/propose/
-URL:https://nlnet.nl/propose/
+ icitly stated by funder.\nWho: Technical open-source development within th
+ e current theme funds. Restack targets the open internet stack\, including
+  local-first infrastructure\; open source alone is not sufficient. Europea
+ n-dimension requirements apply.\nWhere: Fund-specific\; EU-supported funds
+  require a European dimension\nNext: Check theme and workflow compatibilit
+ y first. Policy 2.0 prohibits GenAI-written proposals and GenAI-produced f
+ unded artefacts\; read-only use is allowed. Disclose significant pre-exist
+ ing AI-generated code. Non-GenAI automation is distinct. Check the narrow
+  application accessibility exception directly.\nVerified: 2026-12-11. Chec
+ k the official call before relying on this record.\nhttps://nlnet.nl/news/
+ 2026/20261103-call.html\nhttps://nlnet.nl/restack/\nhttps://nlnet.nl/resta
+ ck/eligibility/\nhttps://nlnet.nl/foundation/policies/generativeAI/2.0/
+URL:https://nlnet.nl/news/2026/20261103-call.html
 DTSTART:20270103T110000Z
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -478,5 +483,315 @@ URL:https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidra
  g-inom-medicin-och-halsa.html
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:b0f3854e-9251-52eb-ad4d-22161de35166
+DTSTAMP:20261211T000000Z
+LAST-MODIFIED:20261211T000000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Mozilla Fellowship 2027: mandatory Letter of Intent — deadline
+DESCRIPTION:Deadline: 2026-12-18T08:59:00+01:00 (confirmed). Funder states
+  17 December 2026 23:59 Pacific (UTC-8)\; converted to 18 December 08:59 E
+ urope/Stockholm (CET)..\nWho: Individuals only. Independent track can conn
+ ect to a for-profit entity\, but outputs must serve public benefit\, be op
+ enly available and usable without buying its product. A working tool or pr
+ ototype is expected by the end of the fellowship\; philosophy-only work is
+  not the technical track.\nWhere: International\; legal receipt of US gran
+ t funds required\nNext: Assess independent-track fit and public benefit\;
+  read full eligibility and participation requirements. This LOI is the mai
+ n selection gate. AI may support thinking\, clarity and translation\, but
+  must not generate full answers or replace personal input.\nVerified: 2026
+ -12-11. Check the official call before relying on this record.\nhttps://ww
+ w.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for
+ -applications/\nhttps://www.mozillafoundation.org/en/what-we-do/grantmakin
+ g/fellowship/2027-call-for-applications/faqs/\nhttps://assets.mofoprod.net
+ /network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf
+URL:https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/
+ 2027-call-for-applications/
+DTSTART:20261218T075900Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:ae64adee-3bc9-5514-8b64-3eb079759376
+DTSTAMP:20261211T000000Z
+LAST-MODIFIED:20261211T000000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Mozilla Fellowship 2027: mandatory Letter of Intent — opens
+DESCRIPTION:Deadline: 2026-12-18T08:59:00+01:00 (confirmed). Funder states
+  17 December 2026 23:59 Pacific (UTC-8)\; converted to 18 December 08:59 E
+ urope/Stockholm (CET)..\nWho: Individuals only. Independent track can conn
+ ect to a for-profit entity\, but outputs must serve public benefit\, be op
+ enly available and usable without buying its product. A working tool or pr
+ ototype is expected by the end of the fellowship\; philosophy-only work is
+  not the technical track.\nWhere: International\; legal receipt of US gran
+ t funds required\nNext: Assess independent-track fit and public benefit\;
+  read full eligibility and participation requirements. This LOI is the mai
+ n selection gate. AI may support thinking\, clarity and translation\, but
+  must not generate full answers or replace personal input.\nVerified: 2026
+ -12-11. Check the official call before relying on this record.\nhttps://ww
+ w.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for
+ -applications/\nhttps://www.mozillafoundation.org/en/what-we-do/grantmakin
+ g/fellowship/2027-call-for-applications/faqs/\nhttps://assets.mofoprod.net
+ /network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf
+URL:https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/
+ 2027-call-for-applications/
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:28c8b57e-4ff2-5a6a-a6b9-79935c610da8
+DTSTAMP:20261211T000000Z
+LAST-MODIFIED:20261211T000000Z
+SEQUENCE:1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:PRELIMINARY: TIME UNVERIFIED: Mozilla Fellowship 2027: full applica
+ tion\, invitation only — deadline
+DESCRIPTION:Deadline: 2027-03-13 (preliminary). Stockholm date reminder: fu
+ nder says 12 March 23:59 Pacific (UTC-8)\, but US Pacific daylight saving
+  normally makes that UTC-7. Both interpretations fall on 13 March in Stock
+ holm\; exact cutoff needs confirmation..\nWho: Only shortlisted LOI applic
+ ants invited on 16 February 2027 may submit. This deadline does not reopen
+  the initial application stage.\nWhere: International\; invited applicants
+  only\nNext: Meet the December LOI gate first. If invited\, confirm the po
+ rtal cutoff and UTC offset before replacing this date-only reminder with a
+ n exact time.\nVerified: 2026-12-11. Check the official call before relyin
+ g on this record.\nhttps://www.mozillafoundation.org/en/what-we-do/grantma
+ king/fellowship/2027-call-for-applications/\nhttps://www.mozillafoundation
+ .org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/
+ \nhttps://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowshi
+ p_RFP-3.pdf
+URL:https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/
+ 2027-call-for-applications/
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:f18518c9-1f64-5fa2-ba20-76ead94afc66
+DTSTAMP:20261211T000000Z
+LAST-MODIFIED:20261211T000000Z
+SEQUENCE:1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:PRELIMINARY: Mozilla Fellowship 2027: full application\, invitation
+  only — opens
+DESCRIPTION:Deadline: 2027-03-13 (preliminary). Stockholm date reminder: fu
+ nder says 12 March 23:59 Pacific (UTC-8)\, but US Pacific daylight saving
+  normally makes that UTC-7. Both interpretations fall on 13 March in Stock
+ holm\; exact cutoff needs confirmation..\nWho: Only shortlisted LOI applic
+ ants invited on 16 February 2027 may submit. This deadline does not reopen
+  the initial application stage.\nWhere: International\; invited applicants
+  only\nNext: Meet the December LOI gate first. If invited\, confirm the po
+ rtal cutoff and UTC offset before replacing this date-only reminder with a
+ n exact time.\nVerified: 2026-12-11. Check the official call before relyin
+ g on this record.\nhttps://www.mozillafoundation.org/en/what-we-do/grantma
+ king/fellowship/2027-call-for-applications/\nhttps://www.mozillafoundation
+ .org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/
+ \nhttps://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowshi
+ p_RFP-3.pdf
+URL:https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/
+ 2027-call-for-applications/
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:d96fae6d-c14f-5722-8509-20f16cbf525d
+DTSTAMP:20261211T000000Z
+LAST-MODIFIED:20261211T000000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Vinnova: cybersecurity\, AI and resilience — deadline
+DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedi
+ sh call page\, interpreted as Europe/Stockholm (CET)..\nWho: At least two
+  legal entities\, including a Swedish company. Companies in the same group
+  count as one party. Industry needs and use are required\; the call includ
+ es trustworthy and secure industrial AI. Projects run 12-24 months\, with
+  support up to 50% of eligible project costs.\nWhere: Swedish industry\; f
+ unded partners require Swedish establishment\nNext: Check actual industria
+ l need\, independent partners and financing capacity before preparing an a
+ pplication. A general resilience theme alone does not establish fit.\nVeri
+ fied: 2026-12-11. Check the official call before relying on this record.\n
+ https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/c
+ ybersakerhet-ai-och-resiliens
+URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
+ 1/cybersakerhet-ai-och-resiliens
+DTSTART:20270119T130000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:00ea9edb-da3f-59b8-a253-2e12ebb523aa
+DTSTAMP:20261211T000000Z
+LAST-MODIFIED:20261211T000000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Vinnova: cybersecurity\, AI and resilience — opens
+DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedi
+ sh call page\, interpreted as Europe/Stockholm (CET)..\nWho: At least two
+  legal entities\, including a Swedish company. Companies in the same group
+  count as one party. Industry needs and use are required\; the call includ
+ es trustworthy and secure industrial AI. Projects run 12-24 months\, with
+  support up to 50% of eligible project costs.\nWhere: Swedish industry\; f
+ unded partners require Swedish establishment\nNext: Check actual industria
+ l need\, independent partners and financing capacity before preparing an a
+ pplication. A general resilience theme alone does not establish fit.\nVeri
+ fied: 2026-12-11. Check the official call before relying on this record.\n
+ https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/c
+ ybersakerhet-ai-och-resiliens
+URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
+ 1/cybersakerhet-ai-och-resiliens
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:ad7c43d4-7601-550d-ad20-4090235e1cde
+DTSTAMP:20261211T000000Z
+LAST-MODIFIED:20261211T000000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Vinnova: efficient development of cyber-physical systems — deadli
+ ne
+DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedi
+ sh call page\, interpreted as Europe/Stockholm (CET)..\nWho: Consortium wi
+ th at least two industrial company partners. AI-enabled development method
+ s\, tools and verification must address industrial needs. Up to 50% of eli
+ gible project costs\; 12-24 months.\nWhere: Sweden\; funded-partner condit
+ ions apply\nNext: Identify the industrial users and a second company. A co
+ mpany plus a research institute alone does not satisfy the two-company con
+ dition. Verify all financial and independence requirements.\nVerified: 202
+ 6-12-11. Check the official call before relying on this record.\nhttps://w
+ ww.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-p
+ roduktutveckling-av-2026-01892
+URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
+ 1/effektiv-produktutveckling-av-2026-01892
+DTSTART:20270119T130000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:f1fce793-a489-5280-b365-d6288c4d5039
+DTSTAMP:20261211T000000Z
+LAST-MODIFIED:20261211T000000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Vinnova: efficient development of cyber-physical systems — opens
+DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedi
+ sh call page\, interpreted as Europe/Stockholm (CET)..\nWho: Consortium wi
+ th at least two industrial company partners. AI-enabled development method
+ s\, tools and verification must address industrial needs. Up to 50% of eli
+ gible project costs\; 12-24 months.\nWhere: Sweden\; funded-partner condit
+ ions apply\nNext: Identify the industrial users and a second company. A co
+ mpany plus a research institute alone does not satisfy the two-company con
+ dition. Verify all financial and independence requirements.\nVerified: 202
+ 6-12-11. Check the official call before relying on this record.\nhttps://w
+ ww.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-p
+ roduktutveckling-av-2026-01892
+URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
+ 1/effektiv-produktutveckling-av-2026-01892
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
 END:VEVENT
 END:VCALENDAR

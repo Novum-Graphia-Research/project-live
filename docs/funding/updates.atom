@@ -2,25 +2,132 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
   <title>Project LIVE funding updates</title>
-  <updated>2026-12-10T12:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
   <link href="https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom" rel="self" />
   <link href="https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding" />
   <author>
     <name>Project LIVE contributors</name>
   </author>
   <entry>
-    <id>urn:uuid:8a6bc6ed-5489-5c15-8e50-b992fc503782</id>
-    <title>NLnet January 2027 call</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://nlnet.nl/propose/" />
-    <content type="text">Initial verified listing. This is the current NLnet call, not confirmation of fit with a particular fund.
+    <id>urn:uuid:0de900ff-8194-5aeb-9b29-339f25516643</id>
+    <title>NLnet January 2027 call: Restack and CodeSupply</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://nlnet.nl/news/2026/20261103-call.html" />
+    <content type="text">Verified current Restack/CodeSupply call and October 2026 GenAI policy; retained the existing deadline and calendar identity.
 
 Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated by funder.
-Who: Primarily technical development released under open licences. Select an eligible theme fund; open source alone is not sufficient.
+Who: Technical open-source development within the current theme funds. Restack targets the open internet stack, including local-first infrastructure; open source alone is not sufficient. European-dimension requirements apply.
 Where: Fund-specific; EU-supported funds require a European dimension
-Next: Check fund scope and NLnet's generative-AI policy before preparing any application; human authorship is required, with a specific accessibility exception.
-Verified: 2026-12-10. Check the official call before relying on this record.
-https://nlnet.nl/propose/</content>
+Next: Check theme and workflow compatibility first. Policy 2.0 prohibits GenAI-written proposals and GenAI-produced funded artefacts; read-only use is allowed. Disclose significant pre-existing AI-generated code. Non-GenAI automation is distinct. Check the narrow application accessibility exception directly.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://nlnet.nl/news/2026/20261103-call.html
+https://nlnet.nl/restack/
+https://nlnet.nl/restack/eligibility/
+https://nlnet.nl/foundation/policies/generativeAI/2.0/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:e1546168-2eff-590b-b1da-b0ab8c405fe6</id>
+    <title>Mozilla Fellowship 2027: mandatory Letter of Intent</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/" />
+    <content type="text">Added from official sources in the cross-sector funding review; no application or eligibility approval implied.
+
+Deadline: 2026-12-18T08:59:00+01:00 (confirmed). Funder states 17 December 2026 23:59 Pacific (UTC-8); converted to 18 December 08:59 Europe/Stockholm (CET)..
+Who: Individuals only. Independent track can connect to a for-profit entity, but outputs must serve public benefit, be openly available and usable without buying its product. A working tool or prototype is expected by the end of the fellowship; philosophy-only work is not the technical track.
+Where: International; legal receipt of US grant funds required
+Next: Assess independent-track fit and public benefit; read full eligibility and participation requirements. This LOI is the main selection gate. AI may support thinking, clarity and translation, but must not generate full answers or replace personal input.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/
+https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/
+https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:07c315f5-1669-5216-8e55-745e5b9051d3</id>
+    <title>Mozilla Fellowship 2027: full application, invitation only</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/" />
+    <content type="text">Added from official sources in the cross-sector funding review; no application or eligibility approval implied.
+
+Deadline: 2027-03-13 (preliminary). Stockholm date reminder: funder says 12 March 23:59 Pacific (UTC-8), but US Pacific daylight saving normally makes that UTC-7. Both interpretations fall on 13 March in Stockholm; exact cutoff needs confirmation..
+Who: Only shortlisted LOI applicants invited on 16 February 2027 may submit. This deadline does not reopen the initial application stage.
+Where: International; invited applicants only
+Next: Meet the December LOI gate first. If invited, confirm the portal cutoff and UTC offset before replacing this date-only reminder with an exact time.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/
+https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/
+https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:4fe7d1b0-6782-5bc7-b58c-4b17d56d2bf0</id>
+    <title>Vinnova: cybersecurity, AI and resilience</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens" />
+    <content type="text">Added from official sources in the cross-sector funding review; no application or eligibility approval implied.
+
+Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET)..
+Who: At least two legal entities, including a Swedish company. Companies in the same group count as one party. Industry needs and use are required; the call includes trustworthy and secure industrial AI. Projects run 12-24 months, with support up to 50% of eligible project costs.
+Where: Swedish industry; funded partners require Swedish establishment
+Next: Check actual industrial need, independent partners and financing capacity before preparing an application. A general resilience theme alone does not establish fit.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:33bf4061-7557-593c-8124-9511be901241</id>
+    <title>Vinnova: efficient development of cyber-physical systems</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892" />
+    <content type="text">Added from official sources in the cross-sector funding review; no application or eligibility approval implied.
+
+Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET)..
+Who: Consortium with at least two industrial company partners. AI-enabled development methods, tools and verification must address industrial needs. Up to 50% of eligible project costs; 12-24 months.
+Where: Sweden; funded-partner conditions apply
+Next: Identify the industrial users and a second company. A company plus a research institute alone does not satisfy the two-company condition. Verify all financial and independence requirements.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:48297b20-2ae0-5223-a304-7b61ef2c4d04</id>
+    <title>Sovereign Tech Fund: established open infrastructure</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://www.sovereign.tech/programs/fund/" />
+    <content type="text">Added from official sources in the cross-sector funding review; no application or eligibility approval implied.
+
+Deadline: unknown (unknown). Programme and application process verified; no fixed closing date established..
+Who: Existing foundational open-source components with history, community and identifiable downstream users. Prototypes and recently launched projects are excluded. Proposed work must exceed EUR 50,000 and cannot duplicate activities publicly financed now or previously.
+Where: International; German-law commissioning agreement
+Next: Use as an ecosystem-maturity watch, not a prototype grant. Check downstream adoption and eligible maintenance work before an expression of interest. Published average process is six months.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://www.sovereign.tech/programs/fund/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:9509aac3-5bfd-5090-9631-75a557215ecc</id>
+    <title>Swedish EDIHs: testing, expertise and investment support</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://tillvaxtverket.se/tillvaxtverket/omtillvaxtverket/varauppdrag/allauppdrag/digitalainnovationshubbar.2407.html" />
+    <content type="text">Added from official sources in the cross-sector funding review; no application or eligibility approval implied.
+
+Deadline: unknown (unknown). No common deadline; service availability is hub-specific..
+Who: Digital innovation hubs connect companies and public organizations with test environments, technical expertise, skills and investment support. This is a service route, not a cash-grant award.
+Where: Sweden; hub-specific service and applicant conditions
+Next: Match the actual technical verification need to a hub; confirm capacity, fees, any subsidy and state-aid conditions. Do not assume services are free.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://tillvaxtverket.se/tillvaxtverket/omtillvaxtverket/varauppdrag/allauppdrag/digitalainnovationshubbar.2407.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:34f678b3-6b38-5ce0-b159-933522dd66fa</id>
+    <title>Postkodlotteriets Stiftelse: Sweden and the wider world</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://postkodlotterietsstiftelse.se/sok-stod/ansok/" />
+    <content type="text">Added from official sources in the cross-sector funding review; no application or eligibility approval implied.
+
+Deadline: rolling (rolling). Official application guide accepts project ideas continuously and requests at least four months before planned start..
+Who: Ordinary project support is for nonprofit associations and public-benefit foundations, not companies or individuals. A public-benefit aim does not waive legal-form restrictions.
+Where: Sweden and international project scope; eligible lead organization required
+Next: Relevant to independently led civil-society work with public benefit. Establish a genuine eligible project owner and permitted roles; do not treat a nonprofit as a funding conduit for company R&amp;D.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://postkodlotterietsstiftelse.se/sok-stod/ansok/
+https://postkodlotterietsstiftelse.se/sok-stod/fragor-och-svar/
+https://postkodlotterietsstiftelse.se/sok-stod/ansokningsguide/</content>
   </entry>
   <entry>
     <id>urn:uuid:dfae454b-64f2-5add-9d54-f822bc672f78</id>
