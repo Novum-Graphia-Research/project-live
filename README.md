@@ -1,162 +1,66 @@
 # Project LIVE
 
-**Open-source research for people with diabetes. North star: how much human life does the system give back?**
+**Return human life, attention and capability through better systems.**
 
-Project LIVE investigates how people and technology develop capabilities together:
-what people learn to understand and do, how much attention this requires, and what
-happens when the technology changes. We develop the research questions, examine
-existing evidence, construct models and counterexamples, and design ways to study
-these relationships over time.
+Project LIVE is an open-source research and engineering programme developed by
+**Novum Graphia Research AB**, beginning with diabetes.
 
-Our work connects research on human–technology capability with **Surfer OS**, our
-engineering programme for context-aware systems. This repository records the
-questions we are pursuing, work already done, unresolved problems and next steps.
+People develop knowledge and practical capabilities through years of living with
+technology. We investigate how those capabilities emerge, what happens when the
+technology changes, and how better systems can preserve and extend them while
+reducing the attention required for everyday care.
 
-## Questions we are investigating
+Our central question is: **what does a system enable a person to do, and how much
+of their life does it take to do it?**
 
-- How do practical knowledge and coordination develop during ordinary technology use?
-- Which capabilities transfer to a changed configuration, and which depend on its
-  information, feedback or protective functions?
-- How can outcomes, attention costs, agency and recovery change independently?
-- How can systems preserve and extend what people can do while returning attention
-  to the rest of their lives?
+## The programme
 
-Start with the [research programme](docs/research/RESEARCH_PROGRAMME.md) for the
-current investigations and next steps, or follow the work packages for engineering.
-
-## Choose a starting point
-
-| Your interest | Start here |
-| --- | --- |
-| Human adaptation, attention and continuity across technology changes | [Research programme](docs/research/RESEARCH_PROGRAMME.md) and [research records](docs/research/README.md) |
-| Surfer OS software, hardware and synthetic experiments | Work packages below and [product direction](docs/SURFER_OS.md) |
-| Evidence, implementation status and verification | [Requirements ledger](docs/requirements/LEDGER.md) and [validation record](docs/assurance/WP_REFACTOR_VALIDATION.md) |
-
-Research findings should remain useful regardless of whether a person uses a
-Project LIVE product. The research records identify exploratory work and its
-evidence status separately from the engineering baseline.
-
-## Surfer OS engineering
-
-Project LIVE develops a context-aware insulin research system that models history, actively seeks useful evidence, preserves uncertainty and reduces the attention required for diabetes management. The work is public so people can study it, contribute, adapt it and benefit from it.
-
-**Surfer OS** is the product direction within Project LIVE: transparent context,
-home/nomadic continuity and attention-budgeted human interaction. The
-[updated product design](docs/SURFER_OS.md) uses the older Surfer OS specification
-as inspiration and distinguishes implemented experiments from future integrations.
-The repository is organized into four R&D work packages for technical review;
-grant targets below are not achieved results or funding/clinical claims.
-
-## Work packages and verification targets
-
-| Package | Current deliverable | Proposed KPI |
+| Research strand | What we investigate | Explore |
 | --- | --- | --- |
-| [WP1: deterministic MMU bridge](wp1-deterministic-mmu-bridge/README.md) | Thingy:91 X / Zephyr C99 bench target, retained C++ host tests and vendor CAD | 0 upward violations in defined tests; <3 s measured Wi-Fi/LTE-M failover |
-| [WP2: Bayesian and attention engine](wp2-bayesian-voi-engine/README.md) | Preserved consent-gated inference; EVSI, detector/session experiments; authenticated synthetic API | >80% fewer research interruptions; >85% binary response rate |
-| [WP3: edge context](wp3-edge-vision-pipelines/README.md) | Metric geometry/privacy experiments and Halo/Frame interface scaffold | <12% normalized volume MAE; 0 raw-media/biometric egress bytes |
-| [WP4: passive clients](wp4-passive-ui-clients/README.md) | iOS/watch SwiftUI source scaffolds | Independent synthetic setup in <30 min |
+| People and technology | Learning, intuitive expertise, attention, agency and continuity across changes in technology | [Research programme](docs/research/RESEARCH_PROGRAMME.md) |
+| Surfer OS | Context-aware systems that preserve uncertainty, seek useful evidence and respect the person's attention | [Engineering overview](docs/engineering/README.md) |
+| Evidence and accountability | How to distinguish hypotheses, implemented behaviour and measured results, and make decisions open to correction | [Methodology](docs/METHODOLOGY.md) and [requirements and evidence](docs/requirements/LEDGER.md) |
 
-```mermaid
-flowchart LR
-    P[Consented local Loop observations] --> B[WP2 Bayesian research core]
-    H[WP3 home context] -. semantic evidence .-> Q[WP2 attention session]
-    N[WP3 nomadic context] -. semantic evidence .-> Q
-    B -. future evaluated utility model .-> Q
-    Q -. one binary candidate .-> U[WP4 passive human interface]
-    U -. reply / attention clearance .-> Q
-    M[WP1 Thingy:91 X / Zephyr bench target] --> V[Host invariant verification]
-    T[Independent established treatment]
-```
+Project LIVE develops the questions and carries the work forward. Collaboration
+can broaden the expertise and scale of the programme. The research is intended to
+remain useful independently of any particular product, device or supplier.
 
-Dashed connections are synthetic/proposed integrations. There is no research-to-pump
-command path. See [measurement definitions](docs/GRANT_VERIFICATION_PLAN.md),
-[FMEA](docs/FMEA_SAFETY_ANALYSIS.md), [ADR 0004](docs/decisions/0004-work-package-research-monorepo.md)
-and [actual validation](docs/assurance/WP_REFACTOR_VALIDATION.md).
+## Work available to examine
 
-## One-command synthetic setup
+The repository brings together a developing research programme, conceptual models
+and counterexamples, study-design work, and executable synthetic engineering
+experiments. The [research index](docs/research/README.md) separates current
+investigations from their underlying records and exploratory branches.
 
-With Python 3.11+ and C99/C++17 compilers, run from the repository root:
+Surfer OS work spans four engineering packages: a deterministic hardware bridge,
+a Bayesian and attention engine, edge context, and passive interfaces.
+The [engineering overview](docs/engineering/README.md) provides the architecture,
+implementation status, reproducible setup and verification targets.
 
-```sh
-sh tools/setup_research.sh
-```
+The current software is **non-actuating research**: it cannot command a real pump.
+Synthetic results are identified as such; they do not establish clinical efficacy.
+Planned empirical work is distinguished from completed work throughout the
+[research programme](docs/research/RESEARCH_PROGRAMME.md).
 
-This runs the Python experiments, baseline replay and C99/C++ host checks without
-downloads, device access or personal data. `PYTHON=/path/to/python3.12` selects an
-interpreter. The [optional Compose/API instructions](wp2-bayesian-voi-engine/README.md)
-cover FastAPI, Mosquitto and local Ollama; no VLM weights or live integrations are
-preinstalled. This is not a full hardware deployment.
+## Read at the depth you need
 
-The merged starting point is the annotated tag `v1.0-shadow-baseline` at
-`0718c94402dceefb435c2adf06db3b7faf9b02dc`. The original package moved with `git mv`
-to `wp2-bayesian-voi-engine/src/project_live`; a root compatibility link preserves
-the existing CLI and shared test commands.
+| Start with | Then go deeper |
+| --- | --- |
+| [Research programme](docs/research/RESEARCH_PROGRAMME.md) | [Research records and open questions](docs/research/README.md) |
+| [Surfer OS direction](docs/SURFER_OS.md) | [Engineering overview and setup](docs/engineering/README.md), [full blueprint](PROJECT_BLUEPRINT.md), [system architecture](docs/architecture/SYSTEM.md) |
+| [Requirements and evidence](docs/requirements/LEDGER.md) | [Validation record](docs/assurance/WP_REFACTOR_VALIDATION.md), [decisions](docs/decisions/README.md), [backlog](docs/BACKLOG.md) |
 
-The **Context-Aware Insulin System blueprint**, including Revision 2’s Bayesian foundation and the general-purpose virtual-sensor and Active Historical Investigation extensions, governs the design. Its explicit foundation is a Bayesian belief state: distributions over plausible hidden states and competing explanations, updated as evidence arrives. A virtual sensor is a testable question about authorized evidence, independent of hardware. Cheap detectors trigger selective deeper inference; the same planner can also retrieve and reinterpret retained historical evidence to investigate a prediction mismatch. Original online snapshots remain distinct from later retrospective understanding, and the planner can stop with uncertainty. The Codex starter contributes useful scaffolding, not the project's ambitions.
+## Participate
 
-The first deliverable is a non-actuating shadow system. Current code is a synthetic research example, not a treatment system. The broad mission is to benefit people with diabetes; usefulness and suitability across different people, diabetes types, therapies and devices still require evidence.
+Contributions in research, lived experience, modelling, accessibility, engineering
+and critical review are welcome. Start with [contributing](CONTRIBUTING.md) and
+[governance](GOVERNANCE.md). Public contributions use synthetic or generalized
+examples. Private correspondence, personal health records and identifiable
+narratives belong outside the public repository; see [security](SECURITY.md).
 
-WP1 now targets **Nordic Thingy:91 X (THINGY91X/PCA20065)** with nRF Connect SDK
-3.2.1. [Build instructions](wp1-deterministic-mmu-bridge/README.md),
-[vendor hashes/CAD](wp1-deterministic-mmu-bridge/hardware-vendor/MANIFEST.md) and
-[ADR 0005](docs/decisions/0005-nordic-thingy91x-hardware-target.md) distinguish
-source implementation from validation. Physical hardware/RF/BLE tests remain
-pending hardware delivery; no real pump transport or measured failover is claimed.
-
-## Start here
-
-- [Full public blueprint](PROJECT_BLUEPRINT.md)
-- [Project direction and open decisions](docs/PROJECT_DIRECTION.md)
-- [Virtual-sensor and Bayesian architecture](docs/architecture/SYSTEM.md)
-- [Proposed first synthetic slice](docs/design/SYNTHETIC_VIRTUAL_SENSOR_SLICE.md)
-- [Requirements and evidence](docs/requirements/LEDGER.md)
-- [Implementation backlog](docs/BACKLOG.md)
-- [Contributing](CONTRIBUTING.md)
-- [Governance](GOVERNANCE.md), [code of conduct](CODE_OF_CONDUCT.md) and [security reporting](SECURITY.md)
-- [Engineering methodology](docs/METHODOLOGY.md), [architectural decisions](docs/decisions/README.md) and [modularity principles](docs/architecture/PRINCIPLES.md)
-- [Agent operating rules](AGENTS.md) and [verified security baseline / administrator checklist](docs/security/BASELINE.md)
-- [Source provenance](docs/SOURCE_MANIFEST.json), [pinned upstream baseline](docs/UPSTREAM_BASELINE.json), and [setup evidence](docs/SETUP_STATUS.md)
-
-The public blueprint retains the technical specification with personal history omitted. Original supplied documents remain in an ignored local archive.
-
-## Preserved Bayesian research core
-
-The Python starter handles synthetic events, environment expiry, illustrative meal-context inference, deterministic replay and denial of all pump actions. Its hand-selected likelihood ratios do **not** implement the full specified Bayesian state estimator or virtual-sensor framework. The separate WP2 experiments do not establish clinical calibration, live sensing, a physiological controller or a deployed prompting product.
-
-The first [LIVE-022 beverage increment](docs/assurance/LIVE022_INCREMENT.md) adds a separate executable, 27-state synthetic Bayesian example: door/audio detection, one permission-checked mock image query, scale evidence and immutable online snapshots. It uses declared toy likelihoods and a small ambiguity heuristic, with no live inputs or treatment output. Historical investigation and the full LIVE-022 milestone remain incomplete.
-
-With Python 3.11 or later:
-
-```sh
-python3 -m unittest discover -s tests -v
-python3 -m project_live.cli replay data/synthetic_example.jsonl
-python3 -m project_live.cli beverage data/synthetic_beverage_v1.json
-```
-
-CI runs the baseline on Python 3.11 and 3.12. Tests need no medical devices or personal records.
-
-See the [CI and assurance review](docs/assurance/CI_REVIEW.md) for automated gates, [executed verification evidence](docs/assurance/CI_VALIDATION.md), and the separate [administrator checklist](docs/security/CI_ADMIN_CHECKLIST.md). Passing checks remain bounded synthetic evidence.
-
-## Repositories and contributions
-
-- [Project LIVE](https://github.com/thebookoftheway3/project-live): public design, sensing, shadow evaluation and synthetic tests.
-- [LoopWorkspace fork](https://github.com/thebookoftheway3/LoopWorkspace): upstream build workspace and pinned components.
-- [Loop fork](https://github.com/thebookoftheway3/Loop): upstream application source for reviewed modifications.
-
-Contributions in modelling, accessibility, human factors, sensor integration, testing and documentation are welcome. Discuss substantial changes in an issue and submit focused PRs with reproducible evidence. Share synthetic examples rather than personal health records. No signing or deployment workflows are enabled in the Loop forks during research setup.
-
-## License and data
+## Open source
 
 The preserved foundation is [MIT](LICENSE). New source files marked AGPL-3.0-only
-use [AGPLv3](LICENSE-AGPLv3), with a possible separately negotiated OEM option; see
-[exact licensing scope](LICENSE-COMMERCIAL.md). Existing MIT rights remain intact.
-Separate upstream projects/assets retain their licences; see
+use [AGPLv3](LICENSE-AGPLv3); see the [exact licensing scope](LICENSE-COMMERCIAL.md).
+Contributors retain their rights and imported work retains its own terms:
 [third-party provenance](THIRD_PARTY_NOTICES.md).
-
-Open source means shared software and methods. Health records, raw recordings, identifiers, credentials and signing material stay outside version control. The initial research runtime cannot command a pump.
-
-Engineering methodology and evidence: [safety methodology transfer assessment and evidence traceability](docs/assurance/TRANSFER_ASSESSMENT.md). This assessment does not establish clinical validation or authorize actuation.
-
-Run the next bounded historical increment with `python3 -m project_live.cli history data/synthetic_history_v1.json`. It preserves online snapshots and emits a separate retrospective view; [executed evidence and remaining gaps](docs/assurance/LIVE022_HISTORY.md).
-
-The [Loop G6 research interface](docs/assurance/LOOP_G6_INTERFACE.md) provides a consent-gated local consumer for versioned observations from the restricted Loop fork. Run its synthetic fixture before any private observations; it has no pump or network interface.

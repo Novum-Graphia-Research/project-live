@@ -1,5 +1,8 @@
 # Human adaptation and capability continuity
 
+Project LIVE is the open-source research and engineering programme of
+**Novum Graphia Research AB**.
+
 **Project LIVE research programme · 10 December 2026**
 
 Project LIVE researches how capabilities develop in the relationship between people
