@@ -2,6 +2,21 @@
 
 **Open-source research for people with diabetes. North star: how much human life does the system give back?**
 
+## Choose a starting point
+
+| Your interest | Start here |
+| --- | --- |
+| Human adaptation, attention and continuity across technology changes | [Research overview](docs/research/README.md) and [short collaboration brief](docs/research/COLLABORATION_BRIEF.md) |
+| Surfer OS software, hardware and synthetic experiments | Work packages below and [product direction](docs/SURFER_OS.md) |
+| Evidence, implementation status and verification | [Requirements ledger](docs/requirements/LEDGER.md) and [validation record](docs/assurance/WP_REFACTOR_VALIDATION.md) |
+
+The human–technology research asks how capabilities develop and transfer across
+configurations. Its findings should remain useful regardless of whether a person
+uses a Project LIVE product. The overview identifies exploratory proposals and
+archived research separately from the engineering baseline.
+
+## Surfer OS engineering
+
 Project LIVE develops a context-aware insulin research system that models history, actively seeks useful evidence, preserves uncertainty and reduces the attention required for diabetes management. The work is public so people can study it, contribute, adapt it and benefit from it.
 
 **Surfer OS** is the product direction within Project LIVE: transparent context,
