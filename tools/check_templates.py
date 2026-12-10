@@ -7,6 +7,8 @@ import yaml
 
 def main():
     paths = sorted(Path(".github").rglob("*.yml")) + sorted(Path(".github").rglob("*.yaml"))
+    if Path(".pre-commit-config.yaml").exists():
+        paths.append(Path(".pre-commit-config.yaml"))
     for path in paths:
         # BaseLoader keeps YAML 1.1's `on` boolean conversion out of workflow parsing.
         value = yaml.load(path.read_text(), Loader=yaml.BaseLoader)

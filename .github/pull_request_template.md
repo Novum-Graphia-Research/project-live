@@ -17,6 +17,13 @@ For research, distinguish synthetic demonstration from real-world evidence; repo
 Describe changes to data access, permissions, dependencies, workflows, sensing or control authority.
 Explain how strictly non-actuating shadow research is preserved. Never include private health data, identifiable recordings, secrets or signing credentials. Security disclosures use SECURITY.md.
 
+## Publication review
+
+Confirm that the outgoing commits and PR text were reviewed **before upload** under
+[the publication policy](../docs/PUBLICATION.md). Record the range check result.
+Use synthetic examples; do not include private correspondence, contact details or
+identifiable narratives. A passed scanner does not establish publication permission.
+
 ## Attribution, review and follow-up
 
 Record third-party provenance/licences, relevant conflicts of interest, unresolved questions and limitations.
