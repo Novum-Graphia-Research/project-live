@@ -6,7 +6,7 @@ labels: ''
 assignees: ''
 ---
 
-Do not report vulnerabilities here; follow [SECURITY.md](https://github.com/thebookoftheway3/project-live/blob/main/SECURITY.md). Never attach health records, identifiable recordings or secrets.
+Do not report vulnerabilities here; follow [SECURITY.md](https://github.com/Novum-Graphia-Research/project-live/blob/main/SECURITY.md). Never attach health records, identifiable recordings or secrets.
 
 ## Observation and expected behaviour
 What happened, and what did you expect? Plain language is welcome.
