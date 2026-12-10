@@ -16,9 +16,9 @@ beneficial, difficult and uneventful transitions.
 | --- | --- |
 | [Research programme](RESEARCH_PROGRAMME.md) | Our questions, current investigations, work to date and next steps. |
 | [DT-Report reach map](DT_REPORT_REACH.md) | Public evidence of journal, association, community and industry circulation; country coverage and limits. |
-| [Diabetes study concept](https://github.com/thebookoftheway3/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/HUMAN_AUTOMATION_COADAPTATION.md) | Candidate survey and longitudinal design. Archived exploratory work from closed, unmerged [PR #22](https://github.com/thebookoftheway3/project-live/pull/22). |
-| [Technology-mediated learning](https://github.com/thebookoftheway3/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/TECHNOLOGY_MEDIATED_LEARNING.md) | Learning opportunities, feature histories and transfer; same archived research snapshot. |
-| [Relational capability programme](https://github.com/thebookoftheway3/project-live/blob/c40e261f20b3c3ddf179aa0cea28639bd8dc4387/docs/research/RELATIONAL_CAPABILITY/README.md) | Broader formal questions and proposed research work packages; unmerged proposal in [PR #27](https://github.com/thebookoftheway3/project-live/pull/27). |
+| [Diabetes study concept](https://github.com/Novum-Graphia-Research/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/HUMAN_AUTOMATION_COADAPTATION.md) | Candidate survey and longitudinal design. Archived exploratory work from closed, unmerged [PR #22](https://github.com/Novum-Graphia-Research/project-live/pull/22). |
+| [Technology-mediated learning](https://github.com/Novum-Graphia-Research/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/TECHNOLOGY_MEDIATED_LEARNING.md) | Learning opportunities, feature histories and transfer; same archived research snapshot. |
+| [Relational capability programme](https://github.com/Novum-Graphia-Research/project-live/blob/c40e261f20b3c3ddf179aa0cea28639bd8dc4387/docs/research/RELATIONAL_CAPABILITY/README.md) | Broader formal questions and proposed research work packages; unmerged proposal in [PR #27](https://github.com/Novum-Graphia-Research/project-live/pull/27). |
 
 Read the programme first, then follow the questions that interest you. Links pin
 specific research snapshots; PRs show subsequent discussion and current status.
@@ -27,11 +27,11 @@ specific research snapshots; PRs show subsequent discussion and current status.
 
 | Question | Existing working note |
 | --- | --- |
-| Can observed success distinguish transferable learning from configuration-specific coordination? | [Adaptation and identifiability](https://github.com/thebookoftheway3/project-live/blob/c40e261f20b3c3ddf179aa0cea28639bd8dc4387/docs/research/RELATIONAL_CAPABILITY/01_ADAPTATION_AND_IDENTIFIABILITY.md) |
-| How can transfer and reconstruction of a workable routine be distinguished? | [Measurement and structural transfer](https://github.com/thebookoftheway3/project-live/blob/c40e261f20b3c3ddf179aa0cea28639bd8dc4387/docs/research/RELATIONAL_CAPABILITY/02_MEASUREMENT_AND_STRUCTURAL_TRANSFER.md) |
-| What does existing AID co-adaptation research already address? | [Trial prior art](https://github.com/thebookoftheway3/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/COADAPTATION_TRIAL_PRIOR_ART.md) |
-| How should ordinary successful self-management be studied? | [Studying ordinary success](https://github.com/thebookoftheway3/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/SAFETY_II_METHODS.md) |
-| How do continuity concerns cross organizational boundaries? | [Organizational interfaces](https://github.com/thebookoftheway3/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/CROSS_ORGANIZATION_CONTINUITY.md) |
+| Can observed success distinguish transferable learning from configuration-specific coordination? | [Adaptation and identifiability](https://github.com/Novum-Graphia-Research/project-live/blob/c40e261f20b3c3ddf179aa0cea28639bd8dc4387/docs/research/RELATIONAL_CAPABILITY/01_ADAPTATION_AND_IDENTIFIABILITY.md) |
+| How can transfer and reconstruction of a workable routine be distinguished? | [Measurement and structural transfer](https://github.com/Novum-Graphia-Research/project-live/blob/c40e261f20b3c3ddf179aa0cea28639bd8dc4387/docs/research/RELATIONAL_CAPABILITY/02_MEASUREMENT_AND_STRUCTURAL_TRANSFER.md) |
+| What does existing AID co-adaptation research already address? | [Trial prior art](https://github.com/Novum-Graphia-Research/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/COADAPTATION_TRIAL_PRIOR_ART.md) |
+| How should ordinary successful self-management be studied? | [Studying ordinary success](https://github.com/Novum-Graphia-Research/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/SAFETY_II_METHODS.md) |
+| How do continuity concerns cross organizational boundaries? | [Organizational interfaces](https://github.com/Novum-Graphia-Research/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/CROSS_ORGANIZATION_CONTINUITY.md) |
 
 These are exploratory records, with differing levels of source access and review.
 They are leads for critical assessment, not an audited systematic review. Formal

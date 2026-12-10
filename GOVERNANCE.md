@@ -6,13 +6,13 @@ Project LIVE exists to return human life, attention and capability through bette
 
 Project LIVE is developed by **Novum Graphia Research AB**. The company affiliation
 does not change existing contributor rights or imply independent governance.
-A [company GitHub organization and repository transition](docs/governance/ORGANIZATION_OPTIONS.md)
-is proposed; repository ownership and permissions remain as recorded below until
-the transfer is executed and verified.
+The repository moved to [Novum-Graphia-Research](https://github.com/Novum-Graphia-Research)
+on 10 December 2026. The [transition record](docs/governance/ORGANIZATION_OPTIONS.md)
+distinguishes verified continuity from remaining administrative checks.
 
 ## Current authority and roles
 
-This is initially a maintainer-led project. The repository is owned by the personal GitHub account **[@thebookoftheway3](https://github.com/thebookoftheway3)**, the sole verified administrator and current maintainer. That account currently handles security coordination and release decisions as well. No committee, additional maintainer or independent security team is established. See the dated [security baseline](docs/security/BASELINE.md) for verified access and enforcement.
+This is initially a maintainer-led project. The repository is owned by **Novum-Graphia-Research**. Development, maintenance and CODEOWNERS responsibility remain with **[@thebookoftheway3](https://github.com/thebookoftheway3)**. The repository access page confirms administrator access through organization ownership and direct write access. One organization member and no team access were observed on 10 December 2026. That account currently handles security coordination and release decisions as well. No committee, additional maintainer or independent security team is established. See the dated [security baseline](docs/security/BASELINE.md) for verified access and enforcement.
 
 | Role | Responsibility and authority |
 | --- | --- |
@@ -38,9 +38,9 @@ Security-boundary, governance, permissions and release-authority changes need ex
 
 Anyone may nominate a willing contributor, including themselves, in a public governance issue. Describe sustained contributions, review judgement, collaboration, security awareness, proposed scope, affiliations and conflicts. Allow at least fourteen calendar days for feedback. The current maintainer records the decision and the nominee's explicit acceptance; an administrator then grants only the permissions needed in a separately authorized action. Update this roster and CODEOWNERS through a PR. Review or triage responsibility should normally precede write access. Donations and volume of commits do not qualify someone automatically.
 
-Maintainers may step down. Inactivity, misuse of permissions, repeated misconduct or inability to meet responsibilities can justify removal. Document concerns, provide an opportunity to respond and seek review by uninvolved maintainers where available. Publish the decision and effective permission changes while protecting private reports. Administrators may suspend access promptly for an active compromise, then review the action. Appeals go to an uninvolved maintainer when one exists. Today no independent appeal body exists, and a personal-account owner cannot be removed by a document; this is a material governance limitation.
+Maintainers may step down. Inactivity, misuse of permissions, repeated misconduct or inability to meet responsibilities can justify removal. Document concerns, provide an opportunity to respond and seek review by uninvolved maintainers where available. Publish the decision and effective permission changes while protecting private reports. Administrators may suspend access promptly for an active compromise, then review the action. Appeals go to an uninvolved maintainer when one exists. Today no independent appeal body exists. Repository policy does not itself revoke an organization's administrative privileges; this remains a material governance limitation.
 
-As participation grows, recruit at least two independent maintainers with different affiliations where possible, establish an additional security contact and a second trained administrator, and test handover and recovery. Review roles and access at least every six months and after departures or incidents. Preserve public history, attribution and build instructions; establish reproducible release builds and recovery documentation before distributing releases. A future organization may improve continuity but requires the [separate transition review](docs/governance/ORGANIZATION_OPTIONS.md).
+As participation grows, recruit at least two independent maintainers with different affiliations where possible, establish an additional security contact and a second trained administrator, and test handover and recovery. Review roles and access at least every six months and after departures or incidents. Preserve public history, attribution and build instructions; establish reproducible release builds and recovery documentation before distributing releases. The organization provides an administrative home; it does not by itself establish independent review or a second administrator. See the [transition record](docs/governance/ORGANIZATION_OPTIONS.md).
 
 ## Conflicts, sponsorship and project capture
 

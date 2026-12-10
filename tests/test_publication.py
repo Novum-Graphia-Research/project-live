@@ -11,6 +11,7 @@ TOOL = Path(__file__).resolve().parents[1] / "tools" / "check_publication.py"
 SPEC = importlib.util.spec_from_file_location("publication", TOOL)
 publication = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(publication)
+BOT_SIGNOFF = "Signed-off-by: dependabot[bot] <" + "support" + "@" + "github.com>"
 
 
 class PublicationRules(unittest.TestCase):
@@ -29,6 +30,39 @@ class PublicationRules(unittest.TestCase):
     def test_correspondence_requires_multiple_headers(self):
         self.assertEqual(publication.findings("Subject: a modelling example"), [])
         self.assertIn("correspondence headers", publication.findings("From: Author\nTo: Reader"))
+
+    def test_public_bot_signoff_is_commit_message_only(self):
+        for ending in ("", "\n"):
+            message = "Update a dependency\n\n" + BOT_SIGNOFF + ending
+            self.assertEqual(publication.commit_message_findings(message), [])
+            self.assertEqual(publication.findings(message), ["email address"])
+
+    def test_bot_signoff_requires_exact_complete_line(self):
+        for line in (
+            BOT_SIGNOFF.replace("dependabot[bot]", "synthetic[bot]"),
+            BOT_SIGNOFF.replace("support", "synthetic"),
+            BOT_SIGNOFF.replace("github.com", "research.invalid"),
+            BOT_SIGNOFF.replace("github.com", "github.com.research.invalid"),
+            BOT_SIGNOFF.replace("Signed-off-by", "signed-off-by"),
+            "> " + BOT_SIGNOFF,
+            " " + BOT_SIGNOFF,
+            BOT_SIGNOFF + " extra text",
+        ):
+            with self.subTest(line=line):
+                self.assertIn("email address", publication.commit_message_findings(line))
+
+    def test_bot_signoff_does_not_hide_other_message_findings(self):
+        cases = (
+            ("synthetic" + "@" + "research.invalid", "email address"),
+            ("synthetic" + "@" + "github.com", "email address"),
+            ("+1 " + "202 555 0100", "international phone number"),
+            ("-----BEGIN " + "PRIVATE KEY-----", "private key"),
+            ("From: Synthetic\nTo: Reader", "correspondence headers"),
+        )
+        for payload, rule in cases:
+            for message in (payload + "\n" + BOT_SIGNOFF, BOT_SIGNOFF + "\n" + payload):
+                with self.subTest(rule=rule):
+                    self.assertIn(rule, publication.commit_message_findings(message))
 
     def test_removed_content_not_scanned_as_addition(self):
         address = "synthetic" + "@" + "research.invalid"
@@ -117,6 +151,41 @@ class PublicationGit(unittest.TestCase):
         path = self.repo / "message"
         path.write_text("Synthetic " + "person" + "@" + "research.invalid")
         self.assertEqual(self.check("--message-file", str(path)).returncode, 1)
+
+    def test_bot_signoff_in_range_and_message_hook(self):
+        message = "Update a synthetic dependency\n\n" + BOT_SIGNOFF
+        self.write("research.md", "General question\n")
+        self.commit(message)
+        self.assertEqual(self.check("--range", self.base, "HEAD").returncode, 0)
+        path = self.repo / "message"
+        path.write_text(message)
+        self.assertEqual(self.check("--message-file", str(path)).returncode, 0)
+        address = "synthetic" + "@" + "research.invalid"
+        path.write_text(message + "\n" + address)
+        result = self.check("--message-file", str(path))
+        self.assertEqual(result.returncode, 1)
+        self.assertNotIn(address, result.stdout + result.stderr)
+
+    def test_bot_message_does_not_exempt_file_content(self):
+        self.write("research.md", BOT_SIGNOFF + "\n")
+        self.git("add", ".")
+        self.assertEqual(self.check("--staged").returncode, 1)
+        self.commit("Update synthetic data\n\n" + BOT_SIGNOFF)
+        result = self.check("--range", self.base, "HEAD")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("email address", result.stdout)
+        self.assertNotIn(BOT_SIGNOFF, result.stdout + result.stderr)
+
+    def test_bot_signoff_does_not_hide_removed_message_content(self):
+        address = "synthetic" + "@" + "research.invalid"
+        self.write("research.md", "First synthetic observation\n")
+        self.commit("Synthetic message " + address + "\n\n" + BOT_SIGNOFF)
+        self.write("research.md", "Second synthetic observation\n")
+        self.commit("Synthetic replacement\n\n" + BOT_SIGNOFF)
+        result = self.check("--range", self.base, "HEAD")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("message: email address", result.stdout)
+        self.assertNotIn(address, result.stdout + result.stderr)
 
     def test_binary_requires_review(self):
         (self.repo / "sample.bin").write_bytes(b"\0synthetic")

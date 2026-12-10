@@ -103,7 +103,7 @@ See the [CI and assurance review](../../docs/assurance/CI_REVIEW.md) for automat
 
 ## Repositories and contributions
 
-- [Project LIVE](https://github.com/thebookoftheway3/project-live): public design, sensing, shadow evaluation and synthetic tests.
+- [Project LIVE](https://github.com/Novum-Graphia-Research/project-live): public design, sensing, shadow evaluation and synthetic tests.
 - [LoopWorkspace fork](https://github.com/thebookoftheway3/LoopWorkspace): upstream build workspace and pinned components.
 - [Loop fork](https://github.com/thebookoftheway3/Loop): upstream application source for reviewed modifications.
 
