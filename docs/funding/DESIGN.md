@@ -1,6 +1,7 @@
 # Public funding watch: implementation decision
 
-Status: implementation proposed for maintainer review. Supports community reuse
+Status: implementation merged in PR #34; operational status is recorded in
+[the funding guide](README.md). Supports community reuse
 under [R20](../requirements/LEDGER.md), following the project owner's request for
 shared funding awareness without a budget.
 

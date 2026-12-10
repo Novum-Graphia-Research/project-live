@@ -1,5 +1,7 @@
 # Repository security baseline and administrator actions
 
+Current migration status: see the [10 December 2026 transfer record](../governance/ORGANIZATION_OPTIONS.md). The observations below remain a historical snapshot.
+
 Snapshot: **24 October 2026**, repository `thebookoftheway3/project-live`, public `main` at `0a99fa78ed9d2a7c818f90933afc93a448375de5`. Scope: repository configuration and tracked source, not a penetration test, exhaustive history scan, clinical assessment or upstream audit. The GitHub connector verified repository identity and PR #2; authenticated, read-only `gh api` requests inspected administrative endpoints unavailable through that connector. No settings or privileges were changed.
 
 ## Verified observations

@@ -1,11 +1,3 @@
-# Organization profile draft
-
-Proposed public text for the company organization's `.github/profile/README.md`.
-This draft does not create that repository or assert that an organization exists.
-Update the project link to its verified destination after transfer.
-
----
-
 # Novum Graphia Research AB
 
 **Research and engineering for human capability.**
@@ -20,7 +12,14 @@ Beginning with diabetes, Project LIVE connects research on learning, attention a
 continuity with Surfer OS engineering: context-aware systems that preserve
 uncertainty and make their reasoning and evidence open to examination.
 
-[Explore Project LIVE](https://github.com/thebookoftheway3/project-live)
+[Explore Project LIVE](https://github.com/Novum-Graphia-Research/project-live)
+
+| Start here | What you will find |
+| --- | --- |
+| [Research programme](https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/research) | Questions, literature, study development and evidence status |
+| [Engineering](https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/engineering) | Surfer OS, implementation and reproducible verification |
+| [Funding watch](https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding) | Public opportunities, deadlines and calendar/feed subscriptions |
+| [Contribute](https://github.com/Novum-Graphia-Research/project-live/blob/main/CONTRIBUTING.md) | How to propose, review and develop the work |
 
 ## How we work
 

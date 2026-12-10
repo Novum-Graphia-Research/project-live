@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "repository_url": "https://github.com/thebookoftheway3/project-live",
-  "feed_base_url": "https://raw.githubusercontent.com/thebookoftheway3/project-live/main/docs/funding",
+  "repository_url": "https://github.com/Novum-Graphia-Research/project-live",
+  "feed_base_url": "https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding",
   "opportunities": [
     {
       "id": "nlnet-2027-01",

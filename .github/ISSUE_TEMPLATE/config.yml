@@ -1,5 +1,5 @@
 blank_issues_enabled: true
 contact_links:
   - name: Security vulnerability reporting
-    url: https://github.com/thebookoftheway3/project-live/security/policy
+    url: https://github.com/Novum-Graphia-Research/project-live/security/policy
     about: Read the policy for private reporting availability; never post vulnerability details publicly.
