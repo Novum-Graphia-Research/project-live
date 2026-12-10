@@ -1,0 +1,35 @@
+name: Funding opportunity or correction
+description: Share a public call, deadline change or eligibility correction.
+title: "[Funding] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use public official sources. Do not include private correspondence, applicant contact details, health information or financial records. Inclusion does not imply eligibility or endorsement."
+  - type: input
+    id: source
+    attributes:
+      label: Official call URL
+      description: Link to the funder, including the call year or identifier.
+    validations:
+      required: true
+  - type: textarea
+    id: deadline
+    attributes:
+      label: Dates and required stages
+      description: Opening, LOI, nomination and final deadline, with cutoff time and timezone. State unknown or preliminary when appropriate.
+    validations:
+      required: true
+  - type: textarea
+    id: eligibility
+    attributes:
+      label: Who can apply?
+      description: Country, organization type, career stage, partners, licensing and other restrictions. This can be useful to followers even if Project LIVE cannot apply.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Relevance, change and verification date
+      description: What is new or wrong, when you checked it, and why it fits research, open engineering or the community.
+    validations:
+      required: true

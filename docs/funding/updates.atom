@@ -1,0 +1,238 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
+  <title>Project LIVE funding updates</title>
+  <updated>2026-12-10T12:00:00Z</updated>
+  <link href="https://raw.githubusercontent.com/thebookoftheway3/project-live/main/docs/funding/updates.atom" rel="self" />
+  <link href="https://github.com/thebookoftheway3/project-live/tree/main/docs/funding" />
+  <author>
+    <name>Project LIVE contributors</name>
+  </author>
+  <entry>
+    <id>urn:uuid:8a6bc6ed-5489-5c15-8e50-b992fc503782</id>
+    <title>NLnet January 2027 call</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://nlnet.nl/propose/" />
+    <content type="text">Initial verified listing. This is the current NLnet call, not confirmation of fit with a particular fund.
+
+Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated by funder.
+Who: Primarily technical development released under open licences. Select an eligible theme fund; open source alone is not sufficient.
+Where: Fund-specific; EU-supported funds require a European dimension
+Next: Check fund scope and NLnet's generative-AI policy before preparing any application; human authorship is required, with a specific accessibility exception.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://nlnet.nl/propose/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:dfae454b-64f2-5add-9d54-f822bc672f78</id>
+    <title>Vinnova Innovativa Startups 2026</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/" />
+    <content type="text">Initial listing; inclusion does not assert Project LIVE's eligibility.
+
+Deadline: 2027-01-12T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET).
+Who: Swedish limited companies no older than ten years, at most ten employees, subject to turnover/balance-sheet and distribution limits. Check all conditions at decision date.
+Where: Sweden
+Next: Community opportunity: check company age and every eligibility condition before investing application work.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:7569b8c4-0399-5664-b878-ee98c6098f37</id>
+    <title>EFSD / Novo diabetes research in Europe</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-novo-nordisk-as-programme-for-diabetes-research-in-europe-call/" />
+    <content type="text">Initial verified listing with non-profit and collaborator restrictions.
+
+Deadline: 2027-02-01T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated by funder.
+Who: Eligible investigators at non-profit institutions. General rules exclude industry-employed collaborators unless the programme specifies otherwise.
+Where: Europe and associated countries under EFSD rules
+Next: Verify host status, investigator eligibility and permitted company involvement; do not assume a company-academic consortium is eligible.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-novo-nordisk-as-programme-for-diabetes-research-in-europe-call/
+https://www.europeandiabetesfoundation.org/help-and-resources/general-regulations/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:1d9db6eb-cc79-5ad9-bce2-d11efddf0cc4</id>
+    <title>Vinnova future innovative life science solutions</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtidens-innovativa-losningar-inom-2026-01895" />
+    <content type="text">Initial verified listing.
+
+Deadline: 2027-02-09T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET).
+Who: At least three participating actors with company and academia represented; review independence and Swedish funding conditions.
+Where: Sweden; check establishment rules for funded parties
+Next: Check technical scope, independent parties, research host and consortium readiness before a go/no-go decision.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtidens-innovativa-losningar-inom-2026-01895</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:954598de-3fee-50c0-810e-e6f5e71d4c9a</id>
+    <title>EFSD / Lilly Young Investigator Research Award</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-lilly-young-investigator-research-award-programme/" />
+    <content type="text">Initial verified listing.
+
+Deadline: 2027-02-15T12:00:00+01:00 (confirmed). 12:00 CET on the call page.
+Who: Early-career scientists and clinicians; check the seven-year qualification window, position requirements, institutional status and existing EFSD awards.
+Where: Europe and associated countries under EFSD rules
+Next: Check the named applicant's career eligibility and institutional conditions. This is not a general company grant.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-lilly-young-investigator-research-award-programme/
+https://www.europeandiabetesfoundation.org/help-and-resources/general-regulations/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:d2ef5e8e-b597-52ca-a393-d40839e0ce6b</id>
+    <title>Forte project grants 2027</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027" />
+    <content type="text">Initial listing of a planned call; dates and rules are preliminary.
+
+Deadline: 2027-03-02T14:00:00+01:00 (preliminary). 14:00 on Swedish page, interpreted as Europe/Stockholm; all information marked preliminary.
+Who: Principal applicant must hold a doctorate by closing; health, working life or welfare scope. Final conditions await opening.
+Where: Sweden; check administering organization conditions
+Next: Re-read the final call when it opens; assess fit of human adaptation and treatment-burden research.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:6d29c1a4-2f8d-5814-89d7-1eb3e008c924</id>
+    <title>Eurostars spring 2027, call 12</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/eurostars/eurostars-spring-2027-call-12/" />
+    <content type="text">Initial listing; opens 17 December 2026.
+
+Deadline: 2027-03-04T14:00:00+01:00 (confirmed). 14:00 on Vinnova page, interpreted as Europe/Stockholm (CET); verify central submission portal.
+Who: Innovative SME-led international R&amp;D. Swedish and other national agencies apply separate recipient and financial eligibility conditions.
+Where: International Eurostars consortium; national funding rules apply
+Next: Verify central and every partner's national rules, consortium composition and any earlier local submission steps.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://www.vinnova.se/en/calls-for-proposals/eurostars/eurostars-spring-2027-call-12/
+https://www.vinnova.se/eurostars/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:7f51356b-65a8-51f6-a88d-8979a311ff1c</id>
+    <title>Swedish Research Council medicine and health project grant</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidrag-inom-medicin-och-halsa.html" />
+    <content type="text">Initial advance notice; calendar entry is a date reminder, not a midnight deadline.
+
+Deadline: 2027-03-09 (preliminary). Announcement gives dates only; cutoff time and timezone not verified.
+Who: Researcher-led project; full 2027 investigator and administering-organization conditions not yet published on the announcement.
+Where: Sweden
+Next: Check full call at opening and replace date-only reminder with verified cutoff if published.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidrag-inom-medicin-och-halsa.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:b8b064d4-7888-52e6-ac91-9db840d3bf26</id>
+    <title>Almi verification support</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.almi.se/lan-finansiering/verifieringsmedel/" />
+    <content type="text">Initial rolling lead; availability must be confirmed locally.
+
+Deadline: rolling (rolling). No fixed national cutoff verified.
+Who: Innovation verification subject to Almi assessment and available regional support; not an automatic prototype-development award.
+Where: Sweden; regional availability
+Next: Check regional availability and eligible verification work before commissioning activity.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://www.almi.se/lan-finansiering/verifieringsmedel/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:bbf758aa-5015-5ced-9f15-ebfd2733d53c</id>
+    <title>DFG individual research grants</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/research-grants" />
+    <content type="text">Initial rolling research lead.
+
+Deadline: rolling (rolling). Individual research grants accept proposals at any time.
+Who: Qualified researchers, normally with a doctorate, at eligible research institutions. Verify institution and applicant status.
+Where: Germany; DFG institutional eligibility applies
+Next: Assess German research-host eligibility and fit before treating this as a collaborative funding route.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/research-grants</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:447cc492-0aba-5784-805d-fcdb43bb7da4</id>
+    <title>Swedish Diabetes Foundation next research call</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.diabetes.se/forskning/diabetesfonden/forskningsanslag-1/" />
+    <content type="text">Initial watchlist entry; not an open-call assertion.
+
+Deadline: unknown (unknown). Next deadline not verified.
+Who: Check next call's research affiliation and applicant rules; an earlier edition is not evidence of current eligibility.
+Where: Sweden
+Next: Watch for next call and register its actual deadline; do not extrapolate last year's dates.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://www.diabetes.se/forskning/diabetesfonden/forskningsanslag-1/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:c7cc4091-acda-56f0-b3fe-2eab3afda659</id>
+    <title>Diabetes UK funding schemes</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.diabetes.org.uk/our-research/for-researchers/applying-for-funding/funding-schemes" />
+    <content type="text">Initial international community watchlist.
+
+Deadline: unknown (unknown). Directory with several schemes; no single deadline.
+Who: Project, pilot, career and strategic schemes have different applicant requirements.
+Where: United Kingdom; scheme-specific host rules
+Next: Review individual scheme pages and record new calls separately, including preliminary stages.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://www.diabetes.org.uk/our-research/for-researchers/applying-for-funding/funding-schemes</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:331f369e-3265-53b4-a531-d3e96383f670</id>
+    <title>Breakthrough T1D research funding opportunities</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.breakthrought1d.org/explore-research/funding-opportunities/" />
+    <content type="text">Initial watchlist covering academic and company routes separately.
+
+Deadline: unknown (unknown). Funding directory; each mechanism has its own process.
+Who: Separate investigator, training and industry programmes; IDDP addresses eligible for-profit research organizations.
+Where: International; mechanism-specific rules
+Next: Check priority alignment, geography, preliminary enquiry or LOI requirements and the current application portal.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://www.breakthrought1d.org/explore-research/funding-opportunities/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:7af2bd95-83d4-54b7-975e-dca59fdaeebe</id>
+    <title>American Diabetes Association funding opportunities</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://professional.diabetes.org/research-grants/current-funding-opportunities" />
+    <content type="text">Initial international community watchlist.
+
+Deadline: unknown (unknown). Directory includes closed cycles and new opportunities; no single deadline.
+Who: Check each award's institution, career stage, nomination and geographic conditions.
+Where: United States; award-specific eligibility
+Next: Triage individual calls. Do not mistake award start dates for submission deadlines or skip mandatory LOIs.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://professional.diabetes.org/research-grants/current-funding-opportunities</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:306db41a-c191-538c-8735-8ce0c30964d7</id>
+    <title>European Innovation Council programme watch</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en" />
+    <content type="text">Initial programme watch; no assumption that a particular maturity stage fits Project LIVE.
+
+Deadline: unknown (unknown). Programme directory; individual cutoffs and preliminary stages require separate records.
+Who: Pathfinder, Transition and Accelerator have different maturity, consortium and prior-result requirements. Check each scheme rather than treating EIC as one grant.
+Where: EU and eligible associated countries; scheme-specific rules
+Next: Triage the adopted 2027 work programme and live portal; distinguish short proposal, stage one, full proposal and batching dates.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:536f76cc-110b-554b-b2c3-721b87f7eaee</id>
+    <title>Horizon Europe Cluster 1 Health topic watch</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-1-health_en" />
+    <content type="text">Initial topic-discovery watch; no specific topic fit or deadline asserted.
+
+Deadline: unknown (unknown). Work programme and topic directory, not a single call deadline.
+Who: Topic and action-specific research consortia. Inspect expected outcomes, eligible participants and required expertise before assessing fit.
+Where: EU and eligible associated countries; topic-specific participation rules
+Next: Search the 2026-27 work programme and Funding and Tenders portal for suitable health-technology, self-management and care-system topics; register all submission stages.
+Verified: 2026-12-10. Check the official call before relying on this record.
+https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-1-health_en</content>
+  </entry>
+</feed>
