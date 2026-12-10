@@ -1,0 +1,482 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Project LIVE//Funding Watch//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Project LIVE funding opportunities
+BEGIN:VEVENT
+UID:urn:uuid:4d91a426-e05e-5907-be2b-6d6c3a0b91b3
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:NLnet January 2027 call — deadline
+DESCRIPTION:Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET expl
+ icitly stated by funder.\nWho: Primarily technical development released un
+ der open licences. Select an eligible theme fund\; open source alone is no
+ t sufficient.\nWhere: Fund-specific\; EU-supported funds require a Europea
+ n dimension\nNext: Check fund scope and NLnet's generative-AI policy befor
+ e preparing any application\; human authorship is required\, with a specif
+ ic accessibility exception.\nVerified: 2026-12-10. Check the official call
+  before relying on this record.\nhttps://nlnet.nl/propose/
+URL:https://nlnet.nl/propose/
+DTSTART:20270103T110000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:767f0a64-e0d3-5878-96f6-1419ed07b5c5
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Vinnova Innovativa Startups 2026 — deadline
+DESCRIPTION:Deadline: 2027-01-12T14:00:00+01:00 (confirmed). 14:00 on Swedi
+ sh call page\, interpreted as Europe/Stockholm (CET).\nWho: Swedish limite
+ d companies no older than ten years\, at most ten employees\, subject to t
+ urnover/balance-sheet and distribution limits. Check all conditions at dec
+ ision date.\nWhere: Sweden\nNext: Community opportunity: check company age
+  and every eligibility condition before investing application work.\nVerif
+ ied: 2026-12-10. Check the official call before relying on this record.\nh
+ ttps://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
+URL:https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
+DTSTART:20270112T130000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:aaf09d13-ad71-5a52-9410-bb7d0d04c320
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Vinnova Innovativa Startups 2026 — opens
+DESCRIPTION:Deadline: 2027-01-12T14:00:00+01:00 (confirmed). 14:00 on Swedi
+ sh call page\, interpreted as Europe/Stockholm (CET).\nWho: Swedish limite
+ d companies no older than ten years\, at most ten employees\, subject to t
+ urnover/balance-sheet and distribution limits. Check all conditions at dec
+ ision date.\nWhere: Sweden\nNext: Community opportunity: check company age
+  and every eligibility condition before investing application work.\nVerif
+ ied: 2026-12-10. Check the official call before relying on this record.\nh
+ ttps://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
+URL:https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:614c5b71-e8a5-5c12-87ee-a786f78a0bac
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:EFSD / Novo diabetes research in Europe — deadline
+DESCRIPTION:Deadline: 2027-02-01T12:00:00+01:00 (confirmed). 12:00 CET expl
+ icitly stated by funder.\nWho: Eligible investigators at non-profit instit
+ utions. General rules exclude industry-employed collaborators unless the p
+ rogramme specifies otherwise.\nWhere: Europe and associated countries unde
+ r EFSD rules\nNext: Verify host status\, investigator eligibility and perm
+ itted company involvement\; do not assume a company-academic consortium is
+  eligible.\nVerified: 2026-12-10. Check the official call before relying o
+ n this record.\nhttps://www.europeandiabetesfoundation.org/programmes/prog
+ ramme-calls/efsd-and-novo-nordisk-as-programme-for-diabetes-research-in-eu
+ rope-call/\nhttps://www.europeandiabetesfoundation.org/help-and-resources/
+ general-regulations/
+URL:https://www.europeandiabetesfoundation.org/programmes/programme-calls/e
+ fsd-and-novo-nordisk-as-programme-for-diabetes-research-in-europe-call/
+DTSTART:20270201T110000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:688079d1-a84a-5f1c-aa13-9d7f25cf313e
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Vinnova future innovative life science solutions — deadline
+DESCRIPTION:Deadline: 2027-02-09T14:00:00+01:00 (confirmed). 14:00 on Swedi
+ sh call page\, interpreted as Europe/Stockholm (CET).\nWho: At least three
+  participating actors with company and academia represented\; review indep
+ endence and Swedish funding conditions.\nWhere: Sweden\; check establishme
+ nt rules for funded parties\nNext: Check technical scope\, independent par
+ ties\, research host and consortium readiness before a go/no-go decision.\
+ nVerified: 2026-12-10. Check the official call before relying on this reco
+ rd.\nhttps://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framt
+ idens-innovativa-losningar-inom-2026-01895
+URL:https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtid
+ ens-innovativa-losningar-inom-2026-01895
+DTSTART:20270209T130000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:f10b839c-60c5-5bd2-b52b-0bb8baaff815
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Vinnova future innovative life science solutions — opens
+DESCRIPTION:Deadline: 2027-02-09T14:00:00+01:00 (confirmed). 14:00 on Swedi
+ sh call page\, interpreted as Europe/Stockholm (CET).\nWho: At least three
+  participating actors with company and academia represented\; review indep
+ endence and Swedish funding conditions.\nWhere: Sweden\; check establishme
+ nt rules for funded parties\nNext: Check technical scope\, independent par
+ ties\, research host and consortium readiness before a go/no-go decision.\
+ nVerified: 2026-12-10. Check the official call before relying on this reco
+ rd.\nhttps://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framt
+ idens-innovativa-losningar-inom-2026-01895
+URL:https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtid
+ ens-innovativa-losningar-inom-2026-01895
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:c6b21a00-a919-50fa-a4d6-fea2d36492d8
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:EFSD / Lilly Young Investigator Research Award — deadline
+DESCRIPTION:Deadline: 2027-02-15T12:00:00+01:00 (confirmed). 12:00 CET on t
+ he call page.\nWho: Early-career scientists and clinicians\; check the sev
+ en-year qualification window\, position requirements\, institutional statu
+ s and existing EFSD awards.\nWhere: Europe and associated countries under
+  EFSD rules\nNext: Check the named applicant's career eligibility and inst
+ itutional conditions. This is not a general company grant.\nVerified: 2026
+ -12-10. Check the official call before relying on this record.\nhttps://ww
+ w.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-lilly
+ -young-investigator-research-award-programme/\nhttps://www.europeandiabete
+ sfoundation.org/help-and-resources/general-regulations/
+URL:https://www.europeandiabetesfoundation.org/programmes/programme-calls/e
+ fsd-and-lilly-young-investigator-research-award-programme/
+DTSTART:20270215T110000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:4ad8e675-f8b2-510d-bd2b-bb8cff736f37
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:PRELIMINARY: Forte project grants 2027 — deadline
+DESCRIPTION:Deadline: 2027-03-02T14:00:00+01:00 (preliminary). 14:00 on Swe
+ dish page\, interpreted as Europe/Stockholm\; all information marked preli
+ minary.\nWho: Principal applicant must hold a doctorate by closing\; healt
+ h\, working life or welfare scope. Final conditions await opening.\nWhere:
+  Sweden\; check administering organization conditions\nNext: Re-read the f
+ inal call when it opens\; assess fit of human adaptation and treatment-bur
+ den research.\nVerified: 2026-12-10. Check the official call before relyin
+ g on this record.\nhttps://forte.se/sok-finansiering/utlysningar/projektbi
+ drag-2027
+URL:https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027
+DTSTART:20270302T130000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:1af2cae8-6d82-5cef-af1d-396db43d62af
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:PRELIMINARY: Forte project grants 2027 — opens
+DESCRIPTION:Deadline: 2027-03-02T14:00:00+01:00 (preliminary). 14:00 on Swe
+ dish page\, interpreted as Europe/Stockholm\; all information marked preli
+ minary.\nWho: Principal applicant must hold a doctorate by closing\; healt
+ h\, working life or welfare scope. Final conditions await opening.\nWhere:
+  Sweden\; check administering organization conditions\nNext: Re-read the f
+ inal call when it opens\; assess fit of human adaptation and treatment-bur
+ den research.\nVerified: 2026-12-10. Check the official call before relyin
+ g on this record.\nhttps://forte.se/sok-finansiering/utlysningar/projektbi
+ drag-2027
+URL:https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:ff9962eb-d810-5001-a1dd-83da996360f4
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Eurostars spring 2027\, call 12 — deadline
+DESCRIPTION:Deadline: 2027-03-04T14:00:00+01:00 (confirmed). 14:00 on Vinno
+ va page\, interpreted as Europe/Stockholm (CET)\; verify central submissio
+ n portal.\nWho: Innovative SME-led international R&D. Swedish and other na
+ tional agencies apply separate recipient and financial eligibility conditi
+ ons.\nWhere: International Eurostars consortium\; national funding rules a
+ pply\nNext: Verify central and every partner's national rules\, consortium
+  composition and any earlier local submission steps.\nVerified: 2026-12-10
+ . Check the official call before relying on this record.\nhttps://www.vinn
+ ova.se/en/calls-for-proposals/eurostars/eurostars-spring-2027-call-12/\nht
+ tps://www.vinnova.se/eurostars/
+URL:https://www.vinnova.se/en/calls-for-proposals/eurostars/eurostars-sprin
+ g-2027-call-12/
+DTSTART:20270304T130000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:eee48393-4694-5cc5-946b-5c63aaa43a89
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Eurostars spring 2027\, call 12 — opens
+DESCRIPTION:Deadline: 2027-03-04T14:00:00+01:00 (confirmed). 14:00 on Vinno
+ va page\, interpreted as Europe/Stockholm (CET)\; verify central submissio
+ n portal.\nWho: Innovative SME-led international R&D. Swedish and other na
+ tional agencies apply separate recipient and financial eligibility conditi
+ ons.\nWhere: International Eurostars consortium\; national funding rules a
+ pply\nNext: Verify central and every partner's national rules\, consortium
+  composition and any earlier local submission steps.\nVerified: 2026-12-10
+ . Check the official call before relying on this record.\nhttps://www.vinn
+ ova.se/en/calls-for-proposals/eurostars/eurostars-spring-2027-call-12/\nht
+ tps://www.vinnova.se/eurostars/
+URL:https://www.vinnova.se/en/calls-for-proposals/eurostars/eurostars-sprin
+ g-2027-call-12/
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:36f9c0db-7708-57ce-80e1-0324a4a093bb
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:PRELIMINARY: TIME UNVERIFIED: Swedish Research Council medicine and
+  health project grant — deadline
+DESCRIPTION:Deadline: 2027-03-09 (preliminary). Announcement gives dates on
+ ly\; cutoff time and timezone not verified.\nWho: Researcher-led project\;
+  full 2027 investigator and administering-organization conditions not yet
+  published on the announcement.\nWhere: Sweden\nNext: Check full call at o
+ pening and replace date-only reminder with verified cutoff if published.\n
+ Verified: 2026-12-10. Check the official call before relying on this recor
+ d.\nhttps://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidr
+ ag-inom-medicin-och-halsa.html
+URL:https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidra
+ g-inom-medicin-och-halsa.html
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:77e2a62b-285f-50ff-874f-caba17c04ff1
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:PRELIMINARY: Swedish Research Council medicine and health project g
+ rant — opens
+DESCRIPTION:Deadline: 2027-03-09 (preliminary). Announcement gives dates on
+ ly\; cutoff time and timezone not verified.\nWho: Researcher-led project\;
+  full 2027 investigator and administering-organization conditions not yet
+  published on the announcement.\nWhere: Sweden\nNext: Check full call at o
+ pening and replace date-only reminder with verified cutoff if published.\n
+ Verified: 2026-12-10. Check the official call before relying on this recor
+ d.\nhttps://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidr
+ ag-inom-medicin-och-halsa.html
+URL:https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidra
+ g-inom-medicin-och-halsa.html
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+END:VEVENT
+END:VCALENDAR

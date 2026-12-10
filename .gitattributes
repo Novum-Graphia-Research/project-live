@@ -2,3 +2,5 @@
 wp1-deterministic-mmu-bridge/hardware-vendor/*.step binary
 # Nordic's original licence uses CRLF; preserve its hashed bytes.
 wp1-deterministic-mmu-bridge/hardware-vendor/License.txt -text whitespace=cr-at-eol
+# iCalendar uses CRLF by specification; preserve its text bytes in raw subscriptions.
+docs/funding/calendar.ics -text whitespace=cr-at-eol
