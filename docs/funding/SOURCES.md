@@ -1,6 +1,6 @@
 # Funding sources and coverage
 
-**Initial source review: 10 December 2026.** The register carries the verification
+**Initial source review: 10 December 2026; cross-sector expansion: 11 December 2026.** The register carries the verification
 date for each lead. These are discovery sources, not blanket eligibility claims.
 Use official call pages to add deadlines. Never copy a commercial aggregator's
 date without verifying it with the funder.
@@ -8,6 +8,11 @@ date without verifying it with the funder.
 | Geography / audience | Official source | What to check |
 | --- | --- | --- |
 | European open technology | [NLnet applications and theme funds](https://nlnet.nl/propose/) | Current theme, open licences, European dimension, human-authorship policy and exact cutoff. |
+| International individual builders | [Mozilla Fellowship 2027](https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/) and [FAQ](https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/) | Mandatory LOI, invitation-only full stage, public benefit, individual recipient, company connection, independent usability of open outputs and participation requirements. |
+| International open infrastructure | [Sovereign Tech Fund](https://www.sovereign.tech/programs/fund/) | Existing infrastructure with downstream users, history and community; not prototypes. Check commissioning process and exclusion of already publicly funded activities. |
+| Sweden — industrial AI and verification | [Cybersecurity, AI and resilience](https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens) and [cyber-physical development](https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892) | Separate calls: the former requires at least one company in a two-party consortium; the latter requires at least two industrial companies. Verify industrial need, funding conditions and independent parties. |
+| Sweden — access to expertise and testing | [Tillvaxtverket's EDIH directory](https://tillvaxtverket.se/tillvaxtverket/omtillvaxtverket/varauppdrag/allauppdrag/digitalainnovationshubbar.2407.html) | Services, test environments and investment support; confirm fees, capacity and any aid conditions with each hub. Do not equate service access with a cash grant. |
+| Civil society — Sweden and international projects | [Postkodlotteriets Stiftelse](https://postkodlotterietsstiftelse.se/sok-stod/ansok/) and [application guide](https://postkodlotterietsstiftelse.se/sok-stod/ansokningsguide/) | Eligible nonprofit project owner, public-benefit activities, genuine participation and at least four months' intended lead time. Standard support excludes companies and individuals. |
 | European research and innovation | [EIC 2027 programmes](https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en) | Pathfinder, Transition and Accelerator differ in maturity, prior results and applicant composition; check each application stage. |
 | European health research | [Horizon Europe Cluster 1 Health](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-1-health_en) | Discover suitable topics in the work programme, then verify every deadline and consortium condition in the Funding and Tenders portal. |
 | Sweden — companies and consortia | [Vinnova calls](https://www.vinnova.se/sok-finansiering/) | New calls, applicant age/entity restrictions, national establishment, consortium composition and opening dates. |
@@ -28,7 +33,43 @@ countries, local foundations, accessibility funding, research infrastructure,
 travel awards and open-science calls remain coverage gaps. Contributions should
 add these as verified sources rather than claim worldwide completeness.
 
+## Match the activity and the applicant
+
+Search by the work to be supported as well as by disease or industry: individual
+research and building time, reusable open components, industrial verification,
+accessible interaction, and community methods need different instruments. A
+relevant theme does not establish an eligible applicant or a ready consortium.
+Keep distinct work and its costs identifiable across awards.
+
+The 11 December expansion records Mozilla's two application stages separately.
+Its December LOI cutoff converts unambiguously to 18 December at 08:59 in
+Stockholm. The full-stage announcement says Pacific time with a UTC-8 offset in
+March, when Pacific daylight saving normally applies. That stage remains a
+date-only Stockholm reminder until the funder confirms the exact cutoff.
+
+The current [NLnet call](https://nlnet.nl/news/2026/20261103-call.html) names Restack
+and CodeSupply. Check [policy 2.0](https://nlnet.nl/foundation/policies/generativeAI/2.0/)
+before preparing work: its GenAI restrictions cover proposals and funded
+artefacts, not just application wording. Read-only assistance and non-GenAI
+automation are treated differently; significant existing generated code must be
+disclosed. A past fund title or development workflow is not evidence of present fit.
+
+Some plausible leads were screened out of immediate research funding:
+
+- [Allmanna arvsfonden explicitly excludes research projects](https://www.arvsfonden.se/ansoka/projektstod/krav-for-projektstod/avslagsskal-for-projektstod-och-effektstod).
+  A distinct participatory development project would need its own eligible owner,
+  target group and purpose; do not relabel research to bypass that restriction.
+- Sovereign Tech Fund requires established infrastructure and downstream use.
+  It is a later maturity route for reusable components, not initial prototype money.
+- The [PTS competition portal](https://innovation.pts.se/InnovationGrant/create)
+  still displays a closed 2023 competition. No new call was verified in this review.
+
 ## Source-review record
+
+See the [11 December 2026 review](reviews/2026-12-11.md) for the comparison
+baseline, source coverage, unresolved retrieval gaps and next review dates.
+It records a source check, not an assurance of applicant eligibility or publication
+on the default branch.
 
 For each review, record in the PR which sources were read, what changed, pages
 that could not be retrieved, and sources searched without finding a relevant
