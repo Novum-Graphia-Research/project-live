@@ -5,25 +5,27 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Project LIVE funding opportunities
 BEGIN:VEVENT
 UID:urn:uuid:4d91a426-e05e-5907-be2b-6d6c3a0b91b3
-DTSTAMP:20261211T000000Z
-LAST-MODIFIED:20261211T000000Z
-SEQUENCE:2
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:NLnet January 2027 call: Restack and CodeSupply — deadline
 DESCRIPTION:Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET expl
- icitly stated by funder.\nWho: Technical open-source development within th
- e current theme funds. Restack targets the open internet stack\, including
-  local-first infrastructure\; open source alone is not sufficient. Europea
- n-dimension requirements apply.\nWhere: Fund-specific\; EU-supported funds
-  require a European dimension\nNext: Check theme and workflow compatibilit
- y first. Policy 2.0 prohibits GenAI-written proposals and GenAI-produced f
- unded artefacts\; read-only use is allowed. Disclose significant pre-exist
- ing AI-generated code. Non-GenAI automation is distinct. Check the narrow
-  application accessibility exception directly.\nVerified: 2026-12-11. Chec
- k the official call before relying on this record.\nhttps://nlnet.nl/news/
- 2026/20261103-call.html\nhttps://nlnet.nl/restack/\nhttps://nlnet.nl/resta
- ck/eligibility/\nhttps://nlnet.nl/foundation/policies/generativeAI/2.0/
+ icitly stated by funder.\nWho: Open internet-stack development under open
+  licences and a strong European dimension. Restack excludes GenAI projects
+  unless already used by over one million active human users and directly r
+ elevant to the stack. Non-GenAI machine learning and automation may qualif
+ y. CodeSupply has its own theme conditions.\nWhere: Fund-specific\; EU-sup
+ ported funds require a European dimension\nNext: Check theme and workflow
+  compatibility first. Policy 2.0 prohibits GenAI-written proposals and Gen
+ AI-produced funded artefacts\; read-only use is allowed. Disclose signific
+ ant pre-existing AI-generated code. Non-GenAI automation is distinct. Chec
+ k the narrow application accessibility exception directly.\nVerified: 2026
+ -12-11. Check the official call before relying on this record.\nhttps://nl
+ net.nl/news/2026/20261103-call.html\nhttps://nlnet.nl/restack/\nhttps://nl
+ net.nl/restack/eligibility/\nhttps://nlnet.nl/foundation/policies/generati
+ veAI/2.0/
 URL:https://nlnet.nl/news/2026/20261103-call.html
 DTSTART:20270103T110000Z
 BEGIN:VALARM
@@ -793,5 +795,726 @@ URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
  1/effektiv-produktutveckling-av-2026-01892
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:3ef199e9-a8ee-585b-94d1-b1baae988dee
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Breakthrough T1D Common Mechanisms: proposal — deadline
+DESCRIPTION:Deadline: 2027-01-07T17:00:00-05:00 (confirmed). 17:00 US Easte
+ rn Standard Time = 23:00 Europe/Stockholm..\nWho: Qualified investigators
+  with a relevant doctorate/equivalent and faculty/equivalent role. Academi
+ c and for-profit applicants can participate. Mechanistic research must add
+ ress T1D\, multiple sclerosis and lupus\; clinical trials excluded.\nWhere
+ : International\; no citizenship restriction\nNext: Community opportunity
+  for autoimmune-mechanism researchers. Check RMS360 proposal requirements
+  and industry documentation\; not a general diabetes-device grant.\nVerifi
+ ed: 2026-12-11. Check the official call before relying on this record.\nht
+ tps://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsR
+ FAFY27.pdf\nhttps://www.breakthrought1d.org/explore-research/funding-oppor
+ tunities/
+URL:https://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechan
+ ismsRFAFY27.pdf
+DTSTART:20270107T220000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:f34d8ae1-67ee-56d3-8a1b-1008022ed534
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Breakthrough T1D Innovative Awards: full proposal — deadline
+DESCRIPTION:Deadline: 2027-01-27T17:00:00-05:00 (confirmed). 17:00 Eastern
+  = 23:00 Europe/Stockholm..\nWho: Doctoral/medical degree or equivalent an
+ d faculty/equivalent position. High-risk\, testable T1D research\; prelimi
+ nary data not required. Incremental work and resource-only projects exclud
+ ed.\nWhere: US and international eligible non-profit/public hosts\nNext: C
+ heck host and investigator eligibility and research-strategy fit. Full app
+ lication directly through RMS360\; no separate LOI required.\nVerified: 20
+ 26-12-11. Check the official call before relying on this record.\nhttps://
+ www.breakthrought1d.org/wp-content/uploads/2026/12/FY27InnovativeRFA.pdf\n
+ https://www.breakthrought1d.org/explore-research/funding-opportunities/
+URL:https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27Innovati
+ veRFA.pdf
+DTSTART:20270127T220000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:81328086-a705-5967-a64f-a60a310891d6
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Breakthrough T1D Improving Lives: mandatory LOI — deadline
+DESCRIPTION:Deadline: 2027-05-06T17:00:00-04:00 (confirmed). 17:00 US Easte
+ rn daylight time = 23:00 Europe/Stockholm..\nWho: Normally non-profit/publ
+ ic institutions\; investigator requires doctoral/medical degree or equival
+ ent and faculty/equivalent position. Current round is restricted to Improv
+ ing Lives.\nWhere: International eligible research hosts\nNext: Assess str
+ ategy fit and host eligibility. LOI approval is required before an invited
+  full proposal\; later submission date is not yet verified.\nVerified: 202
+ 6-12-11. Check the official call before relying on this record.\nhttps://w
+ ww.breakthrought1d.org/explore-research/funding-opportunities/\nhttps://ww
+ w.breakthrought1d.org/wp-content/uploads/2026/04/GrantHandbook2026.pdf
+URL:https://www.breakthrought1d.org/explore-research/funding-opportunities/
+DTSTART:20270506T210000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:f24a75ea-e930-526f-9e5a-b50db12c2abb
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:EFSD / Novo Nordisk Foundation Future Leaders — deadline
+DESCRIPTION:Deadline: 2027-03-01T12:00:00+01:00 (confirmed). 12:00 midday C
+ ET explicitly stated..\nWho: Scientists/clinicians 7-12 years after most r
+ ecent PhD/MD\, with specified extensions. Non-profit host throughout award
+ \; academic career intent and one-award restriction apply.\nWhere: Europe
+  and EFSD associated countries\nNext: Check degree-window calculation\, in
+ stitutional support and existing EFSD awards before preparing a submission
+ .\nVerified: 2026-12-11. Check the official call before relying on this re
+ cord.\nhttps://www.europeandiabetesfoundation.org/programmes/programme-cal
+ ls/efsd-and-novo-nordisk-foundation-future-leaders-award-programme/
+URL:https://www.europeandiabetesfoundation.org/programmes/programme-calls/e
+ fsd-and-novo-nordisk-foundation-future-leaders-award-programme/
+DTSTART:20270301T110000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:f911913a-72a1-5904-a2dc-554c34036b82
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:TIME UNVERIFIED: EASD Rising Star / EFSD Fellowship — deadline
+DESCRIPTION:Deadline: 2027-03-15 (confirmed). Date confirmed\; cutoff clock
+  and timezone not stated on the reviewed call..\nWho: Non-profit employer\
+ ; paid-up EASD membership required. Up to seven years after most recent Ph
+ D/MSc/MD at the specified reference date\, with extensions\; one-award res
+ triction applies.\nWhere: Europe and EFSD associated countries\nNext: Veri
+ fy membership\, degree window and institutional documents\; obtain the exa
+ ct portal closing time. Do not assume midnight.\nVerified: 2026-12-11. Che
+ ck the official call before relying on this record.\nhttps://www.europeand
+ iabetesfoundation.org/programmes/programme-calls/easd-rising-star-symposiu
+ m-and-efsd-rising-star-fellowship-programme/
+URL:https://www.europeandiabetesfoundation.org/programmes/programme-calls/e
+ asd-rising-star-symposium-and-efsd-rising-star-fellowship-programme/
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:ac825723-e039-5fd3-95b8-f1f691bce883
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:EIC Pathfinder Open 2027: stage 1 — deadline
+DESCRIPTION:Deadline: 2027-02-25T17:00:00+01:00 (confirmed). 17:00 Brussels
+  local time\; CET in February\, CEST in September..\nWho: At least three i
+ ndependent entities in three countries: one EU member and two other EU/ass
+ ociated countries. Early-stage breakthrough research. Stage 2 is invitatio
+ n-only.\nWhere: EU and Horizon Europe associated countries\nNext: Check co
+ nsortium and commitment letters. Submit stage 1 first\; only shortlisted p
+ roposals proceed to the full stage.\nVerified: 2026-12-11. Check the offic
+ ial call before relying on this record.\nhttps://eic.ec.europa.eu/eic-fund
+ ing-opportunities/eic-pathfinder_en\nhttps://eic.ec.europa.eu/document/dow
+ nload/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Progr
+ amme.pdf
+URL:https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en
+DTSTART:20270225T160000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:3250f7ea-3765-5541-857b-80c1c025c665
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:EIC Pathfinder Open 2027: stage 1 — opens
+DESCRIPTION:Deadline: 2027-02-25T17:00:00+01:00 (confirmed). 17:00 Brussels
+  local time\; CET in February\, CEST in September..\nWho: At least three i
+ ndependent entities in three countries: one EU member and two other EU/ass
+ ociated countries. Early-stage breakthrough research. Stage 2 is invitatio
+ n-only.\nWhere: EU and Horizon Europe associated countries\nNext: Check co
+ nsortium and commitment letters. Submit stage 1 first\; only shortlisted p
+ roposals proceed to the full stage.\nVerified: 2026-12-11. Check the offic
+ ial call before relying on this record.\nhttps://eic.ec.europa.eu/eic-fund
+ ing-opportunities/eic-pathfinder_en\nhttps://eic.ec.europa.eu/document/dow
+ nload/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Progr
+ amme.pdf
+URL:https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:3b3fc623-b464-52d1-8250-482645808452
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:EIC Pathfinder Open 2027: stage 2 — deadline
+DESCRIPTION:Deadline: 2027-09-16T17:00:00+02:00 (confirmed). 17:00 Brussels
+  local time\; CET in February\, CEST in September..\nWho: At least three i
+ ndependent entities in three countries: one EU member and two other EU/ass
+ ociated countries. Early-stage breakthrough research. Stage 2 is invitatio
+ n-only.\nWhere: EU and Horizon Europe associated countries\nNext: Check co
+ nsortium and commitment letters. Submit stage 1 first\; only shortlisted p
+ roposals proceed to the full stage.\nVerified: 2026-12-11. Check the offic
+ ial call before relying on this record.\nhttps://eic.ec.europa.eu/eic-fund
+ ing-opportunities/eic-pathfinder_en\nhttps://eic.ec.europa.eu/document/dow
+ nload/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Progr
+ amme.pdf
+URL:https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en
+DTSTART:20270916T150000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:706ebac0-a260-527a-9b84-536e14625471
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:EIC Transition 2027 — deadline
+DESCRIPTION:Deadline: 2027-09-14T17:00:00+02:00 (confirmed). 17:00 Brussels
+  local time (CEST)..\nWho: Single eligible SME/start-up or research-perfor
+ ming entity. Must build on an eligible funded project result at the requir
+ ed maturity\; not open to any prior research.\nWhere: EU and Horizon Europ
+ e associated countries\nNext: Verify eligible prior project\, result right
+ s and TRL first. The page still links a 2026 eligible-project list\; check
+  the 2027 list and required letter of intent before applying.\nVerified: 2
+ 026-12-11. Check the official call before relying on this record.\nhttps:/
+ /eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en\nhttps://eic
+ .ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?fi
+ lename=EIC-2027-Work-Programme.pdf
+URL:https://eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en
+DTSTART:20270914T150000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:84a4c652-a52d-56e1-af24-69abb061f1b9
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:EIC Accelerator full-proposal batch 2027-01-20 — deadline
+DESCRIPTION:Deadline: 2027-01-20T17:00:00+01:00 (confirmed). 17:00 Brussels
+  local time..\nWho: Eligible company with short-proposal GO or approved Fa
+ st Track/Plug-In route\; see the short-proposal record.\nWhere: EU and eli
+ gible associated-country applicants\nNext: Confirm admission to the full s
+ tage and current portal requirements before choosing this batch.\nVerified
+ : 2026-12-11. Check the official call before relying on this record.\nhttp
+ s://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
+URL:https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
+DTSTART:20270120T160000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:0c2e7f38-0df9-5285-b696-967db43980b1
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:EIC Accelerator full-proposal batch 2027-03-17 — deadline
+DESCRIPTION:Deadline: 2027-03-17T17:00:00+01:00 (confirmed). 17:00 Brussels
+  local time..\nWho: Eligible company with short-proposal GO or approved Fa
+ st Track/Plug-In route\; see the short-proposal record.\nWhere: EU and eli
+ gible associated-country applicants\nNext: Confirm admission to the full s
+ tage and current portal requirements before choosing this batch.\nVerified
+ : 2026-12-11. Check the official call before relying on this record.\nhttp
+ s://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
+URL:https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
+DTSTART:20270317T160000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:cc79ad6f-65ab-50cc-9c9e-aa0a73c5d6a7
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:EIC Accelerator full-proposal batch 2027-09-01 — deadline
+DESCRIPTION:Deadline: 2027-09-01T17:00:00+02:00 (confirmed). 17:00 Brussels
+  local time..\nWho: Eligible company with short-proposal GO or approved Fa
+ st Track/Plug-In route\; see the short-proposal record.\nWhere: EU and eli
+ gible associated-country applicants\nNext: Confirm admission to the full s
+ tage and current portal requirements before choosing this batch.\nVerified
+ : 2026-12-11. Check the official call before relying on this record.\nhttp
+ s://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
+URL:https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
+DTSTART:20270901T150000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:ef09091f-fb35-5669-a7ee-85af5a2b0a88
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:EIC Accelerator full-proposal batch 2027-11-04 — deadline
+DESCRIPTION:Deadline: 2027-11-04T17:00:00+01:00 (confirmed). 17:00 Brussels
+  local time..\nWho: Eligible company with short-proposal GO or approved Fa
+ st Track/Plug-In route\; see the short-proposal record.\nWhere: EU and eli
+ gible associated-country applicants\nNext: Confirm admission to the full s
+ tage and current portal requirements before choosing this batch.\nVerified
+ : 2026-12-11. Check the official call before relying on this record.\nhttp
+ s://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
+URL:https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
+DTSTART:20271104T160000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:582bcda7-8a83-5ad6-b507-a21c75eaab1e
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:PRELIMINARY: Horizon Health: Virtual Human Twins\, TOOL-04 — dead
+ line
+DESCRIPTION:Deadline: 2027-09-16T17:00:00+02:00 (preliminary). Work program
+ me: 17:00 Brussels local time. Planned schedule retained as preliminary pe
+ nding readable live portal..\nWho: Multi-scale\, multi-organ models for pr
+ evention and diagnosis. Consortium and Annex B conditions still need porta
+ l verification\; a generic digital twin is not sufficient.\nWhere: EU/asso
+ ciated-country consortia\; topic permits US funding\nNext: Check clinical
+  scope\, consortium and current Annex B\; confirm opening and cutoff in po
+ rtal. Portal retrieval did not establish current status.\nVerified: 2026-1
+ 2-11. Check the official call before relying on this record.\nhttps://ec.e
+ uropa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call
+ /2026-2027/wp-4-health_horizon-2026-2027_en.pdf\nhttps://ec.europa.eu/info
+ /funding-tenders/opportunities/portal/screen/opportunities/topic-details/H
+ ORIZON-HLTH-2027-03-TOOL-04
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/
+ horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf
+DTSTART:20270916T150000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:b390d7fa-a358-5292-8bb5-3b5b4c7117a1
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:PRELIMINARY: Horizon Health: Virtual Human Twins\, TOOL-04 — open
+ s
+DESCRIPTION:Deadline: 2027-09-16T17:00:00+02:00 (preliminary). Work program
+ me: 17:00 Brussels local time. Planned schedule retained as preliminary pe
+ nding readable live portal..\nWho: Multi-scale\, multi-organ models for pr
+ evention and diagnosis. Consortium and Annex B conditions still need porta
+ l verification\; a generic digital twin is not sufficient.\nWhere: EU/asso
+ ciated-country consortia\; topic permits US funding\nNext: Check clinical
+  scope\, consortium and current Annex B\; confirm opening and cutoff in po
+ rtal. Portal retrieval did not establish current status.\nVerified: 2026-1
+ 2-11. Check the official call before relying on this record.\nhttps://ec.e
+ uropa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call
+ /2026-2027/wp-4-health_horizon-2026-2027_en.pdf\nhttps://ec.europa.eu/info
+ /funding-tenders/opportunities/portal/screen/opportunities/topic-details/H
+ ORIZON-HLTH-2027-03-TOOL-04
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/
+ horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:258dd7fa-05cd-5aeb-b32e-5ed333530396
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:TIME UNVERIFIED: ADA Scholars 2027 — deadline
+DESCRIPTION:Deadline: 2027-03-19 (confirmed). Date confirmed\; cutoff time
+  and timezone not published on the reviewed call..\nWho: ACGME residents\,
+  current/recent relevant fellows\, or clinicians/researchers within two ye
+ ars of fellowship/postdoctoral training. Not a company R&D grant.\nWhere:
+  US programme\; international applicant eligibility requires confirmation\
+ nNext: Check training-stage eligibility\, attendance requirements\, geogra
+ phic eligibility and exact closing time\; conference scholarship selection
+  is not automatic.\nVerified: 2026-12-11. Check the official call before r
+ elying on this record.\nhttps://professional.diabetes.org/research-grants/
+ current-funding-opportunities-ada-scholars
+URL:https://professional.diabetes.org/research-grants/current-funding-oppor
+ tunities-ada-scholars
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:440dceeb-ab87-5410-920e-db8b4a6cdbba
+DTSTAMP:20261211T070000Z
+LAST-MODIFIED:20261211T070000Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:ADA Scholars 2027 — opens
+DESCRIPTION:Deadline: 2027-03-19 (confirmed). Date confirmed\; cutoff time
+  and timezone not published on the reviewed call..\nWho: ACGME residents\,
+  current/recent relevant fellows\, or clinicians/researchers within two ye
+ ars of fellowship/postdoctoral training. Not a company R&D grant.\nWhere:
+  US programme\; international applicant eligibility requires confirmation\
+ nNext: Check training-stage eligibility\, attendance requirements\, geogra
+ phic eligibility and exact closing time\; conference scholarship selection
+  is not automatic.\nVerified: 2026-12-11. Check the official call before r
+ elying on this record.\nhttps://professional.diabetes.org/research-grants/
+ current-funding-opportunities-ada-scholars
+URL:https://professional.diabetes.org/research-grants/current-funding-oppor
+ tunities-ada-scholars
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
 END:VEVENT
 END:VCALENDAR

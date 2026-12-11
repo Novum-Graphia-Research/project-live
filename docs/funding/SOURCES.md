@@ -66,6 +66,11 @@ Some plausible leads were screened out of immediate research funding:
 
 ## Source-review record
 
+See the [11 December 2026 review](reviews/2026-12-11.md) for the comparison
+baseline, source coverage, unresolved retrieval gaps and next review dates.
+It records a source check, not an assurance of applicant eligibility or publication
+on the default branch.
+
 For each review, record in the PR which sources were read, what changed, pages
 that could not be retrieved, and sources searched without finding a relevant
 call. A dead page, search snippet or unchanged generated file does not establish
