@@ -2,237 +2,671 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
   <title>Project LIVE funding updates</title>
-  <updated>2026-12-10T12:00:00Z</updated>
+  <updated>2026-12-12T12:37:10Z</updated>
   <link href="https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom" rel="self" />
   <link href="https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding" />
   <author>
     <name>Project LIVE contributors</name>
   </author>
   <entry>
-    <id>urn:uuid:8a6bc6ed-5489-5c15-8e50-b992fc503782</id>
-    <title>NLnet January 2027 call</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://nlnet.nl/propose/" />
-    <content type="text">Initial verified listing. This is the current NLnet call, not confirmation of fit with a particular fund.
+    <id>urn:uuid:329abb4f-a0fa-50b6-83b9-1e19962f0d46</id>
+    <title>Vinnova future innovative life science solutions</title>
+    <updated>2026-12-12T12:37:10Z</updated>
+    <link href="https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtidens-innovativa-losningar-inom-2026-01895" />
+    <content type="text">Clarified consortium composition and the SME financial capacity test, including documentation for firms without filed accounts.
 
-Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated by funder.
-Who: Primarily technical development released under open licences. Select an eligible theme fund; open source alone is not sufficient.
-Where: Fund-specific; EU-supported funds require a European dimension
-Next: Check fund scope and NLnet's generative-AI policy before preparing any application; human authorship is required, with a specific accessibility exception.
-Verified: 2026-12-10. Check the official call before relying on this record.
-https://nlnet.nl/propose/</content>
+Deadline: 2027-02-09T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET).
+Who: At least three parties including a company and a university or university college. Check Swedish establishment and independence rules. Each SME needs net sales or equity of at least 25% of its own total eligible project costs.
+Where: Sweden; check establishment rules for funded parties
+Next: Check the consortium and each SME against the call. If no annual report has been filed, verify the required certificate from an auditor or authorized accounting consultant.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtidens-innovativa-losningar-inom-2026-01895</content>
   </entry>
   <entry>
-    <id>urn:uuid:dfae454b-64f2-5add-9d54-f822bc672f78</id>
+    <id>urn:uuid:f0db721d-ec96-5950-b011-94ec1fe08b4c</id>
+    <title>Forte project grants 2027</title>
+    <updated>2026-12-12T12:37:10Z</updated>
+    <link href="https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027" />
+    <content type="text">Recorded the approved host requirement and linked the separate mandatory signature stage. The call remains preliminary.
+
+Deadline: 2027-03-02T14:00:00+01:00 (preliminary). 14:00 on Swedish page, interpreted as Europe/Stockholm; all information marked preliminary.
+Who: Health, working life or welfare research. Principal applicant must hold a doctorate by closing and be employed by an approved administering organization at project start. Final conditions await opening.
+Where: Sweden; check administering organization conditions
+Next: Confirm the host in Prisma and recheck the final call at opening. Arrange host signature within seven calendar days after closing.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:19eb09a6-de9e-5b58-b688-2ce2c3051c14</id>
+    <title>Forte project grants 2027 — administering organization signature</title>
+    <updated>2026-12-12T12:37:10Z</updated>
+    <link href="https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027" />
+    <content type="text">Added a separate reminder for mandatory host signature based on the preliminary call. This is not a second application window.
+
+Deadline: 2027-03-09 (preliminary). Preliminary date calculated from the 2 March close plus seven calendar days. No separate signature cutoff time stated..
+Who: Mandatory for submitted proposals. The approved administering organization must sign the application in Prisma.
+Where: Sweden; check administering organization conditions
+Next: Arrange a signatory before submission. Verify the deadline in Prisma and confirm the signature was recorded. Recalculate if the call moves.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:e5d237ec-419c-580c-a998-3abce8af0334</id>
+    <title>Almi verification support</title>
+    <updated>2026-12-12T12:37:10Z</updated>
+    <link href="https://www.almi.se/lan-finansiering/verifieringsmedel/" />
+    <content type="text">Restored limits on prototypes, investments and production while retaining the individual-applicant route.
+
+Deadline: rolling (rolling). No fixed national cutoff verified.
+Who: New or established Swedish SMEs, subject to regional assessment and availability. Primarily external services to verify critical assumptions, not general product development or an automatic fixed-value check. Individuals can also qualify with a Swedish personal identity number, Swedish bank account and intent to start a Swedish business. Production and prototypes or investments creating lasting value are excluded.
+Where: Sweden; regional availability
+Next: Speak to a regional advisor before applying; confirm eligible activity and approval before commissioning work. Almi indicates up to a few weeks after a complete application.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://www.almi.se/lan-finansiering/verifieringsmedel/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:ccd79e60-82aa-527e-aa77-bffff54f9874</id>
+    <title>Swedish Diabetes Foundation next research call</title>
+    <updated>2026-12-12T12:37:10Z</updated>
+    <link href="https://www.diabetes.se/forskning/diabetesfonden/forskningsanslag-1/" />
+    <content type="text">Restored separate early-career conditions from the current general guidance. The next dated call remains unverified.
+
+Deadline: unknown (unknown). Next deadline not verified.
+Who: Current general page requires a doctoral principal applicant with at least half of salary paid in Sweden; recheck conditions for the next dated call. The current Ung forskare category requires a doctorate within five years at application, paid employment of at least 50% at a Swedish institution and evidence of research independence.
+Where: Sweden
+Next: Page lists an annual 20 June–15 September window but no explicit 2027 call. Keep next deadline unknown until the new edition is confirmed.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://www.diabetes.se/forskning/diabetesfonden/forskningsanslag-1/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:d242da32-a131-57d4-bf8e-96b308722941</id>
+    <title>European Innovation Council programme watch</title>
+    <updated>2026-12-12T12:37:10Z</updated>
+    <link href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en" />
+    <content type="text">Clarified approved direct routes to Accelerator full applications. Pathfinder Open retains its first stage and commitment letters.
+
+Deadline: unknown (unknown). Programme directory; individual cutoffs and preliminary stages require separate records.
+Who: Pathfinder, Transition and Accelerator have different maturity, consortium and prior-result requirements. Check each scheme rather than treating EIC as one grant.
+Where: EU and eligible associated countries; scheme-specific rules
+Next: Check the separate Pathfinder Open stages. Accelerator normally requires a short-proposal GO. Approved Fast Track or Plug-In routes allow direct full proposals. Transition requires eligible prior results. Verify live portals and maturity.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en
+https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf
+https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:f1ce2a14-e072-5d48-8f06-6a3c84d8d558</id>
+    <title>Vinnova efficient development of cyber-physical systems</title>
+    <updated>2026-12-12T12:37:10Z</updated>
+    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/" />
+    <content type="text">Restored project duration and the project-level funding ceiling.
+
+Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish call time, interpreted as Europe/Stockholm (CET).
+Who: At least two industrial companies. Industry-driven AI methods/tools across product development, requirements, verification and regulatory compliance; research bodies may also join. Duration 12–24 months. Support covers at most 50% of total eligible project costs.
+Where: Sweden; funded parties must meet Swedish entity/establishment rules
+Next: Confirm a shared industrial problem, participating companies, eligible costs and application/CV annexes before preparing a proposal.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:d54c7351-06ea-50d1-969a-06eb4dbea2df</id>
+    <title>Breakthrough T1D FY27 Innovative Awards — full proposal</title>
+    <updated>2026-12-12T12:37:10Z</updated>
+    <link href="https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27InnovativeRFA.pdf" />
+    <content type="text">Restored direct full submission and exclusions for incremental and resource-only work.
+
+Deadline: 2027-01-27T17:00:00-05:00 (confirmed). 17:00 Eastern explicitly stated in RFA; January EST = 23:00 CET.
+Who: Qualified doctoral/equivalent investigators with faculty/equivalent positions. Focused, testable high-risk T1D research; preliminary data not required. Not a direct for-profit company award. Merely incremental studies and resource generation alone are excluded.
+Where: US and foreign non-profit/public organizations
+Next: Submit the full proposal directly in RMS360. The RFA lists no separate LOI. Check host eligibility, templates and extra documentation for human-subject research.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27InnovativeRFA.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:0bc31659-f6be-5168-92c0-c1ca22b9ed13</id>
+    <title>ADA Scholars 2027 — career-development application</title>
+    <updated>2026-12-12T12:37:10Z</updated>
+    <link href="https://professional.diabetes.org/research-grants/current-funding-opportunities-ada-scholars" />
+    <content type="text">Restored ACGME accreditation for the resident route and clarified fellowship timing. Cutoff time and full geographic rules remain unconfirmed.
+
+Deadline: 2027-03-19 (confirmed). Date confirmed; cutoff time and timezone not published on the reviewed page.
+Who: Medical residents confirmed in an ACGME-accredited program, relevant fellows currently enrolled or finished within two years, or early-career clinicians or researchers within two years of fellowship or postdoctoral training. Career development, not a project grant.
+Where: US-oriented training criteria; full geographical eligibility not confirmed
+Next: Check exact career category, geographic conditions, event attendance and portal cutoff before relying on the date.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://professional.diabetes.org/research-grants/current-funding-opportunities-ada-scholars</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:6c29a803-4e50-58e1-9dd1-2a6f62008064</id>
+    <title>Mozilla Fellowship 2027: full application, invitation only</title>
+    <updated>2026-12-12T12:37:10Z</updated>
+    <link href="https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/" />
+    <content type="text">Confirmed the exact invitation-only cutoff against the call and RFP. Pacific daylight saving begins two days after the deadline.
+
+Deadline: 2027-03-13T08:59:00+01:00 (confirmed). 12 March 2027 at 23:59 Pacific (UTC-8), equivalent to 13 March at 08:59 CET in Stockholm..
+Who: Only shortlisted LOI applicants invited on 16 February 2027 may submit. This deadline does not reopen the initial application stage.
+Where: International; invited applicants only
+Next: Submit the mandatory December LOI first. Check for an invitation on 16 February before preparing the full submission.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/
+https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/
+https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:d9dfaffb-5842-55f1-bf48-48402c9ba524</id>
+    <title>Horizon Health NCD interventions: unresolved stage dates</title>
+    <updated>2026-12-12T12:37:10Z</updated>
+    <link href="https://hadea.ec.europa.eu/calls-proposals/innovative-healthcare-interventions-non-communicable-diseases_en" />
+    <content type="text">Retained the earlier verification date because the live portal was unreadable. The two preliminary stage records cover the readable agency and programme sources.
+
+Deadline: unknown (unknown). Conflicting official/indexed schedules: work programme and HaDEA show 17 February / 16 September 2027; indexed portal material shows 13 April / 22 September. Portal body was unreadable..
+Who: Research consortium addressing innovative NCD interventions. Full eligibility and submission portal require further verification.
+Where: Horizon Europe; Annex B and topic-specific country rules
+Next: Resolve dates through the live topic portal or national contact point. Separate stage records are tentative planning reminders using the earlier work-programme dates, not a resolution of the conflict.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://hadea.ec.europa.eu/calls-proposals/innovative-healthcare-interventions-non-communicable-diseases_en
+https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf
+https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-02-DISEASE-01-two-stage</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:29953a93-fe16-5460-ab8f-72f9773e7383</id>
+    <title>NLnet Restack / CodeSupply January 2027 call</title>
+    <updated>2026-12-12T07:03:05Z</updated>
+    <link href="https://nlnet.nl/propose/" />
+    <content type="text">Reconciled PR #40's source-verified Restack scope restriction with PR #41's authorship-policy detail; deadline unchanged.
+
+Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated by funder.
+Who: Open internet infrastructure (Restack) or software supply-chain technology (CodeSupply); assess actual fund scope and European dimension. GenAI policy 2.0 normally prohibits generated proposals and funded artefacts, including code; read-only review is permitted, with an accessibility exception. Restack separately excludes GenAI projects unless they exceed one million active human users and directly concern the stack; non-GenAI automation can be in scope.
+Where: Fund-specific; EU-supported funds require a European dimension
+Next: Check working-method compatibility before writing. Pre-existing AI-generated code is not automatically disqualifying but must be disclosed; do not manufacture a dependency boundary to evade the policy.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://nlnet.nl/propose/
+https://nlnet.nl/restack/
+https://nlnet.nl/codesupply/
+https://nlnet.nl/foundation/policies/generativeAI/2.0/
+https://nlnet.nl/foundation/policies/generativeAI/faq/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:60278387-1a0f-593a-a99f-1dc4518ee119</id>
+    <title>Diabetes UK funding schemes</title>
+    <updated>2026-12-12T07:03:05Z</updated>
+    <link href="https://www.diabetes.org.uk/our-research/for-researchers/applying-for-funding/funding-schemes" />
+    <content type="text">Reconciled the early-career scheme coverage from PR #40; the dated cutoff overrides stale open wording.
+
+Deadline: unknown (unknown). Directory with several schemes; no single deadline.
+Who: Project, pilot, career and strategic schemes have different applicant requirements.
+Where: United Kingdom; scheme-specific host rules
+Next: Both reviewed project and early-career small-grant rounds closed 4 December 2026 despite lingering open wording. Watch for a newly dated round; no 2027 deadline inferred.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://www.diabetes.org.uk/our-research/for-researchers/applying-for-funding/funding-schemes
+https://www.diabetes.org.uk/our-research/for-researchers/applying-for-funding/funding-schemes/project-grants
+https://www.diabetes.org.uk/our-research/for-researchers/applying-for-funding/funding-schemes/early-career-small-grants</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:73f62cc6-01c4-504a-8df4-edc31421198e</id>
+    <title>Horizon Europe Cluster 1 Health topic watch</title>
+    <updated>2026-12-12T07:03:05Z</updated>
+    <link href="https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-1-health_en" />
+    <content type="text">Reconciled earlier documented uncertainty: the adopted work programme does not resolve a conflicting unreadable live portal.
+
+Deadline: unknown (unknown). Work programme and topic directory, not a single call deadline.
+Who: Topic and action-specific research consortia. Inspect expected outcomes, eligible participants and required expertise before assessing fit.
+Where: EU and eligible associated countries; topic-specific participation rules
+Next: NCD stage reminders are preliminary because PR #40 recorded conflicting indexed dates and the live portal remains unreadable. Check clinical readiness, General Annexes and live topic conditions before relying on any date.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-1-health_en
+https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:1285023b-c490-5e88-9bc0-fd7f52f72a22</id>
+    <title>Horizon Health NCD interventions — stage 1</title>
+    <updated>2026-12-12T07:03:05Z</updated>
+    <link href="https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf" />
+    <content type="text">Corrected confirmed status to preliminary after reconciling PR #40's unresolved date conflict. HaDEA was re-read; the failed portal check is not marked verified.
+
+Deadline: 2027-02-17T17:00:00+01:00 (preliminary). Work-programme planning reminder at 17:00 Brussels local time; prior indexed portal dates conflict and the live portal remains unreadable. Not a resolved submission cutoff..
+Who: HORIZON-HLTH-2027-02-DISEASE-01-two-stage: completed clinical proof of concept, trial protocol and preliminary ethics/regulatory consultations required; general consortium rules also apply.
+Where: EU / eligible associated and topic-exception countries
+Next: Plan against the earlier work-programme date, but resolve the discrepancy with the live portal or national contact point before relying on it. See horizon-health-ncd-2027-date-conflict.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf
+https://hadea.ec.europa.eu/calls-proposals/innovative-healthcare-interventions-non-communicable-diseases_en</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:f58759e2-dd8d-5941-b496-9686ee4965eb</id>
+    <title>Horizon Health NCD interventions — stage 2</title>
+    <updated>2026-12-12T07:03:05Z</updated>
+    <link href="https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf" />
+    <content type="text">Corrected confirmed status to preliminary after reconciling PR #40's unresolved date conflict. HaDEA was re-read; the failed portal check is not marked verified.
+
+Deadline: 2027-09-16T17:00:00+02:00 (preliminary). Work-programme planning reminder at 17:00 Brussels local time; prior indexed portal dates conflict and the live portal remains unreadable. Not a resolved submission cutoff..
+Who: Continuation of HORIZON-HLTH-2027-02-DISEASE-01-two-stage; requires progression from first stage.
+Where: EU / eligible associated and topic-exception countries
+Next: Plan against the earlier work-programme date, but resolve the discrepancy with the live portal or national contact point before relying on it. See horizon-health-ncd-2027-date-conflict.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf
+https://hadea.ec.europa.eu/calls-proposals/innovative-healthcare-interventions-non-communicable-diseases_en</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:b2c028cc-f32f-5b7e-b278-d59eb9d585c3</id>
+    <title>Swedish Research Council clinical treatment studies 2027</title>
+    <updated>2026-12-12T07:03:05Z</updated>
+    <link href="https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlingsforskning.html" />
+    <content type="text">Newly recorded procedure/timing change announced earlier in 2026; not a claim that the call opened today.
+
+Deadline: unknown (unknown). Official announcement specifies January–February 2027 only; exact deadline and clock not verified.
+Who: Swedish clinical-research route. The 2027 procedure requires a full application directly and support letters from every participating region. Final investigator, host and study requirements await the actual call.
+Where: Sweden; exact 2027 administering-organization rules await full call
+Next: Plan the full submission and regional support letters before opening. January–February window announced; verify precise opening, deadline, timezone and 2027 eligibility. Do not rely on the previous two-stage procedure.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlingsforskning.html
+https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-utlysningsaret-2027---nyheter-och-datum.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:c35ca985-c541-557e-91d1-b84a36b340a0</id>
+    <title>Swedish Research Council clinical planning / feasibility 2027</title>
+    <updated>2026-12-12T07:03:05Z</updated>
+    <link href="https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlingsforskning.html" />
+    <content type="text">Newly recorded procedure/timing change announced earlier in 2026; not a claim that the call opened today.
+
+Deadline: unknown (unknown). Official announcement specifies January–February 2027 only; exact deadline and clock not verified.
+Who: Planning or feasibility work ahead of a future clinical treatment study. Final 2027 investigator, administering-organization and collaboration requirements not verified; not a general company grant.
+Where: Sweden; exact 2027 administering-organization rules await full call
+Next: Prepare for the announced January–February application window instead of the former summer round. Verify actual 2027 call, cutoff and host requirements; do not copy expired 2026 conditions.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlingsforskning.html
+https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-utlysningsaret-2027---nyheter-och-datum.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:1ca67a11-29ff-5450-ac8d-a36e62b0670a</id>
     <title>Vinnova Innovativa Startups 2026</title>
-    <updated>2026-12-10T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/" />
-    <content type="text">Initial listing; inclusion does not assert Project LIVE's eligibility.
+    <content type="text">Official source re-read on 12 December 2026; recorded dates unchanged. This source check does not establish applicant eligibility.
 
 Deadline: 2027-01-12T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET).
 Who: Swedish limited companies no older than ten years, at most ten employees, subject to turnover/balance-sheet and distribution limits. Check all conditions at decision date.
 Where: Sweden
 Next: Community opportunity: check company age and every eligibility condition before investing application work.
-Verified: 2026-12-10. Check the official call before relying on this record.
+Verified: 2026-12-12. Check the official call before relying on this record.
 https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/</content>
   </entry>
   <entry>
-    <id>urn:uuid:7569b8c4-0399-5664-b878-ee98c6098f37</id>
+    <id>urn:uuid:9f3876cd-7ad3-5cab-978b-499c36a13060</id>
     <title>EFSD / Novo diabetes research in Europe</title>
-    <updated>2026-12-10T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-novo-nordisk-as-programme-for-diabetes-research-in-europe-call/" />
-    <content type="text">Initial verified listing with non-profit and collaborator restrictions.
+    <content type="text">Official source re-read on 12 December 2026; recorded dates unchanged. This source check does not establish applicant eligibility.
 
 Deadline: 2027-02-01T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated by funder.
 Who: Eligible investigators at non-profit institutions. General rules exclude industry-employed collaborators unless the programme specifies otherwise.
 Where: Europe and associated countries under EFSD rules
 Next: Verify host status, investigator eligibility and permitted company involvement; do not assume a company-academic consortium is eligible.
-Verified: 2026-12-10. Check the official call before relying on this record.
+Verified: 2026-12-12. Check the official call before relying on this record.
 https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-novo-nordisk-as-programme-for-diabetes-research-in-europe-call/
 https://www.europeandiabetesfoundation.org/help-and-resources/general-regulations/</content>
   </entry>
   <entry>
-    <id>urn:uuid:1d9db6eb-cc79-5ad9-bce2-d11efddf0cc4</id>
-    <title>Vinnova future innovative life science solutions</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtidens-innovativa-losningar-inom-2026-01895" />
-    <content type="text">Initial verified listing.
-
-Deadline: 2027-02-09T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET).
-Who: At least three participating actors with company and academia represented; review independence and Swedish funding conditions.
-Where: Sweden; check establishment rules for funded parties
-Next: Check technical scope, independent parties, research host and consortium readiness before a go/no-go decision.
-Verified: 2026-12-10. Check the official call before relying on this record.
-https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtidens-innovativa-losningar-inom-2026-01895</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:954598de-3fee-50c0-810e-e6f5e71d4c9a</id>
+    <id>urn:uuid:a819c737-0f7a-5fae-b374-f2d43ad0e7e5</id>
     <title>EFSD / Lilly Young Investigator Research Award</title>
-    <updated>2026-12-10T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-lilly-young-investigator-research-award-programme/" />
-    <content type="text">Initial verified listing.
+    <content type="text">Official source re-read on 12 December 2026; recorded dates unchanged. This source check does not establish applicant eligibility.
 
 Deadline: 2027-02-15T12:00:00+01:00 (confirmed). 12:00 CET on the call page.
 Who: Early-career scientists and clinicians; check the seven-year qualification window, position requirements, institutional status and existing EFSD awards.
 Where: Europe and associated countries under EFSD rules
 Next: Check the named applicant's career eligibility and institutional conditions. This is not a general company grant.
-Verified: 2026-12-10. Check the official call before relying on this record.
+Verified: 2026-12-12. Check the official call before relying on this record.
 https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-lilly-young-investigator-research-award-programme/
 https://www.europeandiabetesfoundation.org/help-and-resources/general-regulations/</content>
   </entry>
   <entry>
-    <id>urn:uuid:d2ef5e8e-b597-52ca-a393-d40839e0ce6b</id>
-    <title>Forte project grants 2027</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027" />
-    <content type="text">Initial listing of a planned call; dates and rules are preliminary.
-
-Deadline: 2027-03-02T14:00:00+01:00 (preliminary). 14:00 on Swedish page, interpreted as Europe/Stockholm; all information marked preliminary.
-Who: Principal applicant must hold a doctorate by closing; health, working life or welfare scope. Final conditions await opening.
-Where: Sweden; check administering organization conditions
-Next: Re-read the final call when it opens; assess fit of human adaptation and treatment-burden research.
-Verified: 2026-12-10. Check the official call before relying on this record.
-https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:6d29c1a4-2f8d-5814-89d7-1eb3e008c924</id>
+    <id>urn:uuid:59613d83-38af-5db1-a413-c8a0d5d2d668</id>
     <title>Eurostars spring 2027, call 12</title>
-    <updated>2026-12-10T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.vinnova.se/en/calls-for-proposals/eurostars/eurostars-spring-2027-call-12/" />
-    <content type="text">Initial listing; opens 17 December 2026.
+    <content type="text">Central portal now confirms cutoff/timezone and consortium criteria; Swedish prerequisites expanded. Eureka call PDF could not be retrieved, so it is not marked verified.
 
-Deadline: 2027-03-04T14:00:00+01:00 (confirmed). 14:00 on Vinnova page, interpreted as Europe/Stockholm (CET); verify central submission portal.
-Who: Innovative SME-led international R&amp;D. Swedish and other national agencies apply separate recipient and financial eligibility conditions.
+Deadline: 2027-03-04T14:00:00+01:00 (confirmed). 14:00 CET explicitly confirmed in the official central submission portal.
+Who: Innovative SME-led consortium: at least two independent entities in two Eurostars countries. National rules also apply; Swedish companies need two registered annual reports and employer registration, plus financial assessment.
 Where: International Eurostars consortium; national funding rules apply
-Next: Verify central and every partner's national rules, consortium composition and any earlier local submission steps.
-Verified: 2026-12-10. Check the official call before relying on this record.
+Next: Check SME cost share, participant/country caps, signatures and each national annex. Central portal confirms 17 December opening; do not infer eligibility for any named partner.
+Verified: 2026-12-12. Check the official call before relying on this record.
 https://www.vinnova.se/en/calls-for-proposals/eurostars/eurostars-spring-2027-call-12/
-https://www.vinnova.se/eurostars/</content>
+https://www.vinnova.se/eurostars/
+https://myeurekaproject.org/competition/31/overview</content>
   </entry>
   <entry>
-    <id>urn:uuid:7f51356b-65a8-51f6-a88d-8979a311ff1c</id>
+    <id>urn:uuid:8ada6273-7091-52d6-a734-94ed966ac36f</id>
     <title>Swedish Research Council medicine and health project grant</title>
-    <updated>2026-12-10T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidrag-inom-medicin-och-halsa.html" />
-    <content type="text">Initial advance notice; calendar entry is a date reminder, not a midnight deadline.
+    <content type="text">Official source re-read on 12 December 2026; recorded dates unchanged. This source check does not establish applicant eligibility.
 
 Deadline: 2027-03-09 (preliminary). Announcement gives dates only; cutoff time and timezone not verified.
 Who: Researcher-led project; full 2027 investigator and administering-organization conditions not yet published on the announcement.
 Where: Sweden
 Next: Check full call at opening and replace date-only reminder with verified cutoff if published.
-Verified: 2026-12-10. Check the official call before relying on this record.
+Verified: 2026-12-12. Check the official call before relying on this record.
 https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidrag-inom-medicin-och-halsa.html</content>
   </entry>
   <entry>
-    <id>urn:uuid:b8b064d4-7888-52e6-ac91-9db840d3bf26</id>
-    <title>Almi verification support</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://www.almi.se/lan-finansiering/verifieringsmedel/" />
-    <content type="text">Initial rolling lead; availability must be confirmed locally.
-
-Deadline: rolling (rolling). No fixed national cutoff verified.
-Who: Innovation verification subject to Almi assessment and available regional support; not an automatic prototype-development award.
-Where: Sweden; regional availability
-Next: Check regional availability and eligible verification work before commissioning activity.
-Verified: 2026-12-10. Check the official call before relying on this record.
-https://www.almi.se/lan-finansiering/verifieringsmedel/</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:bbf758aa-5015-5ced-9f15-ebfd2733d53c</id>
+    <id>urn:uuid:e935c58c-f57b-57b6-a692-3d98d5bfb12f</id>
     <title>DFG individual research grants</title>
-    <updated>2026-12-10T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/research-grants" />
-    <content type="text">Initial rolling research lead.
+    <content type="text">Re-read official individual-grant rules; made the commercial-institution exclusion explicit. Rolling status unchanged.
 
 Deadline: rolling (rolling). Individual research grants accept proposals at any time.
-Who: Qualified researchers, normally with a doctorate, at eligible research institutions. Verify institution and applicant status.
+Who: Qualified researchers, normally with a doctorate, at German research institutions. Institutions serving purely commercial purposes or restricting generally accessible publication are excluded.
 Where: Germany; DFG institutional eligibility applies
 Next: Assess German research-host eligibility and fit before treating this as a collaborative funding route.
-Verified: 2026-12-10. Check the official call before relying on this record.
+Verified: 2026-12-12. Check the official call before relying on this record.
 https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/research-grants</content>
   </entry>
   <entry>
-    <id>urn:uuid:447cc492-0aba-5784-805d-fcdb43bb7da4</id>
-    <title>Swedish Diabetes Foundation next research call</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://www.diabetes.se/forskning/diabetesfonden/forskningsanslag-1/" />
-    <content type="text">Initial watchlist entry; not an open-call assertion.
-
-Deadline: unknown (unknown). Next deadline not verified.
-Who: Check next call's research affiliation and applicant rules; an earlier edition is not evidence of current eligibility.
-Where: Sweden
-Next: Watch for next call and register its actual deadline; do not extrapolate last year's dates.
-Verified: 2026-12-10. Check the official call before relying on this record.
-https://www.diabetes.se/forskning/diabetesfonden/forskningsanslag-1/</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:c7cc4091-acda-56f0-b3fe-2eab3afda659</id>
-    <title>Diabetes UK funding schemes</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://www.diabetes.org.uk/our-research/for-researchers/applying-for-funding/funding-schemes" />
-    <content type="text">Initial international community watchlist.
-
-Deadline: unknown (unknown). Directory with several schemes; no single deadline.
-Who: Project, pilot, career and strategic schemes have different applicant requirements.
-Where: United Kingdom; scheme-specific host rules
-Next: Review individual scheme pages and record new calls separately, including preliminary stages.
-Verified: 2026-12-10. Check the official call before relying on this record.
-https://www.diabetes.org.uk/our-research/for-researchers/applying-for-funding/funding-schemes</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:331f369e-3265-53b4-a531-d3e96383f670</id>
+    <id>urn:uuid:3e06f057-5094-5c41-81ea-6caf8d3e2977</id>
     <title>Breakthrough T1D research funding opportunities</title>
-    <updated>2026-12-10T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.breakthrought1d.org/explore-research/funding-opportunities/" />
-    <content type="text">Initial watchlist covering academic and company routes separately.
+    <content type="text">Read the current directory and linked FY27 Innovative Awards / IDDP documents; added separate academic and company entry routes.
 
 Deadline: unknown (unknown). Funding directory; each mechanism has its own process.
 Who: Separate investigator, training and industry programmes; IDDP addresses eligible for-profit research organizations.
 Where: International; mechanism-specific rules
-Next: Check priority alignment, geography, preliminary enquiry or LOI requirements and the current application portal.
-Verified: 2026-12-10. Check the official call before relying on this record.
+Next: Innovative Awards and the IDDP enquiry route are recorded separately. Check every LOI before a full-proposal deadline; directory entries do not establish invitation or acceptance.
+Verified: 2026-12-12. Check the official call before relying on this record.
 https://www.breakthrought1d.org/explore-research/funding-opportunities/</content>
   </entry>
   <entry>
-    <id>urn:uuid:7af2bd95-83d4-54b7-975e-dca59fdaeebe</id>
+    <id>urn:uuid:5b823558-2a76-522e-9be6-4171e3f47268</id>
     <title>American Diabetes Association funding opportunities</title>
-    <updated>2026-12-10T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://professional.diabetes.org/research-grants/current-funding-opportunities" />
-    <content type="text">Initial international community watchlist.
+    <content type="text">Added a distinct Scholars record; directory review found no basis for asserting a new general 2027 project-grant round.
 
 Deadline: unknown (unknown). Directory includes closed cycles and new opportunities; no single deadline.
 Who: Check each award's institution, career stage, nomination and geographic conditions.
 Where: United States; award-specific eligibility
-Next: Triage individual calls. Do not mistake award start dates for submission deadlines or skip mandatory LOIs.
-Verified: 2026-12-10. Check the official call before relying on this record.
+Next: ADA Scholars 2027 is now recorded separately as career development. Do not treat it or an award start date as an open research-project grant.
+Verified: 2026-12-12. Check the official call before relying on this record.
 https://professional.diabetes.org/research-grants/current-funding-opportunities</content>
   </entry>
   <entry>
-    <id>urn:uuid:306db41a-c191-538c-8735-8ce0c30964d7</id>
-    <title>European Innovation Council programme watch</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en" />
-    <content type="text">Initial programme watch; no assumption that a particular maturity stage fits Project LIVE.
+    <id>urn:uuid:f20373d0-a0d4-5175-9530-13e4df83dcf3</id>
+    <title>Breakthrough T1D IDDP — initial company enquiry</title>
+    <updated>2026-12-12T00:20:33Z</updated>
+    <link href="https://www.breakthrought1d.org/explore-research/funding-opportunities/" />
+    <content type="text">Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today.
 
-Deadline: unknown (unknown). Programme directory; individual cutoffs and preliminary stages require separate records.
-Who: Pathfinder, Transition and Accelerator have different maturity, consortium and prior-result requirements. Check each scheme rather than treating EIC as one grant.
-Where: EU and eligible associated countries; scheme-specific rules
-Next: Triage the adopted 2027 work programme and live portal; distinguish short proposal, stage one, full proposal and batching dates.
-Verified: 2026-12-10. Check the official call before relying on this record.
-https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en</content>
+Deadline: rolling (rolling). Enquiries accepted year-round; no fixed application deadline or automatic LOI invitation.
+Who: For-profit T1D therapeutic/device development; company matching funding and negotiated commercial terms apply. Initial staff contact precedes an invited LOI and possible invited full proposal.
+Where: International directory; confirm recipient-country acceptance with programme
+Next: Assess priority fit, country, matching resources, IP/open-licence compatibility and possible royalty terms before a non-confidential enquiry.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://www.breakthrought1d.org/explore-research/funding-opportunities/
+https://www.breakthrought1d.org/wp-content/uploads/2026/03/BreakthroughT1D_IDDP_Program_Overview_March_2026.pdf</content>
   </entry>
   <entry>
-    <id>urn:uuid:536f76cc-110b-554b-b2c3-721b87f7eaee</id>
-    <title>Horizon Europe Cluster 1 Health topic watch</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-1-health_en" />
-    <content type="text">Initial topic-discovery watch; no specific topic fit or deadline asserted.
+    <id>urn:uuid:8f4f00f0-d36e-5695-8c1d-a1b0f28b3f05</id>
+    <title>EIC Pathfinder Open 2027 — stage 1</title>
+    <updated>2026-12-12T00:20:33Z</updated>
+    <link href="https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf" />
+    <content type="text">Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today.
 
-Deadline: unknown (unknown). Work programme and topic directory, not a single call deadline.
-Who: Topic and action-specific research consortia. Inspect expected outcomes, eligible participants and required expertise before assessing fit.
-Where: EU and eligible associated countries; topic-specific participation rules
-Next: Search the 2026-27 work programme and Funding and Tenders portal for suitable health-technology, self-management and care-system topics; register all submission stages.
-Verified: 2026-12-10. Check the official call before relying on this record.
-https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-1-health_en</content>
+Deadline: 2027-02-25T17:00:00+01:00 (confirmed). 17h00 Brussels local time in adopted work programme (CET).
+Who: At least three independent entities in three eligible countries, including one EU entity; commitment letters required at stage 1.
+Where: EU / eligible associated countries
+Next: Verify live portal and breakthrough research fit; obtain actual institutional commitments before the first-stage submission.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf
+https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:bc165905-f5f7-5729-9a36-9ffcfdef6053</id>
+    <title>EIC Pathfinder Open 2027 — invited stage 2</title>
+    <updated>2026-12-12T00:20:33Z</updated>
+    <link href="https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf" />
+    <content type="text">Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today.
+
+Deadline: 2027-09-16T17:00:00+02:00 (confirmed). 17h00 Brussels local time in adopted work programme (CEST).
+Who: Only applicants invited after stage 1; not a new entry opportunity.
+Where: EU / eligible associated countries
+Next: First-stage deadline is 25 February. Verify invitation and live portal before preparing the full proposal.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:46183cf2-f101-5789-8e86-5b649aab590c</id>
+    <title>Breakthrough T1D Common Mechanisms: proposal</title>
+    <updated>2026-12-11T07:00:00Z</updated>
+    <link href="https://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsRFAFY27.pdf" />
+    <content type="text">Added in the 11 December source review; availability and eligibility are distinct.
+
+Deadline: 2027-01-07T17:00:00-05:00 (confirmed). 17:00 US Eastern Standard Time = 23:00 Europe/Stockholm..
+Who: Qualified investigators with a relevant doctorate/equivalent and faculty/equivalent role. Academic and for-profit applicants can participate. Mechanistic research must address T1D, multiple sclerosis and lupus; clinical trials excluded.
+Where: International; no citizenship restriction
+Next: Community opportunity for autoimmune-mechanism researchers. Check RMS360 proposal requirements and industry documentation; not a general diabetes-device grant.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsRFAFY27.pdf
+https://www.breakthrought1d.org/explore-research/funding-opportunities/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:a3bb68cd-a1f7-5ad4-97fa-2dc2bc928d64</id>
+    <title>Breakthrough T1D Improving Lives: mandatory LOI</title>
+    <updated>2026-12-11T07:00:00Z</updated>
+    <link href="https://www.breakthrought1d.org/explore-research/funding-opportunities/" />
+    <content type="text">Added in the 11 December source review; availability and eligibility are distinct.
+
+Deadline: 2027-05-06T17:00:00-04:00 (confirmed). 17:00 US Eastern daylight time = 23:00 Europe/Stockholm..
+Who: Normally non-profit/public institutions; investigator requires doctoral/medical degree or equivalent and faculty/equivalent position. Current round is restricted to Improving Lives.
+Where: International eligible research hosts
+Next: Assess strategy fit and host eligibility. LOI approval is required before an invited full proposal; later submission date is not yet verified.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://www.breakthrought1d.org/explore-research/funding-opportunities/
+https://www.breakthrought1d.org/wp-content/uploads/2026/04/GrantHandbook2026.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:b40ca9ee-0fc6-53c6-8c22-0342f54ae515</id>
+    <title>EFSD / Novo Nordisk Foundation Future Leaders</title>
+    <updated>2026-12-11T07:00:00Z</updated>
+    <link href="https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-novo-nordisk-foundation-future-leaders-award-programme/" />
+    <content type="text">Added in the 11 December source review; availability and eligibility are distinct.
+
+Deadline: 2027-03-01T12:00:00+01:00 (confirmed). 12:00 midday CET explicitly stated..
+Who: Scientists/clinicians 7-12 years after most recent PhD/MD, with specified extensions. Non-profit host throughout award; academic career intent and one-award restriction apply.
+Where: Europe and EFSD associated countries
+Next: Check degree-window calculation, institutional support and existing EFSD awards before preparing a submission.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-novo-nordisk-foundation-future-leaders-award-programme/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:b2daa0bb-c940-5567-b445-8e42190ca9b0</id>
+    <title>EASD Rising Star / EFSD Fellowship</title>
+    <updated>2026-12-11T07:00:00Z</updated>
+    <link href="https://www.europeandiabetesfoundation.org/programmes/programme-calls/easd-rising-star-symposium-and-efsd-rising-star-fellowship-programme/" />
+    <content type="text">Added in the 11 December source review; availability and eligibility are distinct.
+
+Deadline: 2027-03-15 (confirmed). Date confirmed; cutoff clock and timezone not stated on the reviewed call..
+Who: Non-profit employer; paid-up EASD membership required. Up to seven years after most recent PhD/MSc/MD at the specified reference date, with extensions; one-award restriction applies.
+Where: Europe and EFSD associated countries
+Next: Verify membership, degree window and institutional documents; obtain the exact portal closing time. Do not assume midnight.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://www.europeandiabetesfoundation.org/programmes/programme-calls/easd-rising-star-symposium-and-efsd-rising-star-fellowship-programme/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:039f584c-2f53-5e44-a745-9a9be71d3ff8</id>
+    <title>EIC Transition 2027</title>
+    <updated>2026-12-11T07:00:00Z</updated>
+    <link href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en" />
+    <content type="text">Added in the 11 December source review; availability and eligibility are distinct.
+
+Deadline: 2027-09-14T17:00:00+02:00 (confirmed). 17:00 Brussels local time (CEST)..
+Who: Single eligible SME/start-up or research-performing entity. Must build on an eligible funded project result at the required maturity; not open to any prior research.
+Where: EU and Horizon Europe associated countries
+Next: Verify eligible prior project, result rights and TRL first. The page still links a 2026 eligible-project list; check the 2027 list and required letter of intent before applying.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en
+https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:92f36609-2bb3-5cff-a5f1-c62a6d127e21</id>
+    <title>EIC Accelerator: short-proposal gate</title>
+    <updated>2026-12-11T07:00:00Z</updated>
+    <link href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en" />
+    <content type="text">Added in the 11 December source review; availability and eligibility are distinct.
+
+Deadline: rolling (rolling). Short proposals accepted at any time; full proposals have separate batches..
+Who: Start-ups and SMEs with breakthrough innovation and scale-up potential. Grant activity concerns TRL 6-8; check maturity before treating this as early research funding.
+Where: EU and Horizon Europe associated countries; relocation routes have conditions
+Next: Assess maturity and eligibility. A GO on the short proposal is normally needed before a full proposal; allow for evaluation lead time.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:f98c9a3f-eea8-5313-bd9d-cfbf429e26af</id>
+    <title>EIC Accelerator full-proposal batch 2027-01-20</title>
+    <updated>2026-12-11T07:00:00Z</updated>
+    <link href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en" />
+    <content type="text">Added in the 11 December source review; availability and eligibility are distinct.
+
+Deadline: 2027-01-20T17:00:00+01:00 (confirmed). 17:00 Brussels local time..
+Who: Eligible company with short-proposal GO or approved Fast Track/Plug-In route; see the short-proposal record.
+Where: EU and eligible associated-country applicants
+Next: Confirm admission to the full stage and current portal requirements before choosing this batch.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:7325804f-be76-587d-9efd-83a21a15d1d2</id>
+    <title>EIC Accelerator full-proposal batch 2027-03-17</title>
+    <updated>2026-12-11T07:00:00Z</updated>
+    <link href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en" />
+    <content type="text">Added in the 11 December source review; availability and eligibility are distinct.
+
+Deadline: 2027-03-17T17:00:00+01:00 (confirmed). 17:00 Brussels local time..
+Who: Eligible company with short-proposal GO or approved Fast Track/Plug-In route; see the short-proposal record.
+Where: EU and eligible associated-country applicants
+Next: Confirm admission to the full stage and current portal requirements before choosing this batch.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:dcbd00de-5e10-55f2-bf6c-6e07ef85802b</id>
+    <title>EIC Accelerator full-proposal batch 2027-09-01</title>
+    <updated>2026-12-11T07:00:00Z</updated>
+    <link href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en" />
+    <content type="text">Added in the 11 December source review; availability and eligibility are distinct.
+
+Deadline: 2027-09-01T17:00:00+02:00 (confirmed). 17:00 Brussels local time..
+Who: Eligible company with short-proposal GO or approved Fast Track/Plug-In route; see the short-proposal record.
+Where: EU and eligible associated-country applicants
+Next: Confirm admission to the full stage and current portal requirements before choosing this batch.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:ba77dddd-2168-56e5-bdce-31f495bdc9a5</id>
+    <title>EIC Accelerator full-proposal batch 2027-11-04</title>
+    <updated>2026-12-11T07:00:00Z</updated>
+    <link href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en" />
+    <content type="text">Added in the 11 December source review; availability and eligibility are distinct.
+
+Deadline: 2027-11-04T17:00:00+01:00 (confirmed). 17:00 Brussels local time..
+Who: Eligible company with short-proposal GO or approved Fast Track/Plug-In route; see the short-proposal record.
+Where: EU and eligible associated-country applicants
+Next: Confirm admission to the full stage and current portal requirements before choosing this batch.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:44906445-5650-575c-8e7b-7c97a1b44a5e</id>
+    <title>Horizon Health: Virtual Human Twins, TOOL-04</title>
+    <updated>2026-12-11T07:00:00Z</updated>
+    <link href="https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf" />
+    <content type="text">Added in the 11 December source review; availability and eligibility are distinct.
+
+Deadline: 2027-09-16T17:00:00+02:00 (preliminary). Work programme: 17:00 Brussels local time. Planned schedule retained as preliminary pending readable live portal..
+Who: Multi-scale, multi-organ models for prevention and diagnosis. Consortium and Annex B conditions still need portal verification; a generic digital twin is not sufficient.
+Where: EU/associated-country consortia; topic permits US funding
+Next: Check clinical scope, consortium and current Annex B; confirm opening and cutoff in portal. Portal retrieval did not establish current status.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf
+https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-03-TOOL-04</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:e1546168-2eff-590b-b1da-b0ab8c405fe6</id>
+    <title>Mozilla Fellowship 2027: mandatory Letter of Intent</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/" />
+    <content type="text">Added from official sources in the cross-sector funding review; no application or eligibility approval implied.
+
+Deadline: 2026-12-18T08:59:00+01:00 (confirmed). Funder states 17 December 2026 23:59 Pacific (UTC-8); converted to 18 December 08:59 Europe/Stockholm (CET)..
+Who: Individuals only. Independent track can connect to a for-profit entity, but outputs must serve public benefit, be openly available and usable without buying its product. A working tool or prototype is expected by the end of the fellowship; philosophy-only work is not the technical track.
+Where: International; legal receipt of US grant funds required
+Next: Assess independent-track fit and public benefit; read full eligibility and participation requirements. This LOI is the main selection gate. AI may support thinking, clarity and translation, but must not generate full answers or replace personal input.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/
+https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/
+https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:4fe7d1b0-6782-5bc7-b58c-4b17d56d2bf0</id>
+    <title>Vinnova: cybersecurity, AI and resilience</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens" />
+    <content type="text">Added from official sources in the cross-sector funding review; no application or eligibility approval implied.
+
+Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET)..
+Who: At least two legal entities, including a Swedish company. Companies in the same group count as one party. Industry needs and use are required; the call includes trustworthy and secure industrial AI. Projects run 12-24 months, with support up to 50% of eligible project costs.
+Where: Swedish industry; funded partners require Swedish establishment
+Next: Check actual industrial need, independent partners and financing capacity before preparing an application. A general resilience theme alone does not establish fit.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:48297b20-2ae0-5223-a304-7b61ef2c4d04</id>
+    <title>Sovereign Tech Fund: established open infrastructure</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://www.sovereign.tech/programs/fund/" />
+    <content type="text">Added from official sources in the cross-sector funding review; no application or eligibility approval implied.
+
+Deadline: unknown (unknown). Programme and application process verified; no fixed closing date established..
+Who: Existing foundational open-source components with history, community and identifiable downstream users. Prototypes and recently launched projects are excluded. Proposed work must exceed EUR 50,000 and cannot duplicate activities publicly financed now or previously.
+Where: International; German-law commissioning agreement
+Next: Use as an ecosystem-maturity watch, not a prototype grant. Check downstream adoption and eligible maintenance work before an expression of interest. Published average process is six months.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://www.sovereign.tech/programs/fund/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:9509aac3-5bfd-5090-9631-75a557215ecc</id>
+    <title>Swedish EDIHs: testing, expertise and investment support</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://tillvaxtverket.se/tillvaxtverket/omtillvaxtverket/varauppdrag/allauppdrag/digitalainnovationshubbar.2407.html" />
+    <content type="text">Added from official sources in the cross-sector funding review; no application or eligibility approval implied.
+
+Deadline: unknown (unknown). No common deadline; service availability is hub-specific..
+Who: Digital innovation hubs connect companies and public organizations with test environments, technical expertise, skills and investment support. This is a service route, not a cash-grant award.
+Where: Sweden; hub-specific service and applicant conditions
+Next: Match the actual technical verification need to a hub; confirm capacity, fees, any subsidy and state-aid conditions. Do not assume services are free.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://tillvaxtverket.se/tillvaxtverket/omtillvaxtverket/varauppdrag/allauppdrag/digitalainnovationshubbar.2407.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:34f678b3-6b38-5ce0-b159-933522dd66fa</id>
+    <title>Postkodlotteriets Stiftelse: Sweden and the wider world</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://postkodlotterietsstiftelse.se/sok-stod/ansok/" />
+    <content type="text">Added from official sources in the cross-sector funding review; no application or eligibility approval implied.
+
+Deadline: rolling (rolling). Official application guide accepts project ideas continuously and requests at least four months before planned start..
+Who: Ordinary project support is for nonprofit associations and public-benefit foundations, not companies or individuals. A public-benefit aim does not waive legal-form restrictions.
+Where: Sweden and international project scope; eligible lead organization required
+Next: Relevant to independently led civil-society work with public benefit. Establish a genuine eligible project owner and permitted roles; do not treat a nonprofit as a funding conduit for company R&amp;D.
+Verified: 2026-12-11. Check the official call before relying on this record.
+https://postkodlotterietsstiftelse.se/sok-stod/ansok/
+https://postkodlotterietsstiftelse.se/sok-stod/fragor-och-svar/
+https://postkodlotterietsstiftelse.se/sok-stod/ansokningsguide/</content>
   </entry>
 </feed>
