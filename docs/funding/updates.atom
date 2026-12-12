@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
   <title>Project LIVE funding updates</title>
-  <updated>2026-12-12T12:00:00Z</updated>
+  <updated>2026-12-12T00:20:33Z</updated>
   <link href="https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom" rel="self" />
   <link href="https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding" />
   <author>
@@ -11,7 +11,7 @@
   <entry>
     <id>urn:uuid:0de900ff-8194-5aeb-9b29-339f25516643</id>
     <title>NLnet Restack / CodeSupply January 2027 call</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://nlnet.nl/propose/" />
     <content type="text">Added current funds and verified versioned GenAI policy/FAQ. Deadline unchanged; this is expanded coverage, not a claim that policy changed since the previous review.
 
@@ -29,7 +29,7 @@ https://nlnet.nl/foundation/policies/generativeAI/faq/</content>
   <entry>
     <id>urn:uuid:1ca67a11-29ff-5450-ac8d-a36e62b0670a</id>
     <title>Vinnova Innovativa Startups 2026</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/" />
     <content type="text">Official source re-read on 12 December 2026; recorded dates unchanged. This source check does not establish applicant eligibility.
 
@@ -43,7 +43,7 @@ https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/</content>
   <entry>
     <id>urn:uuid:9f3876cd-7ad3-5cab-978b-499c36a13060</id>
     <title>EFSD / Novo diabetes research in Europe</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-novo-nordisk-as-programme-for-diabetes-research-in-europe-call/" />
     <content type="text">Official source re-read on 12 December 2026; recorded dates unchanged. This source check does not establish applicant eligibility.
 
@@ -58,7 +58,7 @@ https://www.europeandiabetesfoundation.org/help-and-resources/general-regulation
   <entry>
     <id>urn:uuid:3a2c3aa0-4151-5ae1-8734-9906f5e0efb8</id>
     <title>Vinnova future innovative life science solutions</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtidens-innovativa-losningar-inom-2026-01895" />
     <content type="text">Official source re-read on 12 December 2026; recorded dates unchanged. This source check does not establish applicant eligibility.
 
@@ -72,7 +72,7 @@ https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtidens-innov
   <entry>
     <id>urn:uuid:a819c737-0f7a-5fae-b374-f2d43ad0e7e5</id>
     <title>EFSD / Lilly Young Investigator Research Award</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-lilly-young-investigator-research-award-programme/" />
     <content type="text">Official source re-read on 12 December 2026; recorded dates unchanged. This source check does not establish applicant eligibility.
 
@@ -87,7 +87,7 @@ https://www.europeandiabetesfoundation.org/help-and-resources/general-regulation
   <entry>
     <id>urn:uuid:5cf68dd1-e661-51eb-828c-539bb7bf1d51</id>
     <title>Forte project grants 2027</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027" />
     <content type="text">Official source re-read on 12 December 2026; recorded dates unchanged. This source check does not establish applicant eligibility.
 
@@ -101,7 +101,7 @@ https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027</content>
   <entry>
     <id>urn:uuid:59613d83-38af-5db1-a413-c8a0d5d2d668</id>
     <title>Eurostars spring 2027, call 12</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.vinnova.se/en/calls-for-proposals/eurostars/eurostars-spring-2027-call-12/" />
     <content type="text">Central portal now confirms cutoff/timezone and consortium criteria; Swedish prerequisites expanded. Eureka call PDF could not be retrieved, so it is not marked verified.
 
@@ -117,7 +117,7 @@ https://myeurekaproject.org/competition/31/overview</content>
   <entry>
     <id>urn:uuid:8ada6273-7091-52d6-a734-94ed966ac36f</id>
     <title>Swedish Research Council medicine and health project grant</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidrag-inom-medicin-och-halsa.html" />
     <content type="text">Official source re-read on 12 December 2026; recorded dates unchanged. This source check does not establish applicant eligibility.
 
@@ -131,7 +131,7 @@ https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidrag-inom-me
   <entry>
     <id>urn:uuid:b8185be2-d382-5651-abd7-af4b222da1ce</id>
     <title>Almi verification support</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.almi.se/lan-finansiering/verifieringsmedel/" />
     <content type="text">Clarified advisor-first sequence, external verification scope and processing lead time; no fixed national cutoff.
 
@@ -145,7 +145,7 @@ https://www.almi.se/lan-finansiering/verifieringsmedel/</content>
   <entry>
     <id>urn:uuid:e935c58c-f57b-57b6-a692-3d98d5bfb12f</id>
     <title>DFG individual research grants</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/research-grants" />
     <content type="text">Re-read official individual-grant rules; made the commercial-institution exclusion explicit. Rolling status unchanged.
 
@@ -159,7 +159,7 @@ https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individu
   <entry>
     <id>urn:uuid:5197f422-f46d-5c12-8170-49db28565635</id>
     <title>Swedish Diabetes Foundation next research call</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.diabetes.se/forskning/diabetesfonden/forskningsanslag-1/" />
     <content type="text">General eligibility and annual window checked; no explicit 2027 call found on the listed source. No year or timezone invented.
 
@@ -173,7 +173,7 @@ https://www.diabetes.se/forskning/diabetesfonden/forskningsanslag-1/</content>
   <entry>
     <id>urn:uuid:87aab2e4-dc69-5dea-8278-764ca1d46643</id>
     <title>Diabetes UK funding schemes</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.diabetes.org.uk/our-research/for-researchers/applying-for-funding/funding-schemes" />
     <content type="text">Individual project scheme checked: latest listed application deadline has passed. It predates the previous review; this is newly recorded coverage, not a newly passed deadline.
 
@@ -188,7 +188,7 @@ https://www.diabetes.org.uk/our-research/for-researchers/applying-for-funding/fu
   <entry>
     <id>urn:uuid:3e06f057-5094-5c41-81ea-6caf8d3e2977</id>
     <title>Breakthrough T1D research funding opportunities</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.breakthrought1d.org/explore-research/funding-opportunities/" />
     <content type="text">Read the current directory and linked FY27 Innovative Awards / IDDP documents; added separate academic and company entry routes.
 
@@ -202,7 +202,7 @@ https://www.breakthrought1d.org/explore-research/funding-opportunities/</content
   <entry>
     <id>urn:uuid:5b823558-2a76-522e-9be6-4171e3f47268</id>
     <title>American Diabetes Association funding opportunities</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://professional.diabetes.org/research-grants/current-funding-opportunities" />
     <content type="text">Added a distinct Scholars record; directory review found no basis for asserting a new general 2027 project-grant round.
 
@@ -216,7 +216,7 @@ https://professional.diabetes.org/research-grants/current-funding-opportunities<
   <entry>
     <id>urn:uuid:86b19a77-1c4b-5e00-ad92-2ad489aab133</id>
     <title>European Innovation Council programme watch</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en" />
     <content type="text">Adopted 2027 work programme checked; Pathfinder now has a mandatory first stage and commitment letters. Programme discovery remains open.
 
@@ -232,7 +232,7 @@ https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en</content>
   <entry>
     <id>urn:uuid:3cace164-7dd1-57db-96e7-caa437ce967a</id>
     <title>Horizon Europe Cluster 1 Health topic watch</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-1-health_en" />
     <content type="text">Read 2026–27 Health work programme, call overview and NCD topic conditions; added staged deadlines with maturity restrictions. Portal verification remains outstanding.
 
@@ -247,7 +247,7 @@ https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/w
   <entry>
     <id>urn:uuid:a10722b1-5f66-57cf-b3f8-309837d415d3</id>
     <title>Vinnova efficient development of cyber-physical systems</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/" />
     <content type="text">Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today.
 
@@ -261,7 +261,7 @@ https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effekti
   <entry>
     <id>urn:uuid:cdac1ac0-cf25-5e63-a0ba-48bd23b2228f</id>
     <title>Breakthrough T1D FY27 Innovative Awards — full proposal</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27InnovativeRFA.pdf" />
     <content type="text">Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today.
 
@@ -275,7 +275,7 @@ https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27InnovativeRFA.pdf
   <entry>
     <id>urn:uuid:f20373d0-a0d4-5175-9530-13e4df83dcf3</id>
     <title>Breakthrough T1D IDDP — initial company enquiry</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://www.breakthrought1d.org/explore-research/funding-opportunities/" />
     <content type="text">Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today.
 
@@ -290,7 +290,7 @@ https://www.breakthrought1d.org/wp-content/uploads/2026/03/BreakthroughT1D_IDDP_
   <entry>
     <id>urn:uuid:8f4f00f0-d36e-5695-8c1d-a1b0f28b3f05</id>
     <title>EIC Pathfinder Open 2027 — stage 1</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf" />
     <content type="text">Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today.
 
@@ -305,7 +305,7 @@ https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en</content>
   <entry>
     <id>urn:uuid:bc165905-f5f7-5729-9a36-9ffcfdef6053</id>
     <title>EIC Pathfinder Open 2027 — invited stage 2</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf" />
     <content type="text">Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today.
 
@@ -319,7 +319,7 @@ https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_
   <entry>
     <id>urn:uuid:2d9b0167-cb56-52c6-8abd-5cf695cb8bf3</id>
     <title>Horizon Health NCD interventions — stage 1</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf" />
     <content type="text">Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today.
 
@@ -333,7 +333,7 @@ https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/w
   <entry>
     <id>urn:uuid:4fa5d3e8-9f63-53b7-9671-334e8b72648e</id>
     <title>Horizon Health NCD interventions — stage 2</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf" />
     <content type="text">Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today.
 
@@ -347,7 +347,7 @@ https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/w
   <entry>
     <id>urn:uuid:0b6d038f-ad43-5ff3-a0db-097640db334f</id>
     <title>ADA Scholars 2027 — career-development application</title>
-    <updated>2026-12-12T12:00:00Z</updated>
+    <updated>2026-12-12T00:20:33Z</updated>
     <link href="https://professional.diabetes.org/research-grants/current-funding-opportunities-ada-scholars" />
     <content type="text">Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today.
 
