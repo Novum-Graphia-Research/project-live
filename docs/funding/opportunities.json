@@ -8,7 +8,7 @@
       "title": "NLnet Restack / CodeSupply January 2027 call",
       "track": "Open technology",
       "geography": "Fund-specific; EU-supported funds require a European dimension",
-      "eligibility": "Open internet infrastructure (Restack) or software supply-chain technology (CodeSupply); assess actual fund scope and European dimension. GenAI policy 2.0 normally prohibits generated proposals and funded artefacts, including code; read-only review is permitted, with an accessibility exception.",
+      "eligibility": "Open internet infrastructure (Restack) or software supply-chain technology (CodeSupply); assess actual fund scope and European dimension. GenAI policy 2.0 normally prohibits generated proposals and funded artefacts, including code; read-only review is permitted, with an accessibility exception. Restack separately excludes GenAI projects unless they exceed one million active human users and directly concern the stack; non-GenAI automation can be in scope.",
       "deadline": "2027-01-03T12:00:00+01:00",
       "deadline_status": "confirmed",
       "time_basis": "12:00 CET explicitly stated by funder",
@@ -23,9 +23,9 @@
       ],
       "next_action": "Check working-method compatibility before writing. Pre-existing AI-generated code is not automatically disqualifying but must be disclosed; do not manufacture a dependency boundary to evade the policy.",
       "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 2,
-      "change": "Added current funds and verified versioned GenAI policy/FAQ. Deadline unchanged; this is expanded coverage, not a claim that policy changed since the previous review."
+      "updated_at": "2026-12-12T07:03:05Z",
+      "revision": 3,
+      "change": "Reconciled PR #40's source-verified Restack scope restriction with PR #41's authorship-policy detail; deadline unchanged."
     },
     {
       "id": "vinnova-startups-2026",
@@ -176,7 +176,7 @@
       "title": "Almi verification support",
       "track": "Company innovation",
       "geography": "Sweden; regional availability",
-      "eligibility": "New or established Swedish SMEs, subject to regional assessment and availability. Primarily external services to verify critical assumptions, not general product development or an automatic fixed-value check.",
+      "eligibility": "New or established Swedish SMEs, subject to regional assessment and availability. Primarily external services to verify critical assumptions, not general product development or an automatic fixed-value check. Individuals can also qualify with a Swedish personal identity number, Swedish bank account and intent to start a Swedish business.",
       "deadline": null,
       "deadline_status": "rolling",
       "time_basis": "No fixed national cutoff verified",
@@ -187,9 +187,9 @@
       ],
       "next_action": "Speak to a regional advisor before applying; confirm eligible activity and approval before commissioning work. Almi indicates up to a few weeks after a complete application.",
       "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 2,
-      "change": "Clarified advisor-first sequence, external verification scope and processing lead time; no fixed national cutoff."
+      "updated_at": "2026-12-12T07:03:05Z",
+      "revision": 3,
+      "change": "Restored individual-applicant access from PR #40 and reconfirmed it on Almi's page; availability remains subject to regional assessment."
     },
     {
       "id": "dfg-research-grants",
@@ -244,13 +244,14 @@
       "withdrawn": false,
       "sources": [
         "https://www.diabetes.org.uk/our-research/for-researchers/applying-for-funding/funding-schemes",
-        "https://www.diabetes.org.uk/our-research/for-researchers/applying-for-funding/funding-schemes/project-grants"
+        "https://www.diabetes.org.uk/our-research/for-researchers/applying-for-funding/funding-schemes/project-grants",
+        "https://www.diabetes.org.uk/our-research/for-researchers/applying-for-funding/funding-schemes/early-career-small-grants"
       ],
-      "next_action": "The project-grant round closed 4 December 2026; its May 2027 decision is not an application deadline. Watch for the next round and other schemes.",
+      "next_action": "Both reviewed project and early-career small-grant rounds closed 4 December 2026 despite lingering open wording. Watch for a newly dated round; no 2027 deadline inferred.",
       "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 2,
-      "change": "Individual project scheme checked: latest listed application deadline has passed. It predates the previous review; this is newly recorded coverage, not a newly passed deadline."
+      "updated_at": "2026-12-12T07:03:05Z",
+      "revision": 3,
+      "change": "Reconciled the early-career scheme coverage from PR #40; the dated cutoff overrides stale open wording."
     },
     {
       "id": "breakthrough-t1d-funding-watch",
@@ -329,11 +330,11 @@
         "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-1-health_en",
         "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf"
       ],
-      "next_action": "NCD intervention stages are listed separately. That topic requires completed clinical proof of concept and trial preparation; do not infer fit from a diabetes keyword. Verify live topic portal.",
+      "next_action": "NCD stage reminders are preliminary because PR #40 recorded conflicting indexed dates and the live portal remains unreadable. Check clinical readiness, General Annexes and live topic conditions before relying on any date.",
       "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 2,
-      "change": "Read 2026–27 Health work programme, call overview and NCD topic conditions; added staged deadlines with maturity restrictions. Portal verification remains outstanding."
+      "updated_at": "2026-12-12T07:03:05Z",
+      "revision": 3,
+      "change": "Reconciled earlier documented uncertainty: the adopted work programme does not resolve a conflicting unreadable live portal."
     },
     {
       "id": "vinnova-cyberphysical-2027",
@@ -444,18 +445,19 @@
       "geography": "EU / eligible associated and topic-exception countries",
       "eligibility": "HORIZON-HLTH-2027-02-DISEASE-01-two-stage: completed clinical proof of concept, trial protocol and preliminary ethics/regulatory consultations required; general consortium rules also apply.",
       "deadline": "2027-02-17T17:00:00+01:00",
-      "deadline_status": "confirmed",
-      "time_basis": "17:00 Brussels time in adopted Health work programme (CET); live portal not independently checked",
+      "deadline_status": "preliminary",
+      "time_basis": "Work-programme planning reminder at 17:00 Brussels local time; prior indexed portal dates conflict and the live portal remains unreadable. Not a resolved submission cutoff.",
       "opens_on": "2026-10-29",
       "withdrawn": false,
       "sources": [
-        "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf"
+        "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf",
+        "https://hadea.ec.europa.eu/calls-proposals/innovative-healthcare-interventions-non-communicable-diseases_en"
       ],
-      "next_action": "Check clinical readiness and live topic conditions; first-stage abstract/Part B must comply with blind-evaluation rules.",
+      "next_action": "Plan against the earlier work-programme date, but resolve the discrepancy with the live portal or national contact point before relying on it. See horizon-health-ncd-2027-date-conflict.",
       "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 1,
-      "change": "Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today."
+      "updated_at": "2026-12-12T07:03:05Z",
+      "revision": 2,
+      "change": "Corrected confirmed status to preliminary after reconciling PR #40's unresolved date conflict. HaDEA was re-read; the failed portal check is not marked verified."
     },
     {
       "id": "horizon-health-ncd-2027-stage2",
@@ -464,18 +466,19 @@
       "geography": "EU / eligible associated and topic-exception countries",
       "eligibility": "Continuation of HORIZON-HLTH-2027-02-DISEASE-01-two-stage; requires progression from first stage.",
       "deadline": "2027-09-16T17:00:00+02:00",
-      "deadline_status": "confirmed",
-      "time_basis": "17:00 Brussels time in adopted Health work programme (CEST); verify live portal",
+      "deadline_status": "preliminary",
+      "time_basis": "Work-programme planning reminder at 17:00 Brussels local time; prior indexed portal dates conflict and the live portal remains unreadable. Not a resolved submission cutoff.",
       "opens_on": null,
       "withdrawn": false,
       "sources": [
-        "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf"
+        "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf",
+        "https://hadea.ec.europa.eu/calls-proposals/innovative-healthcare-interventions-non-communicable-diseases_en"
       ],
-      "next_action": "First-stage deadline is 17 February. Confirm progression and current invitation/portal instructions.",
+      "next_action": "Plan against the earlier work-programme date, but resolve the discrepancy with the live portal or national contact point before relying on it. See horizon-health-ncd-2027-date-conflict.",
       "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 1,
-      "change": "Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today."
+      "updated_at": "2026-12-12T07:03:05Z",
+      "revision": 2,
+      "change": "Corrected confirmed status to preliminary after reconciling PR #40's unresolved date conflict. HaDEA was re-read; the failed portal check is not marked verified."
     },
     {
       "id": "ada-scholars-2027",
@@ -496,6 +499,420 @@
       "updated_at": "2026-12-12T00:20:33Z",
       "revision": 1,
       "change": "Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today."
+    },
+    {
+      "id": "mozilla-fellowship-2027-loi",
+      "title": "Mozilla Fellowship 2027: mandatory Letter of Intent",
+      "track": "Individual fellowship",
+      "geography": "International; legal receipt of US grant funds required",
+      "eligibility": "Individuals only. Independent track can connect to a for-profit entity, but outputs must serve public benefit, be openly available and usable without buying its product. A working tool or prototype is expected by the end of the fellowship; philosophy-only work is not the technical track.",
+      "deadline": "2026-12-18T08:59:00+01:00",
+      "deadline_status": "confirmed",
+      "time_basis": "Funder states 17 December 2026 23:59 Pacific (UTC-8); converted to 18 December 08:59 Europe/Stockholm (CET).",
+      "opens_on": "2026-10-20",
+      "withdrawn": false,
+      "sources": [
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+        "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf"
+      ],
+      "next_action": "Assess independent-track fit and public benefit; read full eligibility and participation requirements. This LOI is the main selection gate. AI may support thinking, clarity and translation, but must not generate full answers or replace personal input.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T00:00:00Z",
+      "revision": 1,
+      "change": "Added from official sources in the cross-sector funding review; no application or eligibility approval implied."
+    },
+    {
+      "id": "mozilla-fellowship-2027-full",
+      "title": "Mozilla Fellowship 2027: full application, invitation only",
+      "track": "Individual fellowship",
+      "geography": "International; invited applicants only",
+      "eligibility": "Only shortlisted LOI applicants invited on 16 February 2027 may submit. This deadline does not reopen the initial application stage.",
+      "deadline": "2027-03-13",
+      "deadline_status": "preliminary",
+      "time_basis": "Stockholm date reminder: funder says 12 March 23:59 Pacific (UTC-8), but US Pacific daylight saving normally makes that UTC-7. Both interpretations fall on 13 March in Stockholm; exact cutoff needs confirmation.",
+      "opens_on": "2027-02-16",
+      "withdrawn": false,
+      "sources": [
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+        "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf"
+      ],
+      "next_action": "Meet the December LOI gate first. If invited, confirm the portal cutoff and UTC offset before replacing this date-only reminder with an exact time.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T00:00:00Z",
+      "revision": 1,
+      "change": "Added from official sources in the cross-sector funding review; no application or eligibility approval implied."
+    },
+    {
+      "id": "vinnova-cyber-ai-resilience-2027",
+      "title": "Vinnova: cybersecurity, AI and resilience",
+      "track": "Industrial collaborative R&D",
+      "geography": "Swedish industry; funded partners require Swedish establishment",
+      "eligibility": "At least two legal entities, including a Swedish company. Companies in the same group count as one party. Industry needs and use are required; the call includes trustworthy and secure industrial AI. Projects run 12-24 months, with support up to 50% of eligible project costs.",
+      "deadline": "2027-01-19T14:00:00+01:00",
+      "deadline_status": "confirmed",
+      "time_basis": "14:00 on Swedish call page, interpreted as Europe/Stockholm (CET).",
+      "opens_on": "2026-10-13",
+      "withdrawn": false,
+      "sources": [
+        "https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens"
+      ],
+      "next_action": "Check actual industrial need, independent partners and financing capacity before preparing an application. A general resilience theme alone does not establish fit.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T00:00:00Z",
+      "revision": 1,
+      "change": "Added from official sources in the cross-sector funding review; no application or eligibility approval implied."
+    },
+    {
+      "id": "sovereign-tech-fund-watch",
+      "title": "Sovereign Tech Fund: established open infrastructure",
+      "track": "Open infrastructure maintenance",
+      "geography": "International; German-law commissioning agreement",
+      "eligibility": "Existing foundational open-source components with history, community and identifiable downstream users. Prototypes and recently launched projects are excluded. Proposed work must exceed EUR 50,000 and cannot duplicate activities publicly financed now or previously.",
+      "deadline": null,
+      "deadline_status": "unknown",
+      "time_basis": "Programme and application process verified; no fixed closing date established.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://www.sovereign.tech/programs/fund/"
+      ],
+      "next_action": "Use as an ecosystem-maturity watch, not a prototype grant. Check downstream adoption and eligible maintenance work before an expression of interest. Published average process is six months.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T00:00:00Z",
+      "revision": 1,
+      "change": "Added from official sources in the cross-sector funding review; no application or eligibility approval implied."
+    },
+    {
+      "id": "swedish-edih-services-watch",
+      "title": "Swedish EDIHs: testing, expertise and investment support",
+      "track": "Services and research infrastructure",
+      "geography": "Sweden; hub-specific service and applicant conditions",
+      "eligibility": "Digital innovation hubs connect companies and public organizations with test environments, technical expertise, skills and investment support. This is a service route, not a cash-grant award.",
+      "deadline": null,
+      "deadline_status": "unknown",
+      "time_basis": "No common deadline; service availability is hub-specific.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://tillvaxtverket.se/tillvaxtverket/omtillvaxtverket/varauppdrag/allauppdrag/digitalainnovationshubbar.2407.html"
+      ],
+      "next_action": "Match the actual technical verification need to a hub; confirm capacity, fees, any subsidy and state-aid conditions. Do not assume services are free.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T00:00:00Z",
+      "revision": 1,
+      "change": "Added from official sources in the cross-sector funding review; no application or eligibility approval implied."
+    },
+    {
+      "id": "postkodlotteriet-project-support",
+      "title": "Postkodlotteriets Stiftelse: Sweden and the wider world",
+      "track": "Civil-society project support",
+      "geography": "Sweden and international project scope; eligible lead organization required",
+      "eligibility": "Ordinary project support is for nonprofit associations and public-benefit foundations, not companies or individuals. A public-benefit aim does not waive legal-form restrictions.",
+      "deadline": null,
+      "deadline_status": "rolling",
+      "time_basis": "Official application guide accepts project ideas continuously and requests at least four months before planned start.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://postkodlotterietsstiftelse.se/sok-stod/ansok/",
+        "https://postkodlotterietsstiftelse.se/sok-stod/fragor-och-svar/",
+        "https://postkodlotterietsstiftelse.se/sok-stod/ansokningsguide/"
+      ],
+      "next_action": "Relevant to independently led civil-society work with public benefit. Establish a genuine eligible project owner and permitted roles; do not treat a nonprofit as a funding conduit for company R&D.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T00:00:00Z",
+      "revision": 1,
+      "change": "Added from official sources in the cross-sector funding review; no application or eligibility approval implied."
+    },
+    {
+      "id": "bt1d-common-mechanisms-2027",
+      "title": "Breakthrough T1D Common Mechanisms: proposal",
+      "track": "Research and industry",
+      "geography": "International; no citizenship restriction",
+      "eligibility": "Qualified investigators with a relevant doctorate/equivalent and faculty/equivalent role. Academic and for-profit applicants can participate. Mechanistic research must address T1D, multiple sclerosis and lupus; clinical trials excluded.",
+      "deadline": "2027-01-07T17:00:00-05:00",
+      "deadline_status": "confirmed",
+      "time_basis": "17:00 US Eastern Standard Time = 23:00 Europe/Stockholm.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsRFAFY27.pdf",
+        "https://www.breakthrought1d.org/explore-research/funding-opportunities/"
+      ],
+      "next_action": "Community opportunity for autoimmune-mechanism researchers. Check RMS360 proposal requirements and industry documentation; not a general diabetes-device grant.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T07:00:00Z",
+      "revision": 1,
+      "change": "Added in the 11 December source review; availability and eligibility are distinct."
+    },
+    {
+      "id": "bt1d-project-concepts-2027-round-2",
+      "title": "Breakthrough T1D Improving Lives: mandatory LOI",
+      "track": "Research institution",
+      "geography": "International eligible research hosts",
+      "eligibility": "Normally non-profit/public institutions; investigator requires doctoral/medical degree or equivalent and faculty/equivalent position. Current round is restricted to Improving Lives.",
+      "deadline": "2027-05-06T17:00:00-04:00",
+      "deadline_status": "confirmed",
+      "time_basis": "17:00 US Eastern daylight time = 23:00 Europe/Stockholm.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://www.breakthrought1d.org/explore-research/funding-opportunities/",
+        "https://www.breakthrought1d.org/wp-content/uploads/2026/04/GrantHandbook2026.pdf"
+      ],
+      "next_action": "Assess strategy fit and host eligibility. LOI approval is required before an invited full proposal; later submission date is not yet verified.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T07:00:00Z",
+      "revision": 1,
+      "change": "Added in the 11 December source review; availability and eligibility are distinct."
+    },
+    {
+      "id": "efsd-future-leaders-2027",
+      "title": "EFSD / Novo Nordisk Foundation Future Leaders",
+      "track": "Research career",
+      "geography": "Europe and EFSD associated countries",
+      "eligibility": "Scientists/clinicians 7-12 years after most recent PhD/MD, with specified extensions. Non-profit host throughout award; academic career intent and one-award restriction apply.",
+      "deadline": "2027-03-01T12:00:00+01:00",
+      "deadline_status": "confirmed",
+      "time_basis": "12:00 midday CET explicitly stated.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-novo-nordisk-foundation-future-leaders-award-programme/"
+      ],
+      "next_action": "Check degree-window calculation, institutional support and existing EFSD awards before preparing a submission.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T07:00:00Z",
+      "revision": 1,
+      "change": "Added in the 11 December source review; availability and eligibility are distinct."
+    },
+    {
+      "id": "efsd-rising-star-2027",
+      "title": "EASD Rising Star / EFSD Fellowship",
+      "track": "Early-career researcher",
+      "geography": "Europe and EFSD associated countries",
+      "eligibility": "Non-profit employer; paid-up EASD membership required. Up to seven years after most recent PhD/MSc/MD at the specified reference date, with extensions; one-award restriction applies.",
+      "deadline": "2027-03-15",
+      "deadline_status": "confirmed",
+      "time_basis": "Date confirmed; cutoff clock and timezone not stated on the reviewed call.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://www.europeandiabetesfoundation.org/programmes/programme-calls/easd-rising-star-symposium-and-efsd-rising-star-fellowship-programme/"
+      ],
+      "next_action": "Verify membership, degree window and institutional documents; obtain the exact portal closing time. Do not assume midnight.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T07:00:00Z",
+      "revision": 1,
+      "change": "Added in the 11 December source review; availability and eligibility are distinct."
+    },
+    {
+      "id": "eic-transition-2027",
+      "title": "EIC Transition 2027",
+      "track": "Research commercialisation",
+      "geography": "EU and Horizon Europe associated countries",
+      "eligibility": "Single eligible SME/start-up or research-performing entity. Must build on an eligible funded project result at the required maturity; not open to any prior research.",
+      "deadline": "2027-09-14T17:00:00+02:00",
+      "deadline_status": "confirmed",
+      "time_basis": "17:00 Brussels local time (CEST).",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en",
+        "https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf"
+      ],
+      "next_action": "Verify eligible prior project, result rights and TRL first. The page still links a 2026 eligible-project list; check the 2027 list and required letter of intent before applying.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T07:00:00Z",
+      "revision": 1,
+      "change": "Added in the 11 December source review; availability and eligibility are distinct."
+    },
+    {
+      "id": "eic-accelerator-short-2027",
+      "title": "EIC Accelerator: short-proposal gate",
+      "track": "Company innovation",
+      "geography": "EU and Horizon Europe associated countries; relocation routes have conditions",
+      "eligibility": "Start-ups and SMEs with breakthrough innovation and scale-up potential. Grant activity concerns TRL 6-8; check maturity before treating this as early research funding.",
+      "deadline": null,
+      "deadline_status": "rolling",
+      "time_basis": "Short proposals accepted at any time; full proposals have separate batches.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+      ],
+      "next_action": "Assess maturity and eligibility. A GO on the short proposal is normally needed before a full proposal; allow for evaluation lead time.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T07:00:00Z",
+      "revision": 1,
+      "change": "Added in the 11 December source review; availability and eligibility are distinct."
+    },
+    {
+      "id": "eic-accelerator-full-2027-01-20",
+      "title": "EIC Accelerator full-proposal batch 2027-01-20",
+      "track": "Company innovation",
+      "geography": "EU and eligible associated-country applicants",
+      "eligibility": "Eligible company with short-proposal GO or approved Fast Track/Plug-In route; see the short-proposal record.",
+      "deadline": "2027-01-20T17:00:00+01:00",
+      "deadline_status": "confirmed",
+      "time_basis": "17:00 Brussels local time.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+      ],
+      "next_action": "Confirm admission to the full stage and current portal requirements before choosing this batch.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T07:00:00Z",
+      "revision": 1,
+      "change": "Added in the 11 December source review; availability and eligibility are distinct."
+    },
+    {
+      "id": "eic-accelerator-full-2027-03-17",
+      "title": "EIC Accelerator full-proposal batch 2027-03-17",
+      "track": "Company innovation",
+      "geography": "EU and eligible associated-country applicants",
+      "eligibility": "Eligible company with short-proposal GO or approved Fast Track/Plug-In route; see the short-proposal record.",
+      "deadline": "2027-03-17T17:00:00+01:00",
+      "deadline_status": "confirmed",
+      "time_basis": "17:00 Brussels local time.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+      ],
+      "next_action": "Confirm admission to the full stage and current portal requirements before choosing this batch.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T07:00:00Z",
+      "revision": 1,
+      "change": "Added in the 11 December source review; availability and eligibility are distinct."
+    },
+    {
+      "id": "eic-accelerator-full-2027-09-01",
+      "title": "EIC Accelerator full-proposal batch 2027-09-01",
+      "track": "Company innovation",
+      "geography": "EU and eligible associated-country applicants",
+      "eligibility": "Eligible company with short-proposal GO or approved Fast Track/Plug-In route; see the short-proposal record.",
+      "deadline": "2027-09-01T17:00:00+02:00",
+      "deadline_status": "confirmed",
+      "time_basis": "17:00 Brussels local time.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+      ],
+      "next_action": "Confirm admission to the full stage and current portal requirements before choosing this batch.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T07:00:00Z",
+      "revision": 1,
+      "change": "Added in the 11 December source review; availability and eligibility are distinct."
+    },
+    {
+      "id": "eic-accelerator-full-2027-11-04",
+      "title": "EIC Accelerator full-proposal batch 2027-11-04",
+      "track": "Company innovation",
+      "geography": "EU and eligible associated-country applicants",
+      "eligibility": "Eligible company with short-proposal GO or approved Fast Track/Plug-In route; see the short-proposal record.",
+      "deadline": "2027-11-04T17:00:00+01:00",
+      "deadline_status": "confirmed",
+      "time_basis": "17:00 Brussels local time.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+      ],
+      "next_action": "Confirm admission to the full stage and current portal requirements before choosing this batch.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T07:00:00Z",
+      "revision": 1,
+      "change": "Added in the 11 December source review; availability and eligibility are distinct."
+    },
+    {
+      "id": "horizon-health-ncd-2027-date-conflict",
+      "title": "Horizon Health NCD interventions: unresolved stage dates",
+      "track": "Collaborative research",
+      "geography": "Horizon Europe; Annex B and topic-specific country rules",
+      "eligibility": "Research consortium addressing innovative NCD interventions. Full eligibility and submission portal require further verification.",
+      "deadline": null,
+      "deadline_status": "unknown",
+      "time_basis": "Conflicting official/indexed schedules: work programme and HaDEA show 17 February / 16 September 2027; indexed portal material shows 13 April / 22 September. Portal body was unreadable.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://hadea.ec.europa.eu/calls-proposals/innovative-healthcare-interventions-non-communicable-diseases_en",
+        "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf",
+        "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-02-DISEASE-01-two-stage"
+      ],
+      "next_action": "Resolve dates through the live topic portal or national contact point. Separate stage records are tentative planning reminders using the earlier work-programme dates, not a resolution of the conflict.",
+      "last_verified": "2026-12-12",
+      "updated_at": "2026-12-12T07:03:05Z",
+      "revision": 2,
+      "change": "HaDEA reconfirmed 17 February / 16 September; live portal again returned only a shell. Historical indexed alternatives remain unresolved. Stamp covers readable HaDEA evidence only."
+    },
+    {
+      "id": "horizon-health-vht-2027",
+      "title": "Horizon Health: Virtual Human Twins, TOOL-04",
+      "track": "Collaborative research",
+      "geography": "EU/associated-country consortia; topic permits US funding",
+      "eligibility": "Multi-scale, multi-organ models for prevention and diagnosis. Consortium and Annex B conditions still need portal verification; a generic digital twin is not sufficient.",
+      "deadline": "2027-09-16T17:00:00+02:00",
+      "deadline_status": "preliminary",
+      "time_basis": "Work programme: 17:00 Brussels local time. Planned schedule retained as preliminary pending readable live portal.",
+      "opens_on": "2027-06-03",
+      "withdrawn": false,
+      "sources": [
+        "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf",
+        "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-03-TOOL-04"
+      ],
+      "next_action": "Check clinical scope, consortium and current Annex B; confirm opening and cutoff in portal. Portal retrieval did not establish current status.",
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-11T07:00:00Z",
+      "revision": 1,
+      "change": "Added in the 11 December source review; availability and eligibility are distinct."
+    },
+    {
+      "id": "vr-clinical-study-2027-watch",
+      "title": "Swedish Research Council clinical treatment studies 2027",
+      "track": "Research institution",
+      "geography": "Sweden; exact 2027 administering-organization rules await full call",
+      "eligibility": "Swedish clinical-research route. The 2027 procedure requires a full application directly and support letters from every participating region. Final investigator, host and study requirements await the actual call.",
+      "deadline": null,
+      "deadline_status": "unknown",
+      "time_basis": "Official announcement specifies January–February 2027 only; exact deadline and clock not verified",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlingsforskning.html",
+        "https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-utlysningsaret-2027---nyheter-och-datum.html"
+      ],
+      "next_action": "Plan the full submission and regional support letters before opening. January–February window announced; verify precise opening, deadline, timezone and 2027 eligibility. Do not rely on the previous two-stage procedure.",
+      "last_verified": "2026-12-12",
+      "updated_at": "2026-12-12T07:03:05Z",
+      "revision": 1,
+      "change": "Newly recorded procedure/timing change announced earlier in 2026; not a claim that the call opened today."
+    },
+    {
+      "id": "vr-clinical-planning-2027-watch",
+      "title": "Swedish Research Council clinical planning / feasibility 2027",
+      "track": "Research institution",
+      "geography": "Sweden; exact 2027 administering-organization rules await full call",
+      "eligibility": "Planning or feasibility work ahead of a future clinical treatment study. Final 2027 investigator, administering-organization and collaboration requirements not verified; not a general company grant.",
+      "deadline": null,
+      "deadline_status": "unknown",
+      "time_basis": "Official announcement specifies January–February 2027 only; exact deadline and clock not verified",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlingsforskning.html",
+        "https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-utlysningsaret-2027---nyheter-och-datum.html"
+      ],
+      "next_action": "Prepare for the announced January–February application window instead of the former summer round. Verify actual 2027 call, cutoff and host requirements; do not copy expired 2026 conditions.",
+      "last_verified": "2026-12-12",
+      "updated_at": "2026-12-12T07:03:05Z",
+      "revision": 1,
+      "change": "Newly recorded procedure/timing change announced earlier in 2026; not a claim that the call opened today."
     }
   ]
 }
