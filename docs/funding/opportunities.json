@@ -73,7 +73,7 @@
       "title": "Vinnova future innovative life science solutions",
       "track": "Collaborative R&D",
       "geography": "Sweden; check establishment rules for funded parties",
-      "eligibility": "At least three participating actors with company and academia represented; review independence and Swedish funding conditions.",
+      "eligibility": "At least three parties including a company and a university or university college. Check Swedish establishment and independence rules. Each SME needs net sales or equity of at least 25% of its own total eligible project costs.",
       "deadline": "2027-02-09T14:00:00+01:00",
       "deadline_status": "confirmed",
       "time_basis": "14:00 on Swedish call page, interpreted as Europe/Stockholm (CET)",
@@ -82,11 +82,11 @@
       "sources": [
         "https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtidens-innovativa-losningar-inom-2026-01895"
       ],
-      "next_action": "Check technical scope, independent parties, research host and consortium readiness before a go/no-go decision.",
+      "next_action": "Check the consortium and each SME against the call. If no annual report has been filed, verify the required certificate from an auditor or authorized accounting consultant.",
       "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 2,
-      "change": "Official source re-read on 12 December 2026; recorded dates unchanged. This source check does not establish applicant eligibility."
+      "updated_at": "2026-12-12T12:37:10Z",
+      "revision": 3,
+      "change": "Clarified consortium composition and the SME financial capacity test, including documentation for firms without filed accounts."
     },
     {
       "id": "efsd-lilly-2027",
@@ -114,7 +114,7 @@
       "title": "Forte project grants 2027",
       "track": "Research institution",
       "geography": "Sweden; check administering organization conditions",
-      "eligibility": "Principal applicant must hold a doctorate by closing; health, working life or welfare scope. Final conditions await opening.",
+      "eligibility": "Health, working life or welfare research. Principal applicant must hold a doctorate by closing and be employed by an approved administering organization at project start. Final conditions await opening.",
       "deadline": "2027-03-02T14:00:00+01:00",
       "deadline_status": "preliminary",
       "time_basis": "14:00 on Swedish page, interpreted as Europe/Stockholm; all information marked preliminary",
@@ -123,11 +123,31 @@
       "sources": [
         "https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027"
       ],
-      "next_action": "Re-read the final call when it opens; assess fit of human adaptation and treatment-burden research.",
+      "next_action": "Confirm the host in Prisma and recheck the final call at opening. Arrange host signature within seven calendar days after closing.",
       "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 2,
-      "change": "Official source re-read on 12 December 2026; recorded dates unchanged. This source check does not establish applicant eligibility."
+      "updated_at": "2026-12-12T12:37:10Z",
+      "revision": 3,
+      "change": "Recorded the approved host requirement and linked the separate mandatory signature stage. The call remains preliminary."
+    },
+    {
+      "id": "forte-project-2027-host-signature",
+      "title": "Forte project grants 2027 — administering organization signature",
+      "track": "Research institution",
+      "geography": "Sweden; check administering organization conditions",
+      "eligibility": "Mandatory for submitted proposals. The approved administering organization must sign the application in Prisma.",
+      "deadline": "2027-03-09",
+      "deadline_status": "preliminary",
+      "time_basis": "Preliminary date calculated from the 2 March close plus seven calendar days. No separate signature cutoff time stated.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027"
+      ],
+      "next_action": "Arrange a signatory before submission. Verify the deadline in Prisma and confirm the signature was recorded. Recalculate if the call moves.",
+      "last_verified": "2026-12-12",
+      "updated_at": "2026-12-12T12:37:10Z",
+      "revision": 1,
+      "change": "Added a separate reminder for mandatory host signature based on the preliminary call. This is not a second application window."
     },
     {
       "id": "eurostars-call-12-2027",
@@ -176,7 +196,7 @@
       "title": "Almi verification support",
       "track": "Company innovation",
       "geography": "Sweden; regional availability",
-      "eligibility": "New or established Swedish SMEs, subject to regional assessment and availability. Primarily external services to verify critical assumptions, not general product development or an automatic fixed-value check. Individuals can also qualify with a Swedish personal identity number, Swedish bank account and intent to start a Swedish business.",
+      "eligibility": "New or established Swedish SMEs, subject to regional assessment and availability. Primarily external services to verify critical assumptions, not general product development or an automatic fixed-value check. Individuals can also qualify with a Swedish personal identity number, Swedish bank account and intent to start a Swedish business. Production and prototypes or investments creating lasting value are excluded.",
       "deadline": null,
       "deadline_status": "rolling",
       "time_basis": "No fixed national cutoff verified",
@@ -187,9 +207,9 @@
       ],
       "next_action": "Speak to a regional advisor before applying; confirm eligible activity and approval before commissioning work. Almi indicates up to a few weeks after a complete application.",
       "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T07:03:05Z",
-      "revision": 3,
-      "change": "Restored individual-applicant access from PR #40 and reconfirmed it on Almi's page; availability remains subject to regional assessment."
+      "updated_at": "2026-12-12T12:37:10Z",
+      "revision": 4,
+      "change": "Restored limits on prototypes, investments and production while retaining the individual-applicant route."
     },
     {
       "id": "dfg-research-grants",
@@ -216,7 +236,7 @@
       "title": "Swedish Diabetes Foundation next research call",
       "track": "Research institution",
       "geography": "Sweden",
-      "eligibility": "Current general page requires a doctoral principal applicant with at least half of salary paid in Sweden; recheck conditions for the next dated call.",
+      "eligibility": "Current general page requires a doctoral principal applicant with at least half of salary paid in Sweden; recheck conditions for the next dated call. The current Ung forskare category requires a doctorate within five years at application, paid employment of at least 50% at a Swedish institution and evidence of research independence.",
       "deadline": null,
       "deadline_status": "unknown",
       "time_basis": "Next deadline not verified",
@@ -227,9 +247,9 @@
       ],
       "next_action": "Page lists an annual 20 June–15 September window but no explicit 2027 call. Keep next deadline unknown until the new edition is confirmed.",
       "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 2,
-      "change": "General eligibility and annual window checked; no explicit 2027 call found on the listed source. No year or timezone invented."
+      "updated_at": "2026-12-12T12:37:10Z",
+      "revision": 3,
+      "change": "Restored separate early-career conditions from the current general guidance. The next dated call remains unverified."
     },
     {
       "id": "diabetes-uk-funding-watch",
@@ -309,11 +329,11 @@
         "https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf",
         "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
       ],
-      "next_action": "Pathfinder Open stages are listed separately. Accelerator requires its short-proposal gate before full application; Transition requires eligible prior results. Verify live portals and maturity.",
+      "next_action": "Check the separate Pathfinder Open stages. Accelerator normally requires a short-proposal GO. Approved Fast Track or Plug-In routes allow direct full proposals. Transition requires eligible prior results. Verify live portals and maturity.",
       "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 2,
-      "change": "Adopted 2027 work programme checked; Pathfinder now has a mandatory first stage and commitment letters. Programme discovery remains open."
+      "updated_at": "2026-12-12T12:37:10Z",
+      "revision": 3,
+      "change": "Clarified approved direct routes to Accelerator full applications. Pathfinder Open retains its first stage and commitment letters."
     },
     {
       "id": "horizon-health-watch",
@@ -341,7 +361,7 @@
       "title": "Vinnova efficient development of cyber-physical systems",
       "track": "Collaborative R&D",
       "geography": "Sweden; funded parties must meet Swedish entity/establishment rules",
-      "eligibility": "At least two industrial companies. Industry-driven AI methods/tools across product development, requirements, verification and regulatory compliance; research bodies may also join.",
+      "eligibility": "At least two industrial companies. Industry-driven AI methods/tools across product development, requirements, verification and regulatory compliance; research bodies may also join. Duration 12–24 months. Support covers at most 50% of total eligible project costs.",
       "deadline": "2027-01-19T14:00:00+01:00",
       "deadline_status": "confirmed",
       "time_basis": "14:00 Swedish call time, interpreted as Europe/Stockholm (CET)",
@@ -352,16 +372,16 @@
       ],
       "next_action": "Confirm a shared industrial problem, participating companies, eligible costs and application/CV annexes before preparing a proposal.",
       "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 1,
-      "change": "Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today."
+      "updated_at": "2026-12-12T12:37:10Z",
+      "revision": 2,
+      "change": "Restored project duration and the project-level funding ceiling."
     },
     {
       "id": "breakthrough-innovative-2027",
       "title": "Breakthrough T1D FY27 Innovative Awards — full proposal",
       "track": "Research institution",
       "geography": "US and foreign non-profit/public organizations",
-      "eligibility": "Qualified doctoral/equivalent investigators with faculty/equivalent positions. Focused, testable high-risk T1D research; preliminary data not required. Not a direct for-profit company award.",
+      "eligibility": "Qualified doctoral/equivalent investigators with faculty/equivalent positions. Focused, testable high-risk T1D research; preliminary data not required. Not a direct for-profit company award. Merely incremental studies and resource generation alone are excluded.",
       "deadline": "2027-01-27T17:00:00-05:00",
       "deadline_status": "confirmed",
       "time_basis": "17:00 Eastern explicitly stated in RFA; January EST = 23:00 CET",
@@ -370,11 +390,11 @@
       "sources": [
         "https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27InnovativeRFA.pdf"
       ],
-      "next_action": "Confirm investigator/host status and strategy fit; use RMS360 templates. Human-subject work needs the additional research safeguards specified by the funder.",
+      "next_action": "Submit the full proposal directly in RMS360. The RFA lists no separate LOI. Check host eligibility, templates and extra documentation for human-subject research.",
       "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 1,
-      "change": "Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today."
+      "updated_at": "2026-12-12T12:37:10Z",
+      "revision": 2,
+      "change": "Restored direct full submission and exclusions for incremental and resource-only work."
     },
     {
       "id": "breakthrough-iddp-enquiry",
@@ -485,7 +505,7 @@
       "title": "ADA Scholars 2027 — career-development application",
       "track": "Early-career professionals",
       "geography": "US-oriented training criteria; full geographical eligibility not confirmed",
-      "eligibility": "Eligible residents, fellows and certain clinicians/researchers within two years of fellowship/postdoctoral training. Career development, with selected conference scholarships; not a project grant.",
+      "eligibility": "Medical residents confirmed in an ACGME-accredited program, relevant fellows currently enrolled or finished within two years, or early-career clinicians or researchers within two years of fellowship or postdoctoral training. Career development, not a project grant.",
       "deadline": "2027-03-19",
       "deadline_status": "confirmed",
       "time_basis": "Date confirmed; cutoff time and timezone not published on the reviewed page",
@@ -496,9 +516,9 @@
       ],
       "next_action": "Check exact career category, geographic conditions, event attendance and portal cutoff before relying on the date.",
       "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 1,
-      "change": "Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today."
+      "updated_at": "2026-12-12T12:37:10Z",
+      "revision": 2,
+      "change": "Restored ACGME accreditation for the resident route and clarified fellowship timing. Cutoff time and full geographic rules remain unconfirmed."
     },
     {
       "id": "mozilla-fellowship-2027-loi",
@@ -528,9 +548,9 @@
       "track": "Individual fellowship",
       "geography": "International; invited applicants only",
       "eligibility": "Only shortlisted LOI applicants invited on 16 February 2027 may submit. This deadline does not reopen the initial application stage.",
-      "deadline": "2027-03-13",
-      "deadline_status": "preliminary",
-      "time_basis": "Stockholm date reminder: funder says 12 March 23:59 Pacific (UTC-8), but US Pacific daylight saving normally makes that UTC-7. Both interpretations fall on 13 March in Stockholm; exact cutoff needs confirmation.",
+      "deadline": "2027-03-13T08:59:00+01:00",
+      "deadline_status": "confirmed",
+      "time_basis": "12 March 2027 at 23:59 Pacific (UTC-8), equivalent to 13 March at 08:59 CET in Stockholm.",
       "opens_on": "2027-02-16",
       "withdrawn": false,
       "sources": [
@@ -538,11 +558,11 @@
         "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
         "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf"
       ],
-      "next_action": "Meet the December LOI gate first. If invited, confirm the portal cutoff and UTC offset before replacing this date-only reminder with an exact time.",
-      "last_verified": "2026-12-11",
-      "updated_at": "2026-12-11T00:00:00Z",
-      "revision": 1,
-      "change": "Added from official sources in the cross-sector funding review; no application or eligibility approval implied."
+      "next_action": "Submit the mandatory December LOI first. Check for an invitation on 16 February before preparing the full submission.",
+      "last_verified": "2026-12-12",
+      "updated_at": "2026-12-12T12:37:10Z",
+      "revision": 2,
+      "change": "Confirmed the exact invitation-only cutoff against the call and RFP. Pacific daylight saving begins two days after the deadline."
     },
     {
       "id": "vinnova-cyber-ai-resilience-2027",
@@ -846,10 +866,10 @@
         "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-02-DISEASE-01-two-stage"
       ],
       "next_action": "Resolve dates through the live topic portal or national contact point. Separate stage records are tentative planning reminders using the earlier work-programme dates, not a resolution of the conflict.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T07:03:05Z",
-      "revision": 2,
-      "change": "HaDEA reconfirmed 17 February / 16 September; live portal again returned only a shell. Historical indexed alternatives remain unresolved. Stamp covers readable HaDEA evidence only."
+      "last_verified": "2026-12-11",
+      "updated_at": "2026-12-12T12:37:10Z",
+      "revision": 3,
+      "change": "Retained the earlier verification date because the live portal was unreadable. The two preliminary stage records cover the readable agency and programme sources."
     },
     {
       "id": "horizon-health-vht-2027",

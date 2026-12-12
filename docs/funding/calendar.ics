@@ -197,21 +197,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:688079d1-a84a-5f1c-aa13-9d7f25cf313e
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:2
+DTSTAMP:20261212T123710Z
+LAST-MODIFIED:20261212T123710Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova future innovative life science solutions — deadline
 DESCRIPTION:Deadline: 2027-02-09T14:00:00+01:00 (confirmed). 14:00 on Swedi
  sh call page\, interpreted as Europe/Stockholm (CET).\nWho: At least three
-  participating actors with company and academia represented\; review indep
- endence and Swedish funding conditions.\nWhere: Sweden\; check establishme
- nt rules for funded parties\nNext: Check technical scope\, independent par
- ties\, research host and consortium readiness before a go/no-go decision.\
- nVerified: 2026-12-12. Check the official call before relying on this reco
- rd.\nhttps://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framt
- idens-innovativa-losningar-inom-2026-01895
+  parties including a company and a university or university college. Check
+  Swedish establishment and independence rules. Each SME needs net sales or
+  equity of at least 25% of its own total eligible project costs.\nWhere: S
+ weden\; check establishment rules for funded parties\nNext: Check the cons
+ ortium and each SME against the call. If no annual report has been filed\,
+  verify the required certificate from an auditor or authorized accounting
+  consultant.\nVerified: 2026-12-12. Check the official call before relying
+  on this record.\nhttps://www.vinnova.se/e/utlysning-for-initiering-av-202
+ 6-01816/framtidens-innovativa-losningar-inom-2026-01895
 URL:https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtid
  ens-innovativa-losningar-inom-2026-01895
 DTSTART:20270209T130000Z
@@ -243,21 +245,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:f10b839c-60c5-5bd2-b52b-0bb8baaff815
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:2
+DTSTAMP:20261212T123710Z
+LAST-MODIFIED:20261212T123710Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova future innovative life science solutions — opens
 DESCRIPTION:Deadline: 2027-02-09T14:00:00+01:00 (confirmed). 14:00 on Swedi
  sh call page\, interpreted as Europe/Stockholm (CET).\nWho: At least three
-  participating actors with company and academia represented\; review indep
- endence and Swedish funding conditions.\nWhere: Sweden\; check establishme
- nt rules for funded parties\nNext: Check technical scope\, independent par
- ties\, research host and consortium readiness before a go/no-go decision.\
- nVerified: 2026-12-12. Check the official call before relying on this reco
- rd.\nhttps://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framt
- idens-innovativa-losningar-inom-2026-01895
+  parties including a company and a university or university college. Check
+  Swedish establishment and independence rules. Each SME needs net sales or
+  equity of at least 25% of its own total eligible project costs.\nWhere: S
+ weden\; check establishment rules for funded parties\nNext: Check the cons
+ ortium and each SME against the call. If no annual report has been filed\,
+  verify the required certificate from an auditor or authorized accounting
+  consultant.\nVerified: 2026-12-12. Check the official call before relying
+  on this record.\nhttps://www.vinnova.se/e/utlysning-for-initiering-av-202
+ 6-01816/framtidens-innovativa-losningar-inom-2026-01895
 URL:https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtid
  ens-innovativa-losningar-inom-2026-01895
 DTSTART;VALUE=DATE:20261001
@@ -312,21 +316,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:4ad8e675-f8b2-510d-bd2b-bb8cff736f37
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:2
+DTSTAMP:20261212T123710Z
+LAST-MODIFIED:20261212T123710Z
+SEQUENCE:3
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SUMMARY:PRELIMINARY: Forte project grants 2027 — deadline
 DESCRIPTION:Deadline: 2027-03-02T14:00:00+01:00 (preliminary). 14:00 on Swe
  dish page\, interpreted as Europe/Stockholm\; all information marked preli
- minary.\nWho: Principal applicant must hold a doctorate by closing\; healt
- h\, working life or welfare scope. Final conditions await opening.\nWhere:
-  Sweden\; check administering organization conditions\nNext: Re-read the f
- inal call when it opens\; assess fit of human adaptation and treatment-bur
- den research.\nVerified: 2026-12-12. Check the official call before relyin
- g on this record.\nhttps://forte.se/sok-finansiering/utlysningar/projektbi
- drag-2027
+ minary.\nWho: Health\, working life or welfare research. Principal applica
+ nt must hold a doctorate by closing and be employed by an approved adminis
+ tering organization at project start. Final conditions await opening.\nWhe
+ re: Sweden\; check administering organization conditions\nNext: Confirm th
+ e host in Prisma and recheck the final call at opening. Arrange host signa
+ ture within seven calendar days after closing.\nVerified: 2026-12-12. Chec
+ k the official call before relying on this record.\nhttps://forte.se/sok-f
+ inansiering/utlysningar/projektbidrag-2027
 URL:https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027
 DTSTART:20270302T130000Z
 BEGIN:VALARM
@@ -357,24 +362,72 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:1af2cae8-6d82-5cef-af1d-396db43d62af
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:2
+DTSTAMP:20261212T123710Z
+LAST-MODIFIED:20261212T123710Z
+SEQUENCE:3
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SUMMARY:PRELIMINARY: Forte project grants 2027 — opens
 DESCRIPTION:Deadline: 2027-03-02T14:00:00+01:00 (preliminary). 14:00 on Swe
  dish page\, interpreted as Europe/Stockholm\; all information marked preli
- minary.\nWho: Principal applicant must hold a doctorate by closing\; healt
- h\, working life or welfare scope. Final conditions await opening.\nWhere:
-  Sweden\; check administering organization conditions\nNext: Re-read the f
- inal call when it opens\; assess fit of human adaptation and treatment-bur
- den research.\nVerified: 2026-12-12. Check the official call before relyin
- g on this record.\nhttps://forte.se/sok-finansiering/utlysningar/projektbi
- drag-2027
+ minary.\nWho: Health\, working life or welfare research. Principal applica
+ nt must hold a doctorate by closing and be employed by an approved adminis
+ tering organization at project start. Final conditions await opening.\nWhe
+ re: Sweden\; check administering organization conditions\nNext: Confirm th
+ e host in Prisma and recheck the final call at opening. Arrange host signa
+ ture within seven calendar days after closing.\nVerified: 2026-12-12. Chec
+ k the official call before relying on this record.\nhttps://forte.se/sok-f
+ inansiering/utlysningar/projektbidrag-2027
 URL:https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:cb78d8db-13aa-554b-b986-3bd10be2fd05
+DTSTAMP:20261212T123710Z
+LAST-MODIFIED:20261212T123710Z
+SEQUENCE:1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:PRELIMINARY: TIME UNVERIFIED: Forte project grants 2027 — adminis
+ tering organization signature — deadline
+DESCRIPTION:Deadline: 2027-03-09 (preliminary). Preliminary date calculated
+  from the 2 March close plus seven calendar days. No separate signature cu
+ toff time stated..\nWho: Mandatory for submitted proposals. The approved a
+ dministering organization must sign the application in Prisma.\nWhere: Swe
+ den\; check administering organization conditions\nNext: Arrange a signato
+ ry before submission. Verify the deadline in Prisma and confirm the signat
+ ure was recorded. Recalculate if the call moves.\nVerified: 2026-12-12. Ch
+ eck the official call before relying on this record.\nhttps://forte.se/sok
+ -finansiering/utlysningar/projektbidrag-2027
+URL:https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:ff9962eb-d810-5001-a1dd-83da996360f4
@@ -521,9 +574,9 @@ DTEND;VALUE=DATE:20270204
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:1832449f-2045-5162-bd7d-a9017fefacd9
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:1
+DTSTAMP:20261212T123710Z
+LAST-MODIFIED:20261212T123710Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova efficient development of cyber-physical systems — deadlin
@@ -532,12 +585,13 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish
   call time\, interpreted as Europe/Stockholm (CET).\nWho: At least two ind
  ustrial companies. Industry-driven AI methods/tools across product develop
  ment\, requirements\, verification and regulatory compliance\; research bo
- dies may also join.\nWhere: Sweden\; funded parties must meet Swedish enti
- ty/establishment rules\nNext: Confirm a shared industrial problem\, partic
- ipating companies\, eligible costs and application/CV annexes before prepa
- ring a proposal.\nVerified: 2026-12-12. Check the official call before rel
- ying on this record.\nhttps://www.vinnova.se/e/avancerad-digitalisering-in
- dustriell-2024-04161/effektiv-produktutveckling-av-2026-01892/
+ dies may also join. Duration 12–24 months. Support covers at most 50% of
+  total eligible project costs.\nWhere: Sweden\; funded parties must meet S
+ wedish entity/establishment rules\nNext: Confirm a shared industrial probl
+ em\, participating companies\, eligible costs and application/CV annexes b
+ efore preparing a proposal.\nVerified: 2026-12-12. Check the official call
+  before relying on this record.\nhttps://www.vinnova.se/e/avancerad-digita
+ lisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
  1/effektiv-produktutveckling-av-2026-01892/
 DTSTART:20270119T130000Z
@@ -569,9 +623,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:a2557b77-82ff-5a9d-800e-bdc8c6ee4b54
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:1
+DTSTAMP:20261212T123710Z
+LAST-MODIFIED:20261212T123710Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova efficient development of cyber-physical systems — opens
@@ -579,12 +633,13 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish
   call time\, interpreted as Europe/Stockholm (CET).\nWho: At least two ind
  ustrial companies. Industry-driven AI methods/tools across product develop
  ment\, requirements\, verification and regulatory compliance\; research bo
- dies may also join.\nWhere: Sweden\; funded parties must meet Swedish enti
- ty/establishment rules\nNext: Confirm a shared industrial problem\, partic
- ipating companies\, eligible costs and application/CV annexes before prepa
- ring a proposal.\nVerified: 2026-12-12. Check the official call before rel
- ying on this record.\nhttps://www.vinnova.se/e/avancerad-digitalisering-in
- dustriell-2024-04161/effektiv-produktutveckling-av-2026-01892/
+ dies may also join. Duration 12–24 months. Support covers at most 50% of
+  total eligible project costs.\nWhere: Sweden\; funded parties must meet S
+ wedish entity/establishment rules\nNext: Confirm a shared industrial probl
+ em\, participating companies\, eligible costs and application/CV annexes b
+ efore preparing a proposal.\nVerified: 2026-12-12. Check the official call
+  before relying on this record.\nhttps://www.vinnova.se/e/avancerad-digita
+ lisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
  1/effektiv-produktutveckling-av-2026-01892/
 DTSTART;VALUE=DATE:20261013
@@ -592,9 +647,9 @@ DTEND;VALUE=DATE:20261014
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:10e55fe4-1f4e-5a5c-8955-335552e797ff
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:1
+DTSTAMP:20261212T123710Z
+LAST-MODIFIED:20261212T123710Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Breakthrough T1D FY27 Innovative Awards — full proposal — deadl
@@ -603,12 +658,13 @@ DESCRIPTION:Deadline: 2027-01-27T17:00:00-05:00 (confirmed). 17:00 Eastern
   explicitly stated in RFA\; January EST = 23:00 CET.\nWho: Qualified docto
  ral/equivalent investigators with faculty/equivalent positions. Focused\,
   testable high-risk T1D research\; preliminary data not required. Not a di
- rect for-profit company award.\nWhere: US and foreign non-profit/public or
- ganizations\nNext: Confirm investigator/host status and strategy fit\; use
-  RMS360 templates. Human-subject work needs the additional research safegu
- ards specified by the funder.\nVerified: 2026-12-12. Check the official ca
- ll before relying on this record.\nhttps://www.breakthrought1d.org/wp-cont
- ent/uploads/2026/12/FY27InnovativeRFA.pdf
+ rect for-profit company award. Merely incremental studies and resource gen
+ eration alone are excluded.\nWhere: US and foreign non-profit/public organ
+ izations\nNext: Submit the full proposal directly in RMS360. The RFA lists
+  no separate LOI. Check host eligibility\, templates and extra documentati
+ on for human-subject research.\nVerified: 2026-12-12. Check the official c
+ all before relying on this record.\nhttps://www.breakthrought1d.org/wp-con
+ tent/uploads/2026/12/FY27InnovativeRFA.pdf
 URL:https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27Innovati
  veRFA.pdf
 DTSTART:20270127T220000Z
@@ -885,23 +941,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:258dd7fa-05cd-5aeb-b32e-5ed333530396
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:1
+DTSTAMP:20261212T123710Z
+LAST-MODIFIED:20261212T123710Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:TIME UNVERIFIED: ADA Scholars 2027 — career-development applicati
  on — deadline
 DESCRIPTION:Deadline: 2027-03-19 (confirmed). Date confirmed\; cutoff time
-  and timezone not published on the reviewed page.\nWho: Eligible residents
- \, fellows and certain clinicians/researchers within two years of fellowsh
- ip/postdoctoral training. Career development\, with selected conference sc
- holarships\; not a project grant.\nWhere: US-oriented training criteria\;
-  full geographical eligibility not confirmed\nNext: Check exact career cat
- egory\, geographic conditions\, event attendance and portal cutoff before
-  relying on the date.\nVerified: 2026-12-12. Check the official call befor
- e relying on this record.\nhttps://professional.diabetes.org/research-gran
- ts/current-funding-opportunities-ada-scholars
+  and timezone not published on the reviewed page.\nWho: Medical residents
+  confirmed in an ACGME-accredited program\, relevant fellows currently enr
+ olled or finished within two years\, or early-career clinicians or researc
+ hers within two years of fellowship or postdoctoral training. Career devel
+ opment\, not a project grant.\nWhere: US-oriented training criteria\; full
+  geographical eligibility not confirmed\nNext: Check exact career category
+ \, geographic conditions\, event attendance and portal cutoff before relyi
+ ng on the date.\nVerified: 2026-12-12. Check the official call before rely
+ ing on this record.\nhttps://professional.diabetes.org/research-grants/cur
+ rent-funding-opportunities-ada-scholars
 URL:https://professional.diabetes.org/research-grants/current-funding-oppor
  tunities-ada-scholars
 DTSTART;VALUE=DATE:20270319
@@ -934,22 +991,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:440dceeb-ab87-5410-920e-db8b4a6cdbba
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:1
+DTSTAMP:20261212T123710Z
+LAST-MODIFIED:20261212T123710Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ADA Scholars 2027 — career-development application — opens
 DESCRIPTION:Deadline: 2027-03-19 (confirmed). Date confirmed\; cutoff time
-  and timezone not published on the reviewed page.\nWho: Eligible residents
- \, fellows and certain clinicians/researchers within two years of fellowsh
- ip/postdoctoral training. Career development\, with selected conference sc
- holarships\; not a project grant.\nWhere: US-oriented training criteria\;
-  full geographical eligibility not confirmed\nNext: Check exact career cat
- egory\, geographic conditions\, event attendance and portal cutoff before
-  relying on the date.\nVerified: 2026-12-12. Check the official call befor
- e relying on this record.\nhttps://professional.diabetes.org/research-gran
- ts/current-funding-opportunities-ada-scholars
+  and timezone not published on the reviewed page.\nWho: Medical residents
+  confirmed in an ACGME-accredited program\, relevant fellows currently enr
+ olled or finished within two years\, or early-career clinicians or researc
+ hers within two years of fellowship or postdoctoral training. Career devel
+ opment\, not a project grant.\nWhere: US-oriented training criteria\; full
+  geographical eligibility not confirmed\nNext: Check exact career category
+ \, geographic conditions\, event attendance and portal cutoff before relyi
+ ng on the date.\nVerified: 2026-12-12. Check the official call before rely
+ ing on this record.\nhttps://professional.diabetes.org/research-grants/cur
+ rent-funding-opportunities-ada-scholars
 URL:https://professional.diabetes.org/research-grants/current-funding-oppor
  tunities-ada-scholars
 DTSTART;VALUE=DATE:20261201
@@ -1039,31 +1097,28 @@ DTEND;VALUE=DATE:20261021
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:28c8b57e-4ff2-5a6a-a6b9-79935c610da8
-DTSTAMP:20261211T000000Z
-LAST-MODIFIED:20261211T000000Z
-SEQUENCE:1
-STATUS:TENTATIVE
+DTSTAMP:20261212T123710Z
+LAST-MODIFIED:20261212T123710Z
+SEQUENCE:2
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SUMMARY:PRELIMINARY: TIME UNVERIFIED: Mozilla Fellowship 2027: full applica
- tion\, invitation only — deadline
-DESCRIPTION:Deadline: 2027-03-13 (preliminary). Stockholm date reminder: fu
- nder says 12 March 23:59 Pacific (UTC-8)\, but US Pacific daylight saving
-  normally makes that UTC-7. Both interpretations fall on 13 March in Stock
- holm\; exact cutoff needs confirmation..\nWho: Only shortlisted LOI applic
- ants invited on 16 February 2027 may submit. This deadline does not reopen
-  the initial application stage.\nWhere: International\; invited applicants
-  only\nNext: Meet the December LOI gate first. If invited\, confirm the po
- rtal cutoff and UTC offset before replacing this date-only reminder with a
- n exact time.\nVerified: 2026-12-11. Check the official call before relyin
- g on this record.\nhttps://www.mozillafoundation.org/en/what-we-do/grantma
- king/fellowship/2027-call-for-applications/\nhttps://www.mozillafoundation
- .org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/
- \nhttps://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowshi
- p_RFP-3.pdf
+SUMMARY:Mozilla Fellowship 2027: full application\, invitation only — dea
+ dline
+DESCRIPTION:Deadline: 2027-03-13T08:59:00+01:00 (confirmed). 12 March 2027
+  at 23:59 Pacific (UTC-8)\, equivalent to 13 March at 08:59 CET in Stockho
+ lm..\nWho: Only shortlisted LOI applicants invited on 16 February 2027 may
+  submit. This deadline does not reopen the initial application stage.\nWhe
+ re: International\; invited applicants only\nNext: Submit the mandatory De
+ cember LOI first. Check for an invitation on 16 February before preparing
+  the full submission.\nVerified: 2026-12-12. Check the official call befor
+ e relying on this record.\nhttps://www.mozillafoundation.org/en/what-we-do
+ /grantmaking/fellowship/2027-call-for-applications/\nhttps://www.mozillafo
+ undation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applicatio
+ ns/faqs/\nhttps://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_F
+ ellowship_RFP-3.pdf
 URL:https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/
  2027-call-for-applications/
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
+DTSTART:20270313T075900Z
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P60D
@@ -1092,27 +1147,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:f18518c9-1f64-5fa2-ba20-76ead94afc66
-DTSTAMP:20261211T000000Z
-LAST-MODIFIED:20261211T000000Z
-SEQUENCE:1
-STATUS:TENTATIVE
+DTSTAMP:20261212T123710Z
+LAST-MODIFIED:20261212T123710Z
+SEQUENCE:2
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SUMMARY:PRELIMINARY: Mozilla Fellowship 2027: full application\, invitation
-  only — opens
-DESCRIPTION:Deadline: 2027-03-13 (preliminary). Stockholm date reminder: fu
- nder says 12 March 23:59 Pacific (UTC-8)\, but US Pacific daylight saving
-  normally makes that UTC-7. Both interpretations fall on 13 March in Stock
- holm\; exact cutoff needs confirmation..\nWho: Only shortlisted LOI applic
- ants invited on 16 February 2027 may submit. This deadline does not reopen
-  the initial application stage.\nWhere: International\; invited applicants
-  only\nNext: Meet the December LOI gate first. If invited\, confirm the po
- rtal cutoff and UTC offset before replacing this date-only reminder with a
- n exact time.\nVerified: 2026-12-11. Check the official call before relyin
- g on this record.\nhttps://www.mozillafoundation.org/en/what-we-do/grantma
- king/fellowship/2027-call-for-applications/\nhttps://www.mozillafoundation
- .org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/
- \nhttps://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowshi
- p_RFP-3.pdf
+SUMMARY:Mozilla Fellowship 2027: full application\, invitation only — ope
+ ns
+DESCRIPTION:Deadline: 2027-03-13T08:59:00+01:00 (confirmed). 12 March 2027
+  at 23:59 Pacific (UTC-8)\, equivalent to 13 March at 08:59 CET in Stockho
+ lm..\nWho: Only shortlisted LOI applicants invited on 16 February 2027 may
+  submit. This deadline does not reopen the initial application stage.\nWhe
+ re: International\; invited applicants only\nNext: Submit the mandatory De
+ cember LOI first. Check for an invitation on 16 February before preparing
+  the full submission.\nVerified: 2026-12-12. Check the official call befor
+ e relying on this record.\nhttps://www.mozillafoundation.org/en/what-we-do
+ /grantmaking/fellowship/2027-call-for-applications/\nhttps://www.mozillafo
+ undation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applicatio
+ ns/faqs/\nhttps://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_F
+ ellowship_RFP-3.pdf
 URL:https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/
  2027-call-for-applications/
 DTSTART;VALUE=DATE:20270216

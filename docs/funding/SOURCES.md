@@ -41,11 +41,11 @@ accessible interaction, and community methods need different instruments. A
 relevant theme does not establish an eligible applicant or a ready consortium.
 Keep distinct work and its costs identifiable across awards.
 
-The 11 December expansion records Mozilla's two application stages separately.
-Its December LOI cutoff converts unambiguously to 18 December at 08:59 in
-Stockholm. The full-stage announcement says Pacific time with a UTC-8 offset in
-March, when Pacific daylight saving normally applies. That stage remains a
-date-only Stockholm reminder until the funder confirms the exact cutoff.
+Mozilla requires a December LOI before the invitation-only full application.
+The [call](https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/)
+gives both deadlines at 23:59 Pacific (UTC-8). In Stockholm they fall on
+18 December 2026 and 13 March 2027, both at 08:59 CET. The March cutoff
+precedes the US switch to daylight saving time.
 
 The current [NLnet call](https://nlnet.nl/news/2026/20261103-call.html) names Restack
 and CodeSupply. Check [policy 2.0](https://nlnet.nl/foundation/policies/generativeAI/2.0/)
@@ -68,15 +68,15 @@ The 11 December review screened these leads; they were not rechecked in this pas
 
 The [11 December review](reviews/2026-12-11.md) is the retained historical
 checkpoint from PR #40. The [12 December reconciliation](reviews/2026-12-12.md)
-compares both pending funding PRs and the public main branch. Read the latter
-before interpreting the Horizon dates or deciding which update to approve.
+compares the two funding PRs with the main branch at review time. It records
+the unresolved Horizon dates and the corrections made during review.
 
 PR #41 consolidates the funding coverage of PR #40 and the later source review.
 It preserves prior verification dates for carried-over records whose full sources
 were not rechecked. This reconciliation adds two Swedish Research Council watches
 and restores omitted cross-sector opportunities and the Horizon uncertainty.
-Neither draft has been merged; main-branch calendar and Atom subscribers still
-receive the earlier 16-record register.
+At the start of the 12 December review, the main-branch feeds still reflected
+the 16-record register. The consolidated revision contains 45 records.
 
 For each review, record the sources actually read, changes, retrieval failures
 and searched sources with no relevant new call. A dead page, search snippet or
