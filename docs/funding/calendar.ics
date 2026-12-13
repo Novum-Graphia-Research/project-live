@@ -1731,4 +1731,455 @@ URL:https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:056eabc4-832e-5374-909f-c88ce84526a3
+DTSTAMP:20261213T070303Z
+LAST-MODIFIED:20261213T070303Z
+SEQUENCE:2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:TIME UNVERIFIED: Swedish Research Council clinical treatment studie
+ s 2027 — deadline
+DESCRIPTION:Deadline: 2027-02-09 (confirmed). Date confirmed by upcoming ca
+ ll. Closing time and timezone not yet published..\nWho: Swedish clinical-r
+ esearch route. The 2027 procedure requires a full application directly and
+  support letters from every participating region. Final investigator\, hos
+ t and study requirements await the actual call.\nWhere: Sweden\; exact 202
+ 7 administering-organization rules await full call\nNext: Prepare institut
+ ional and regional support for direct full submission\; recheck full 2027
+  eligibility and cutoff clock when the call opens on 5 January.\nVerified:
+  2026-12-13. Check the official call before relying on this record.\nhttps
+ ://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-
+ studie-inom-behandlingsforskning.html\nhttps://www.vr.se/aktuellt/nyheter/
+ nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlings
+ forskning.html\nhttps://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-
+ utlysningsaret-2027---nyheter-och-datum.html
+URL:https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-
+ klinisk-studie-inom-behandlingsforskning.html
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:5c618d38-6a01-5d49-a6d2-7e78e60a9fcf
+DTSTAMP:20261213T070303Z
+LAST-MODIFIED:20261213T070303Z
+SEQUENCE:2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Swedish Research Council clinical treatment studies 2027 — opens
+DESCRIPTION:Deadline: 2027-02-09 (confirmed). Date confirmed by upcoming ca
+ ll. Closing time and timezone not yet published..\nWho: Swedish clinical-r
+ esearch route. The 2027 procedure requires a full application directly and
+  support letters from every participating region. Final investigator\, hos
+ t and study requirements await the actual call.\nWhere: Sweden\; exact 202
+ 7 administering-organization rules await full call\nNext: Prepare institut
+ ional and regional support for direct full submission\; recheck full 2027
+  eligibility and cutoff clock when the call opens on 5 January.\nVerified:
+  2026-12-13. Check the official call before relying on this record.\nhttps
+ ://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-
+ studie-inom-behandlingsforskning.html\nhttps://www.vr.se/aktuellt/nyheter/
+ nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlings
+ forskning.html\nhttps://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-
+ utlysningsaret-2027---nyheter-och-datum.html
+URL:https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-
+ klinisk-studie-inom-behandlingsforskning.html
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:576b7cd7-3581-5212-ab24-e9a7acd67cd4
+DTSTAMP:20261213T070303Z
+LAST-MODIFIED:20261213T070303Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:ERA4Health IICS4all 2027 — international pre-proposal — deadlin
+ e
+DESCRIPTION:Deadline: 2027-01-14T12:00:00+01:00 (confirmed). 12:00 CET expl
+ icitly stated..\nWho: Multinational investigator-initiated phase III rando
+ mised comparative-effectiveness or off-patent repurposing studies. New int
+ erventions\, non-CE-marked devices and observational-only studies are excl
+ uded. Check every funder's national rules.\nWhere: At least three particip
+ ating countries\; consortium and funder-specific rules apply\nNext: Confir
+ m trial scope\, eligible countries and investigator/host conditions. Swedi
+ sh applicants also need Prisma by 21 January. Breakthrough T1D applicants
+  must confirm eligibility before submission.\nVerified: 2026-12-13. Check
+  the official call before relying on this record.\nhttps://era4health.eu/c
+ alls/iics4all2027.php\nhttps://era4health.eu/calls/docs/ERA4Health_CallTex
+ t_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-ap
+ plicants.pdf\nhttps://www.vr.se/soka-finansiering/utlysningar/2026-10-19-p
+ rojektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health
+ .html
+URL:https://era4health.eu/calls/iics4all2027.php
+DTSTART:20270114T110000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:3284d53d-62cb-561b-b512-c8a7b044db0c
+DTSTAMP:20261213T070303Z
+LAST-MODIFIED:20261213T070303Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:ERA4Health IICS4all 2027 — international pre-proposal — opens
+DESCRIPTION:Deadline: 2027-01-14T12:00:00+01:00 (confirmed). 12:00 CET expl
+ icitly stated..\nWho: Multinational investigator-initiated phase III rando
+ mised comparative-effectiveness or off-patent repurposing studies. New int
+ erventions\, non-CE-marked devices and observational-only studies are excl
+ uded. Check every funder's national rules.\nWhere: At least three particip
+ ating countries\; consortium and funder-specific rules apply\nNext: Confir
+ m trial scope\, eligible countries and investigator/host conditions. Swedi
+ sh applicants also need Prisma by 21 January. Breakthrough T1D applicants
+  must confirm eligibility before submission.\nVerified: 2026-12-13. Check
+  the official call before relying on this record.\nhttps://era4health.eu/c
+ alls/iics4all2027.php\nhttps://era4health.eu/calls/docs/ERA4Health_CallTex
+ t_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-ap
+ plicants.pdf\nhttps://www.vr.se/soka-finansiering/utlysningar/2026-10-19-p
+ rojektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health
+ .html
+URL:https://era4health.eu/calls/iics4all2027.php
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:c1153813-35f4-5e92-8fe9-1bf7b45413c4
+DTSTAMP:20261213T070303Z
+LAST-MODIFIED:20261213T070303Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:ERA4Health IICS4all 2027 — Swedish parallel pre-proposal — dead
+ line
+DESCRIPTION:Deadline: 2027-01-21T14:00:00+01:00 (confirmed). 14:00 Swedish
+  page\, interpreted as Europe/Stockholm CET..\nWho: Researcher holding a d
+ octorate at a VR-approved host\, employment at least 20% during the award.
+  Company researchers cannot receive VR funding.\nWhere: Sweden\, with mand
+ atory international consortium\nNext: International pre-proposal must alre
+ ady be submitted by 14 January. Submit matching Swedish application and ve
+ rify single-consortium and grant-overlap restrictions.\nVerified: 2026-12-
+ 13. Check the official call before relying on this record.\nhttps://era4he
+ alth.eu/calls/iics4all2027.php\nhttps://era4health.eu/calls/docs/ERA4Healt
+ h_CallText_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_JTC9_guid
+ elines-applicants.pdf\nhttps://www.vr.se/soka-finansiering/utlysningar/202
+ 6-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-e
+ ra4health.html
+URL:https://era4health.eu/calls/iics4all2027.php
+DTSTART:20270121T130000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:a49e7d62-c766-5fa7-9528-7a72e9f1c4b2
+DTSTAMP:20261213T070303Z
+LAST-MODIFIED:20261213T070303Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:ERA4Health IICS4all 2027 — Swedish parallel pre-proposal — open
+ s
+DESCRIPTION:Deadline: 2027-01-21T14:00:00+01:00 (confirmed). 14:00 Swedish
+  page\, interpreted as Europe/Stockholm CET..\nWho: Researcher holding a d
+ octorate at a VR-approved host\, employment at least 20% during the award.
+  Company researchers cannot receive VR funding.\nWhere: Sweden\, with mand
+ atory international consortium\nNext: International pre-proposal must alre
+ ady be submitted by 14 January. Submit matching Swedish application and ve
+ rify single-consortium and grant-overlap restrictions.\nVerified: 2026-12-
+ 13. Check the official call before relying on this record.\nhttps://era4he
+ alth.eu/calls/iics4all2027.php\nhttps://era4health.eu/calls/docs/ERA4Healt
+ h_CallText_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_JTC9_guid
+ elines-applicants.pdf\nhttps://www.vr.se/soka-finansiering/utlysningar/202
+ 6-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-e
+ ra4health.html
+URL:https://era4health.eu/calls/iics4all2027.php
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:21acbf3b-a110-5f34-80ea-eff392ec1b97
+DTSTAMP:20261213T070303Z
+LAST-MODIFIED:20261213T070303Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:ERA4Health IICS4all 2027 — invited international full proposal
+  — deadline
+DESCRIPTION:Deadline: 2027-06-14T12:00:00+02:00 (confirmed). 12:00 CEST exp
+ licitly stated..\nWho: Multinational investigator-initiated phase III rand
+ omised comparative-effectiveness or off-patent repurposing studies. New in
+ terventions\, non-CE-marked devices and observational-only studies are exc
+ luded. Check every funder's national rules. Invitation after pre-proposal
+  required.\nWhere: At least three participating countries\; consortium and
+  funder-specific rules apply\nNext: Advance only after invitation. Match t
+ he Swedish full proposal due 21 June.\nVerified: 2026-12-13. Check the off
+ icial call before relying on this record.\nhttps://era4health.eu/calls/iic
+ s4all2027.php\nhttps://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.p
+ df\nhttps://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants
+ .pdf\nhttps://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbi
+ drag-for-internationella-samarbeten-inom-halsoforskning-era4health.html
+URL:https://era4health.eu/calls/iics4all2027.php
+DTSTART:20270614T100000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:61a6408d-1082-5420-9818-a95ca1675e8f
+DTSTAMP:20261213T070303Z
+LAST-MODIFIED:20261213T070303Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:ERA4Health IICS4all 2027 — invited Swedish parallel full proposal
+  — deadline
+DESCRIPTION:Deadline: 2027-06-21T14:00:00+02:00 (confirmed). 14:00 Swedish
+  page\, interpreted as Europe/Stockholm CEST..\nWho: Same Swedish eligibil
+ ity as the pre-proposal. Invited consortia only.\nWhere: Sweden\, with man
+ datory international consortium\nNext: Match international full proposal d
+ ue 14 June. Arrange host signature within seven calendar days.\nVerified:
+  2026-12-13. Check the official call before relying on this record.\nhttps
+ ://era4health.eu/calls/iics4all2027.php\nhttps://era4health.eu/calls/docs/
+ ERA4Health_CallText_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_
+ JTC9_guidelines-applicants.pdf\nhttps://www.vr.se/soka-finansiering/utlysn
+ ingar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsofo
+ rskning-era4health.html
+URL:https://era4health.eu/calls/iics4all2027.php
+DTSTART:20270621T120000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:bc4b371f-041e-55ac-b9aa-a41de3a059f2
+DTSTAMP:20261213T070303Z
+LAST-MODIFIED:20261213T070303Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:TIME UNVERIFIED: ERA4Health IICS4all 2027 — Swedish host signatur
+ e — deadline
+DESCRIPTION:Deadline: 2027-06-28 (confirmed). Calculated as seven calendar
+  days after 21 June. Exact signature clock not stated..\nWho: VR-approved
+  administering organization for an invited\, submitted full proposal.\nWhe
+ re: Sweden\nNext: Arrange signatory in advance. Verify exact Prisma cutoff
+  and recorded signature.\nVerified: 2026-12-13. Check the official call be
+ fore relying on this record.\nhttps://era4health.eu/calls/iics4all2027.php
+ \nhttps://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf\nhttps://e
+ ra4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf\nhttps:/
+ /www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-inte
+ rnationella-samarbeten-inom-halsoforskning-era4health.html
+URL:https://era4health.eu/calls/iics4all2027.php
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:dcbf22ac-9711-5768-a23d-ad813d50dc1b
+DTSTAMP:20261213T070303Z
+LAST-MODIFIED:20261213T070303Z
+SEQUENCE:1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:PRELIMINARY: Forte establishment grants 2027 — deadline
+DESCRIPTION:Deadline: 2027-03-18T14:00:00+01:00 (preliminary). 14:00 Swedis
+ h time interpreted as CET. Funder explicitly marks all call information pr
+ eliminary\; opening time 10:00..\nWho: Junior researchers within three yea
+ rs after doctorate in health\, working life or welfare. Degree required by
+  closing. Final host rules\, career extensions and signature requirements
+  need confirmation at opening.\nWhere: Sweden\; final host conditions awai
+ t opening\nNext: Check doctorate window and intended host. Re-read final c
+ all on 21 January\; verify simultaneous-application restrictions with Fort
+ e project grants.\nVerified: 2026-12-13. Check the official call before re
+ lying on this record.\nhttps://forte.se/sok-finansiering/utlysningar/etabl
+ eringsbidrag-2027
+URL:https://forte.se/sok-finansiering/utlysningar/etableringsbidrag-2027
+DTSTART:20270318T130000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:fba59335-27ef-5b26-abdc-ab5be4214d5f
+DTSTAMP:20261213T070303Z
+LAST-MODIFIED:20261213T070303Z
+SEQUENCE:1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:PRELIMINARY: Forte establishment grants 2027 — opens
+DESCRIPTION:Deadline: 2027-03-18T14:00:00+01:00 (preliminary). 14:00 Swedis
+ h time interpreted as CET. Funder explicitly marks all call information pr
+ eliminary\; opening time 10:00..\nWho: Junior researchers within three yea
+ rs after doctorate in health\, working life or welfare. Degree required by
+  closing. Final host rules\, career extensions and signature requirements
+  need confirmation at opening.\nWhere: Sweden\; final host conditions awai
+ t opening\nNext: Check doctorate window and intended host. Re-read final c
+ all on 21 January\; verify simultaneous-application restrictions with Fort
+ e project grants.\nVerified: 2026-12-13. Check the official call before re
+ lying on this record.\nhttps://forte.se/sok-finansiering/utlysningar/etabl
+ eringsbidrag-2027
+URL:https://forte.se/sok-finansiering/utlysningar/etableringsbidrag-2027
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+END:VEVENT
 END:VCALENDAR

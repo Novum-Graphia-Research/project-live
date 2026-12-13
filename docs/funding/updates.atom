@@ -2,12 +2,127 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
   <title>Project LIVE funding updates</title>
-  <updated>2026-12-12T12:37:10Z</updated>
+  <updated>2026-12-13T07:03:03Z</updated>
   <link href="https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom" rel="self" />
   <link href="https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding" />
   <author>
     <name>Project LIVE contributors</name>
   </author>
+  <entry>
+    <id>urn:uuid:31e58c01-eb70-527b-840f-f256d640b9b0</id>
+    <title>Swedish Research Council clinical treatment studies 2027</title>
+    <updated>2026-12-13T07:03:03Z</updated>
+    <link href="https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-studie-inom-behandlingsforskning.html" />
+    <content type="text">Previously unknown dates resolved from the official upcoming call: 5 January–9 February 2027. Clock and full conditions remain unverified.
+
+Deadline: 2027-02-09 (confirmed). Date confirmed by upcoming call. Closing time and timezone not yet published..
+Who: Swedish clinical-research route. The 2027 procedure requires a full application directly and support letters from every participating region. Final investigator, host and study requirements await the actual call.
+Where: Sweden; exact 2027 administering-organization rules await full call
+Next: Prepare institutional and regional support for direct full submission; recheck full 2027 eligibility and cutoff clock when the call opens on 5 January.
+Verified: 2026-12-13. Check the official call before relying on this record.
+https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-studie-inom-behandlingsforskning.html
+https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlingsforskning.html
+https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-utlysningsaret-2027---nyheter-och-datum.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:3506bcf5-e5de-5e81-a073-1934448a938e</id>
+    <title>ERA4Health IICS4all 2027 — international pre-proposal</title>
+    <updated>2026-12-13T07:03:03Z</updated>
+    <link href="https://era4health.eu/calls/iics4all2027.php" />
+    <content type="text">Newly recorded from official sources on 13 December; the call was announced earlier.
+
+Deadline: 2027-01-14T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated..
+Who: Multinational investigator-initiated phase III randomised comparative-effectiveness or off-patent repurposing studies. New interventions, non-CE-marked devices and observational-only studies are excluded. Check every funder's national rules.
+Where: At least three participating countries; consortium and funder-specific rules apply
+Next: Confirm trial scope, eligible countries and investigator/host conditions. Swedish applicants also need Prisma by 21 January. Breakthrough T1D applicants must confirm eligibility before submission.
+Verified: 2026-12-13. Check the official call before relying on this record.
+https://era4health.eu/calls/iics4all2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
+https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:54739363-060b-531d-bf12-99dc4eb7a11a</id>
+    <title>ERA4Health IICS4all 2027 — Swedish parallel pre-proposal</title>
+    <updated>2026-12-13T07:03:03Z</updated>
+    <link href="https://era4health.eu/calls/iics4all2027.php" />
+    <content type="text">Newly recorded from official sources on 13 December; the call was announced earlier.
+
+Deadline: 2027-01-21T14:00:00+01:00 (confirmed). 14:00 Swedish page, interpreted as Europe/Stockholm CET..
+Who: Researcher holding a doctorate at a VR-approved host, employment at least 20% during the award. Company researchers cannot receive VR funding.
+Where: Sweden, with mandatory international consortium
+Next: International pre-proposal must already be submitted by 14 January. Submit matching Swedish application and verify single-consortium and grant-overlap restrictions.
+Verified: 2026-12-13. Check the official call before relying on this record.
+https://era4health.eu/calls/iics4all2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
+https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:881960b8-02d6-5bc0-b8da-67be196a6533</id>
+    <title>ERA4Health IICS4all 2027 — invited international full proposal</title>
+    <updated>2026-12-13T07:03:03Z</updated>
+    <link href="https://era4health.eu/calls/iics4all2027.php" />
+    <content type="text">Newly recorded from official sources on 13 December; the call was announced earlier.
+
+Deadline: 2027-06-14T12:00:00+02:00 (confirmed). 12:00 CEST explicitly stated..
+Who: Multinational investigator-initiated phase III randomised comparative-effectiveness or off-patent repurposing studies. New interventions, non-CE-marked devices and observational-only studies are excluded. Check every funder's national rules. Invitation after pre-proposal required.
+Where: At least three participating countries; consortium and funder-specific rules apply
+Next: Advance only after invitation. Match the Swedish full proposal due 21 June.
+Verified: 2026-12-13. Check the official call before relying on this record.
+https://era4health.eu/calls/iics4all2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
+https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:84623d9a-0edf-5ada-bf8a-ec572943a5df</id>
+    <title>ERA4Health IICS4all 2027 — invited Swedish parallel full proposal</title>
+    <updated>2026-12-13T07:03:03Z</updated>
+    <link href="https://era4health.eu/calls/iics4all2027.php" />
+    <content type="text">Newly recorded from official sources on 13 December; the call was announced earlier.
+
+Deadline: 2027-06-21T14:00:00+02:00 (confirmed). 14:00 Swedish page, interpreted as Europe/Stockholm CEST..
+Who: Same Swedish eligibility as the pre-proposal. Invited consortia only.
+Where: Sweden, with mandatory international consortium
+Next: Match international full proposal due 14 June. Arrange host signature within seven calendar days.
+Verified: 2026-12-13. Check the official call before relying on this record.
+https://era4health.eu/calls/iics4all2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
+https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:80b851d5-b012-536d-ba57-003f77092e43</id>
+    <title>ERA4Health IICS4all 2027 — Swedish host signature</title>
+    <updated>2026-12-13T07:03:03Z</updated>
+    <link href="https://era4health.eu/calls/iics4all2027.php" />
+    <content type="text">Newly recorded from official sources on 13 December; the call was announced earlier.
+
+Deadline: 2027-06-28 (confirmed). Calculated as seven calendar days after 21 June. Exact signature clock not stated..
+Who: VR-approved administering organization for an invited, submitted full proposal.
+Where: Sweden
+Next: Arrange signatory in advance. Verify exact Prisma cutoff and recorded signature.
+Verified: 2026-12-13. Check the official call before relying on this record.
+https://era4health.eu/calls/iics4all2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
+https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:b1cab9b4-47c2-59e9-bfba-4b28f06a8fa7</id>
+    <title>Forte establishment grants 2027</title>
+    <updated>2026-12-13T07:03:03Z</updated>
+    <link href="https://forte.se/sok-finansiering/utlysningar/etableringsbidrag-2027" />
+    <content type="text">Newly recorded from official sources on 13 December; the call was announced earlier.
+
+Deadline: 2027-03-18T14:00:00+01:00 (preliminary). 14:00 Swedish time interpreted as CET. Funder explicitly marks all call information preliminary; opening time 10:00..
+Who: Junior researchers within three years after doctorate in health, working life or welfare. Degree required by closing. Final host rules, career extensions and signature requirements need confirmation at opening.
+Where: Sweden; final host conditions await opening
+Next: Check doctorate window and intended host. Re-read final call on 21 January; verify simultaneous-application restrictions with Forte project grants.
+Verified: 2026-12-13. Check the official call before relying on this record.
+https://forte.se/sok-finansiering/utlysningar/etableringsbidrag-2027</content>
+  </entry>
   <entry>
     <id>urn:uuid:329abb4f-a0fa-50b6-83b9-1e19962f0d46</id>
     <title>Vinnova future innovative life science solutions</title>
@@ -246,21 +361,6 @@ Next: Plan against the earlier work-programme date, but resolve the discrepancy 
 Verified: 2026-12-12. Check the official call before relying on this record.
 https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf
 https://hadea.ec.europa.eu/calls-proposals/innovative-healthcare-interventions-non-communicable-diseases_en</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:b2c028cc-f32f-5b7e-b278-d59eb9d585c3</id>
-    <title>Swedish Research Council clinical treatment studies 2027</title>
-    <updated>2026-12-12T07:03:05Z</updated>
-    <link href="https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlingsforskning.html" />
-    <content type="text">Newly recorded procedure/timing change announced earlier in 2026; not a claim that the call opened today.
-
-Deadline: unknown (unknown). Official announcement specifies January–February 2027 only; exact deadline and clock not verified.
-Who: Swedish clinical-research route. The 2027 procedure requires a full application directly and support letters from every participating region. Final investigator, host and study requirements await the actual call.
-Where: Sweden; exact 2027 administering-organization rules await full call
-Next: Plan the full submission and regional support letters before opening. January–February window announced; verify precise opening, deadline, timezone and 2027 eligibility. Do not rely on the previous two-stage procedure.
-Verified: 2026-12-12. Check the official call before relying on this record.
-https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlingsforskning.html
-https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-utlysningsaret-2027---nyheter-och-datum.html</content>
   </entry>
   <entry>
     <id>urn:uuid:c35ca985-c541-557e-91d1-b84a36b340a0</id>

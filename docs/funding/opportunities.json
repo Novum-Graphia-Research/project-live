@@ -898,20 +898,21 @@
       "track": "Research institution",
       "geography": "Sweden; exact 2027 administering-organization rules await full call",
       "eligibility": "Swedish clinical-research route. The 2027 procedure requires a full application directly and support letters from every participating region. Final investigator, host and study requirements await the actual call.",
-      "deadline": null,
-      "deadline_status": "unknown",
-      "time_basis": "Official announcement specifies January–February 2027 only; exact deadline and clock not verified",
-      "opens_on": null,
+      "deadline": "2027-02-09",
+      "deadline_status": "confirmed",
+      "time_basis": "Date confirmed by upcoming call. Closing time and timezone not yet published.",
+      "opens_on": "2027-01-05",
       "withdrawn": false,
       "sources": [
+        "https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-studie-inom-behandlingsforskning.html",
         "https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlingsforskning.html",
         "https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-utlysningsaret-2027---nyheter-och-datum.html"
       ],
-      "next_action": "Plan the full submission and regional support letters before opening. January–February window announced; verify precise opening, deadline, timezone and 2027 eligibility. Do not rely on the previous two-stage procedure.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T07:03:05Z",
-      "revision": 1,
-      "change": "Newly recorded procedure/timing change announced earlier in 2026; not a claim that the call opened today."
+      "next_action": "Prepare institutional and regional support for direct full submission; recheck full 2027 eligibility and cutoff clock when the call opens on 5 January.",
+      "last_verified": "2026-12-13",
+      "updated_at": "2026-12-13T07:03:03Z",
+      "revision": 2,
+      "change": "Previously unknown dates resolved from the official upcoming call: 5 January–9 February 2027. Clock and full conditions remain unverified."
     },
     {
       "id": "vr-clinical-planning-2027-watch",
@@ -933,6 +934,141 @@
       "updated_at": "2026-12-12T07:03:05Z",
       "revision": 1,
       "change": "Newly recorded procedure/timing change announced earlier in 2026; not a claim that the call opened today."
+    },
+    {
+      "track": "Research institution",
+      "geography": "At least three participating countries; consortium and funder-specific rules apply",
+      "deadline_status": "confirmed",
+      "opens_on": "2026-10-27",
+      "withdrawn": false,
+      "last_verified": "2026-12-13",
+      "updated_at": "2026-12-13T07:03:03Z",
+      "revision": 1,
+      "change": "Newly recorded from official sources on 13 December; the call was announced earlier.",
+      "id": "era4health-iics4all-2027-preproposal",
+      "title": "ERA4Health IICS4all 2027 — international pre-proposal",
+      "deadline": "2027-01-14T12:00:00+01:00",
+      "time_basis": "12:00 CET explicitly stated.",
+      "eligibility": "Multinational investigator-initiated phase III randomised comparative-effectiveness or off-patent repurposing studies. New interventions, non-CE-marked devices and observational-only studies are excluded. Check every funder's national rules.",
+      "next_action": "Confirm trial scope, eligible countries and investigator/host conditions. Swedish applicants also need Prisma by 21 January. Breakthrough T1D applicants must confirm eligibility before submission.",
+      "sources": [
+        "https://era4health.eu/calls/iics4all2027.php",
+        "https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf",
+        "https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf",
+        "https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html"
+      ]
+    },
+    {
+      "track": "Research institution",
+      "geography": "Sweden, with mandatory international consortium",
+      "deadline_status": "confirmed",
+      "opens_on": "2026-10-27",
+      "withdrawn": false,
+      "last_verified": "2026-12-13",
+      "updated_at": "2026-12-13T07:03:03Z",
+      "revision": 1,
+      "change": "Newly recorded from official sources on 13 December; the call was announced earlier.",
+      "id": "era4health-iics4all-2027-swedish-preproposal",
+      "title": "ERA4Health IICS4all 2027 — Swedish parallel pre-proposal",
+      "deadline": "2027-01-21T14:00:00+01:00",
+      "time_basis": "14:00 Swedish page, interpreted as Europe/Stockholm CET.",
+      "eligibility": "Researcher holding a doctorate at a VR-approved host, employment at least 20% during the award. Company researchers cannot receive VR funding.",
+      "next_action": "International pre-proposal must already be submitted by 14 January. Submit matching Swedish application and verify single-consortium and grant-overlap restrictions.",
+      "sources": [
+        "https://era4health.eu/calls/iics4all2027.php",
+        "https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf",
+        "https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf",
+        "https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html"
+      ]
+    },
+    {
+      "track": "Research institution",
+      "geography": "At least three participating countries; consortium and funder-specific rules apply",
+      "deadline_status": "confirmed",
+      "opens_on": null,
+      "withdrawn": false,
+      "last_verified": "2026-12-13",
+      "updated_at": "2026-12-13T07:03:03Z",
+      "revision": 1,
+      "change": "Newly recorded from official sources on 13 December; the call was announced earlier.",
+      "id": "era4health-iics4all-2027-full",
+      "title": "ERA4Health IICS4all 2027 — invited international full proposal",
+      "deadline": "2027-06-14T12:00:00+02:00",
+      "time_basis": "12:00 CEST explicitly stated.",
+      "eligibility": "Multinational investigator-initiated phase III randomised comparative-effectiveness or off-patent repurposing studies. New interventions, non-CE-marked devices and observational-only studies are excluded. Check every funder's national rules. Invitation after pre-proposal required.",
+      "next_action": "Advance only after invitation. Match the Swedish full proposal due 21 June.",
+      "sources": [
+        "https://era4health.eu/calls/iics4all2027.php",
+        "https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf",
+        "https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf",
+        "https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html"
+      ]
+    },
+    {
+      "track": "Research institution",
+      "geography": "Sweden, with mandatory international consortium",
+      "deadline_status": "confirmed",
+      "opens_on": null,
+      "withdrawn": false,
+      "last_verified": "2026-12-13",
+      "updated_at": "2026-12-13T07:03:03Z",
+      "revision": 1,
+      "change": "Newly recorded from official sources on 13 December; the call was announced earlier.",
+      "id": "era4health-iics4all-2027-swedish-full",
+      "title": "ERA4Health IICS4all 2027 — invited Swedish parallel full proposal",
+      "deadline": "2027-06-21T14:00:00+02:00",
+      "time_basis": "14:00 Swedish page, interpreted as Europe/Stockholm CEST.",
+      "eligibility": "Same Swedish eligibility as the pre-proposal. Invited consortia only.",
+      "next_action": "Match international full proposal due 14 June. Arrange host signature within seven calendar days.",
+      "sources": [
+        "https://era4health.eu/calls/iics4all2027.php",
+        "https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf",
+        "https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf",
+        "https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html"
+      ]
+    },
+    {
+      "track": "Research institution",
+      "geography": "Sweden",
+      "deadline_status": "confirmed",
+      "opens_on": null,
+      "withdrawn": false,
+      "last_verified": "2026-12-13",
+      "updated_at": "2026-12-13T07:03:03Z",
+      "revision": 1,
+      "change": "Newly recorded from official sources on 13 December; the call was announced earlier.",
+      "id": "era4health-iics4all-2027-swedish-signature",
+      "title": "ERA4Health IICS4all 2027 — Swedish host signature",
+      "deadline": "2027-06-28",
+      "time_basis": "Calculated as seven calendar days after 21 June. Exact signature clock not stated.",
+      "eligibility": "VR-approved administering organization for an invited, submitted full proposal.",
+      "next_action": "Arrange signatory in advance. Verify exact Prisma cutoff and recorded signature.",
+      "sources": [
+        "https://era4health.eu/calls/iics4all2027.php",
+        "https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf",
+        "https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf",
+        "https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html"
+      ]
+    },
+    {
+      "track": "Research career",
+      "geography": "Sweden; final host conditions await opening",
+      "deadline_status": "preliminary",
+      "opens_on": "2027-01-21",
+      "withdrawn": false,
+      "last_verified": "2026-12-13",
+      "updated_at": "2026-12-13T07:03:03Z",
+      "revision": 1,
+      "change": "Newly recorded from official sources on 13 December; the call was announced earlier.",
+      "id": "forte-establishment-2027",
+      "title": "Forte establishment grants 2027",
+      "deadline": "2027-03-18T14:00:00+01:00",
+      "time_basis": "14:00 Swedish time interpreted as CET. Funder explicitly marks all call information preliminary; opening time 10:00.",
+      "eligibility": "Junior researchers within three years after doctorate in health, working life or welfare. Degree required by closing. Final host rules, career extensions and signature requirements need confirmation at opening.",
+      "sources": [
+        "https://forte.se/sok-finansiering/utlysningar/etableringsbidrag-2027"
+      ],
+      "next_action": "Check doctorate window and intended host. Re-read final call on 21 January; verify simultaneous-application restrictions with Forte project grants."
     }
   ]
 }

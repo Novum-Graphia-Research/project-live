@@ -1,6 +1,6 @@
 # Funding sources and coverage
 
-**Latest reconciliation: 12 December 2026.** The register carries the verification
+**Latest source review: 13 December 2026.** The register carries the verification
 date for each lead. These are discovery sources, not blanket eligibility claims.
 Use official call pages to add deadlines. Never copy a commercial aggregator's
 date without verifying it with the funder.
@@ -65,6 +65,13 @@ The 11 December review screened these leads; they were not rechecked in this pas
   displayed a closed 2023 competition. No new call was verified in that review.
 
 ## Source-review record
+
+The [13 December review](reviews/2026-12-13.md) adds the ERA4Health IICS4all
+international and Swedish gates, the preliminary Forte establishment call and
+confirmed dates for the VR clinical-study call. It records the 30-day startup
+reminder and retains unresolved source gaps. Publication of this revision requires
+approval of its draft PR.
+
 
 The [11 December review](reviews/2026-12-11.md) is the retained historical
 checkpoint from PR #40. The [12 December reconciliation](reviews/2026-12-12.md)
