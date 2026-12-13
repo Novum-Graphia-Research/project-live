@@ -3,7 +3,7 @@
 Project LIVE is the open-source research and engineering programme of
 **Novum Graphia Research AB**.
 
-**Project LIVE research programme · 10 December 2026**
+**Project LIVE research programme · 13 December 2026**
 
 Project LIVE researches how capabilities develop in the relationship between people
 and technology, and what happens to those capabilities when that relationship
@@ -59,6 +59,12 @@ The existing literature assessment includes
 Our research therefore does not depend on a claim that human–machine co-adaptation
 has never been studied. We are examining naturally developing capability, its
 transfer and its reconstruction across configurations.
+
+[What does assistance help people learn?](CAPABILITY_DEVELOPMENT.md) examines
+how the design of assistance might develop a person’s ability to adapt. It
+proposes measuring effort during use, performance on the first unfamiliar case
+and the time and effort needed to rebuild a workable routine. A change in one
+of these outcomes can leave the others unchanged.
 
 ## Planned empirical development
 
