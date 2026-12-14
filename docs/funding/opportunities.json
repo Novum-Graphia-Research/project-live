@@ -1069,6 +1069,90 @@
         "https://forte.se/sok-finansiering/utlysningar/etableringsbidrag-2027"
       ],
       "next_action": "Check doctorate window and intended host. Re-read final call on 21 January; verify simultaneous-application restrictions with Forte project grants."
+    },
+    {
+      "id": "forte-dementia-2027",
+      "title": "Forte dementia care — reviews or research uptake",
+      "track": "Collaborative research",
+      "geography": "Sweden-led research",
+      "eligibility": "Doctorate and Forte-approved host. Uptake also requires participation in an eligible ongoing Forte award. One lead application across both forms.",
+      "deadline": "2027-03-04",
+      "deadline_status": "confirmed",
+      "time_basis": "Date confirmed; closing clock and time zone not specified on the call page.",
+      "opens_on": "2026-12-10",
+      "withdrawn": false,
+      "sources": [
+        "https://forte.se/sok-finansiering/utlysningar/vard-och-omsorg-for-personer-med-demenssjukdom-2027"
+      ],
+      "next_action": "For researchers studying care continuity or participation in dementia care. Choose one form, verify award eligibility and Prisma deadline clock.",
+      "last_verified": "2026-12-14",
+      "updated_at": "2026-12-14T07:04:00Z",
+      "revision": 1,
+      "change": "Added following official-source review on 14 December. This call opened earlier."
+    },
+    {
+      "id": "forte-dementia-2027-host-signature",
+      "title": "Forte dementia care — host signature",
+      "track": "Collaborative research",
+      "geography": "Sweden",
+      "eligibility": "Host of a submitted eligible application.",
+      "deadline": "2027-03-11",
+      "deadline_status": "confirmed",
+      "time_basis": "Calculated seven calendar days after 4 March; clock unknown.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://forte.se/sok-finansiering/utlysningar/vard-och-omsorg-for-personer-med-demenssjukdom-2027"
+      ],
+      "next_action": "Arrange Prisma signature and confirm its cutoff clock.",
+      "last_verified": "2026-12-14",
+      "updated_at": "2026-12-14T07:04:00Z",
+      "revision": 1,
+      "change": "Added following official-source review on 14 December. This call opened earlier."
+    },
+    {
+      "id": "era4health-nanodiagncd-2027-preproposal",
+      "title": "ERA4Health NanoDiagNCD — pre-proposal",
+      "track": "Collaborative research",
+      "geography": "Participating countries; Sweden is absent from the funder list",
+      "eligibility": "Nanotechnology must be central to NCD diagnostics or theranostics. At least three funded partners in three participating countries, including two EU or associated countries. National rules determine eligible entities.",
+      "deadline": "2027-01-19T12:00:00+01:00",
+      "deadline_status": "confirmed",
+      "time_basis": "12:00 CET explicitly stated.",
+      "opens_on": "2026-11-17",
+      "withdrawn": false,
+      "sources": [
+        "https://era4health.eu/calls/NanoDiagNCD2027.php",
+        "https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf",
+        "https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf"
+      ],
+      "next_action": "For nano-enabled sensing researchers. Check Annex I for every partner and any national submission gates. Sweden has no listed funder; self-funded participation requires the collaborator rules.",
+      "last_verified": "2026-12-14",
+      "updated_at": "2026-12-14T07:04:00Z",
+      "revision": 1,
+      "change": "Added following official-source review on 14 December. This call opened earlier."
+    },
+    {
+      "id": "era4health-nanodiagncd-2027-full",
+      "title": "ERA4Health NanoDiagNCD — invited full proposal",
+      "track": "Collaborative research",
+      "geography": "Participating countries; national funder restrictions apply",
+      "eligibility": "Invited consortia passing the pre-proposal stage and national eligibility checks.",
+      "deadline": "2027-06-09T12:00:00+02:00",
+      "deadline_status": "confirmed",
+      "time_basis": "12:00 CEST explicitly stated.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://era4health.eu/calls/NanoDiagNCD2027.php",
+        "https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf",
+        "https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf"
+      ],
+      "next_action": "Submit pre-proposal first. Check national requirements and any separate national deadlines before proceeding.",
+      "last_verified": "2026-12-14",
+      "updated_at": "2026-12-14T07:04:00Z",
+      "revision": 1,
+      "change": "Added following official-source review on 14 December. This call opened earlier."
     }
   ]
 }

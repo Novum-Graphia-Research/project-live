@@ -1,6 +1,6 @@
 # Funding sources and coverage
 
-**Latest source review: 13 December 2026.** The register carries the verification
+**Latest source review: 14 December 2026.** The register carries the verification
 date for each lead. These are discovery sources, not blanket eligibility claims.
 Use official call pages to add deadlines. Never copy a commercial aggregator's
 date without verifying it with the funder.
@@ -65,6 +65,11 @@ The 11 December review screened these leads; they were not rechecked in this pas
   displayed a closed 2023 competition. No new call was verified in that review.
 
 ## Source-review record
+
+The [14 December review](reviews/2026-12-14.md) adds Forte dementia care and
+ERA4Health NanoDiagNCD, including later mandatory stages. It corrects the
+IICS4all reminder calculation. Publication on main awaits draft PR #42 approval.
+
 
 The [13 December review](reviews/2026-12-13.md) adds the ERA4Health IICS4all
 international and Swedish gates, the preliminary Forte establishment call and

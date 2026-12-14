@@ -2,12 +2,72 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
   <title>Project LIVE funding updates</title>
-  <updated>2026-12-13T07:03:03Z</updated>
+  <updated>2026-12-14T07:04:00Z</updated>
   <link href="https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom" rel="self" />
   <link href="https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding" />
   <author>
     <name>Project LIVE contributors</name>
   </author>
+  <entry>
+    <id>urn:uuid:48fc647e-12df-5b96-aa04-118eada4c43a</id>
+    <title>Forte dementia care — reviews or research uptake</title>
+    <updated>2026-12-14T07:04:00Z</updated>
+    <link href="https://forte.se/sok-finansiering/utlysningar/vard-och-omsorg-for-personer-med-demenssjukdom-2027" />
+    <content type="text">Added following official-source review on 14 December. This call opened earlier.
+
+Deadline: 2027-03-04 (confirmed). Date confirmed; closing clock and time zone not specified on the call page..
+Who: Doctorate and Forte-approved host. Uptake also requires participation in an eligible ongoing Forte award. One lead application across both forms.
+Where: Sweden-led research
+Next: For researchers studying care continuity or participation in dementia care. Choose one form, verify award eligibility and Prisma deadline clock.
+Verified: 2026-12-14. Check the official call before relying on this record.
+https://forte.se/sok-finansiering/utlysningar/vard-och-omsorg-for-personer-med-demenssjukdom-2027</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:d1721cea-da4b-5974-b15b-19db409e98ed</id>
+    <title>Forte dementia care — host signature</title>
+    <updated>2026-12-14T07:04:00Z</updated>
+    <link href="https://forte.se/sok-finansiering/utlysningar/vard-och-omsorg-for-personer-med-demenssjukdom-2027" />
+    <content type="text">Added following official-source review on 14 December. This call opened earlier.
+
+Deadline: 2027-03-11 (confirmed). Calculated seven calendar days after 4 March; clock unknown..
+Who: Host of a submitted eligible application.
+Where: Sweden
+Next: Arrange Prisma signature and confirm its cutoff clock.
+Verified: 2026-12-14. Check the official call before relying on this record.
+https://forte.se/sok-finansiering/utlysningar/vard-och-omsorg-for-personer-med-demenssjukdom-2027</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:34197dff-0f9d-5303-958f-f4a934b2706b</id>
+    <title>ERA4Health NanoDiagNCD — pre-proposal</title>
+    <updated>2026-12-14T07:04:00Z</updated>
+    <link href="https://era4health.eu/calls/NanoDiagNCD2027.php" />
+    <content type="text">Added following official-source review on 14 December. This call opened earlier.
+
+Deadline: 2027-01-19T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated..
+Who: Nanotechnology must be central to NCD diagnostics or theranostics. At least three funded partners in three participating countries, including two EU or associated countries. National rules determine eligible entities.
+Where: Participating countries; Sweden is absent from the funder list
+Next: For nano-enabled sensing researchers. Check Annex I for every partner and any national submission gates. Sweden has no listed funder; self-funded participation requires the collaborator rules.
+Verified: 2026-12-14. Check the official call before relying on this record.
+https://era4health.eu/calls/NanoDiagNCD2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:974a2afb-5fb8-549f-b4f3-19617d4394e6</id>
+    <title>ERA4Health NanoDiagNCD — invited full proposal</title>
+    <updated>2026-12-14T07:04:00Z</updated>
+    <link href="https://era4health.eu/calls/NanoDiagNCD2027.php" />
+    <content type="text">Added following official-source review on 14 December. This call opened earlier.
+
+Deadline: 2027-06-09T12:00:00+02:00 (confirmed). 12:00 CEST explicitly stated..
+Who: Invited consortia passing the pre-proposal stage and national eligibility checks.
+Where: Participating countries; national funder restrictions apply
+Next: Submit pre-proposal first. Check national requirements and any separate national deadlines before proceeding.
+Verified: 2026-12-14. Check the official call before relying on this record.
+https://era4health.eu/calls/NanoDiagNCD2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf</content>
+  </entry>
   <entry>
     <id>urn:uuid:31e58c01-eb70-527b-840f-f256d640b9b0</id>
     <title>Swedish Research Council clinical treatment studies 2027</title>

@@ -2182,4 +2182,236 @@ URL:https://forte.se/sok-finansiering/utlysningar/etableringsbidrag-2027
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:bb90ba97-8a56-5793-a51b-4610e8429e66
+DTSTAMP:20261214T070400Z
+LAST-MODIFIED:20261214T070400Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:TIME UNVERIFIED: Forte dementia care — reviews or research uptake
+  — deadline
+DESCRIPTION:Deadline: 2027-03-04 (confirmed). Date confirmed\; closing cloc
+ k and time zone not specified on the call page..\nWho: Doctorate and Forte
+ -approved host. Uptake also requires participation in an eligible ongoing
+  Forte award. One lead application across both forms.\nWhere: Sweden-led r
+ esearch\nNext: For researchers studying care continuity or participation i
+ n dementia care. Choose one form\, verify award eligibility and Prisma dea
+ dline clock.\nVerified: 2026-12-14. Check the official call before relying
+  on this record.\nhttps://forte.se/sok-finansiering/utlysningar/vard-och-o
+ msorg-for-personer-med-demenssjukdom-2027
+URL:https://forte.se/sok-finansiering/utlysningar/vard-och-omsorg-for-perso
+ ner-med-demenssjukdom-2027
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:dcc5966e-de9b-53b3-b09b-c6bf64fc79e5
+DTSTAMP:20261214T070400Z
+LAST-MODIFIED:20261214T070400Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Forte dementia care — reviews or research uptake — opens
+DESCRIPTION:Deadline: 2027-03-04 (confirmed). Date confirmed\; closing cloc
+ k and time zone not specified on the call page..\nWho: Doctorate and Forte
+ -approved host. Uptake also requires participation in an eligible ongoing
+  Forte award. One lead application across both forms.\nWhere: Sweden-led r
+ esearch\nNext: For researchers studying care continuity or participation i
+ n dementia care. Choose one form\, verify award eligibility and Prisma dea
+ dline clock.\nVerified: 2026-12-14. Check the official call before relying
+  on this record.\nhttps://forte.se/sok-finansiering/utlysningar/vard-och-o
+ msorg-for-personer-med-demenssjukdom-2027
+URL:https://forte.se/sok-finansiering/utlysningar/vard-och-omsorg-for-perso
+ ner-med-demenssjukdom-2027
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:90b6e3cd-c06e-513f-ae43-939938c2279a
+DTSTAMP:20261214T070400Z
+LAST-MODIFIED:20261214T070400Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:TIME UNVERIFIED: Forte dementia care — host signature — deadlin
+ e
+DESCRIPTION:Deadline: 2027-03-11 (confirmed). Calculated seven calendar day
+ s after 4 March\; clock unknown..\nWho: Host of a submitted eligible appli
+ cation.\nWhere: Sweden\nNext: Arrange Prisma signature and confirm its cut
+ off clock.\nVerified: 2026-12-14. Check the official call before relying o
+ n this record.\nhttps://forte.se/sok-finansiering/utlysningar/vard-och-oms
+ org-for-personer-med-demenssjukdom-2027
+URL:https://forte.se/sok-finansiering/utlysningar/vard-och-omsorg-for-perso
+ ner-med-demenssjukdom-2027
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:f05d2cb8-b07e-5d9d-97ce-5ecde932a0cf
+DTSTAMP:20261214T070400Z
+LAST-MODIFIED:20261214T070400Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:ERA4Health NanoDiagNCD — pre-proposal — deadline
+DESCRIPTION:Deadline: 2027-01-19T12:00:00+01:00 (confirmed). 12:00 CET expl
+ icitly stated..\nWho: Nanotechnology must be central to NCD diagnostics or
+  theranostics. At least three funded partners in three participating count
+ ries\, including two EU or associated countries. National rules determine
+  eligible entities.\nWhere: Participating countries\; Sweden is absent fro
+ m the funder list\nNext: For nano-enabled sensing researchers. Check Annex
+  I for every partner and any national submission gates. Sweden has no list
+ ed funder\; self-funded participation requires the collaborator rules.\nVe
+ rified: 2026-12-14. Check the official call before relying on this record.
+ \nhttps://era4health.eu/calls/NanoDiagNCD2027.php\nhttps://era4health.eu/c
+ alls/docs/ERA4Health_CallText_JTC10.pdf\nhttps://era4health.eu/calls/docs/
+ ERA4Health_JTC10_guidelines-applicants.pdf
+URL:https://era4health.eu/calls/NanoDiagNCD2027.php
+DTSTART:20270119T110000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:b47a6c82-e2ff-572d-ba6a-6d8e09d59fec
+DTSTAMP:20261214T070400Z
+LAST-MODIFIED:20261214T070400Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:ERA4Health NanoDiagNCD — pre-proposal — opens
+DESCRIPTION:Deadline: 2027-01-19T12:00:00+01:00 (confirmed). 12:00 CET expl
+ icitly stated..\nWho: Nanotechnology must be central to NCD diagnostics or
+  theranostics. At least three funded partners in three participating count
+ ries\, including two EU or associated countries. National rules determine
+  eligible entities.\nWhere: Participating countries\; Sweden is absent fro
+ m the funder list\nNext: For nano-enabled sensing researchers. Check Annex
+  I for every partner and any national submission gates. Sweden has no list
+ ed funder\; self-funded participation requires the collaborator rules.\nVe
+ rified: 2026-12-14. Check the official call before relying on this record.
+ \nhttps://era4health.eu/calls/NanoDiagNCD2027.php\nhttps://era4health.eu/c
+ alls/docs/ERA4Health_CallText_JTC10.pdf\nhttps://era4health.eu/calls/docs/
+ ERA4Health_JTC10_guidelines-applicants.pdf
+URL:https://era4health.eu/calls/NanoDiagNCD2027.php
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:e4ea33b9-7c6a-5d68-b8a6-8680fe360465
+DTSTAMP:20261214T070400Z
+LAST-MODIFIED:20261214T070400Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:ERA4Health NanoDiagNCD — invited full proposal — deadline
+DESCRIPTION:Deadline: 2027-06-09T12:00:00+02:00 (confirmed). 12:00 CEST exp
+ licitly stated..\nWho: Invited consortia passing the pre-proposal stage an
+ d national eligibility checks.\nWhere: Participating countries\; national
+  funder restrictions apply\nNext: Submit pre-proposal first. Check nationa
+ l requirements and any separate national deadlines before proceeding.\nVer
+ ified: 2026-12-14. Check the official call before relying on this record.\
+ nhttps://era4health.eu/calls/NanoDiagNCD2027.php\nhttps://era4health.eu/ca
+ lls/docs/ERA4Health_CallText_JTC10.pdf\nhttps://era4health.eu/calls/docs/E
+ RA4Health_JTC10_guidelines-applicants.pdf
+URL:https://era4health.eu/calls/NanoDiagNCD2027.php
+DTSTART:20270609T100000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
 END:VCALENDAR
