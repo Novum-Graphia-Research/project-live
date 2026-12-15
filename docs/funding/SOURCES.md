@@ -1,6 +1,6 @@
 # Funding sources and coverage
 
-**Latest source review: 14 December 2026.** The register carries the verification
+**Latest source review: 15 December 2026.** The register carries the verification
 date for each lead. These are discovery sources, not blanket eligibility claims.
 Use official call pages to add deadlines. Never copy a commercial aggregator's
 date without verifying it with the funder.
@@ -65,6 +65,11 @@ The 11 December review screened these leads; they were not rechecked in this pas
   displayed a closed 2023 competition. No new call was verified in that review.
 
 ## Source-review record
+
+The [15 December review](reviews/2026-12-15.md) adds Vinnova international
+application planning and records the IICS4all 30-day reminder. It retains the
+Horizon portal gap and unknown dates. PR #42 still awaits approval.
+
 
 The [14 December review](reviews/2026-12-14.md) adds Forte dementia care and
 ERA4Health NanoDiagNCD, including later mandatory stages. It corrects the

@@ -1813,9 +1813,9 @@ DTEND;VALUE=DATE:20270106
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:576b7cd7-3581-5212-ab24-e9a7acd67cd4
-DTSTAMP:20261213T070303Z
-LAST-MODIFIED:20261213T070303Z
-SEQUENCE:1
+DTSTAMP:20261215T070114Z
+LAST-MODIFIED:20261215T070114Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health IICS4all 2027 — international pre-proposal — deadlin
@@ -1828,7 +1828,7 @@ DESCRIPTION:Deadline: 2027-01-14T12:00:00+01:00 (confirmed). 12:00 CET expl
  ating countries\; consortium and funder-specific rules apply\nNext: Confir
  m trial scope\, eligible countries and investigator/host conditions. Swedi
  sh applicants also need Prisma by 21 January. Breakthrough T1D applicants
-  must confirm eligibility before submission.\nVerified: 2026-12-13. Check
+  must confirm eligibility before submission.\nVerified: 2026-12-15. Check
   the official call before relying on this record.\nhttps://era4health.eu/c
  alls/iics4all2027.php\nhttps://era4health.eu/calls/docs/ERA4Health_CallTex
  t_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-ap
@@ -1865,9 +1865,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:3284d53d-62cb-561b-b512-c8a7b044db0c
-DTSTAMP:20261213T070303Z
-LAST-MODIFIED:20261213T070303Z
-SEQUENCE:1
+DTSTAMP:20261215T070114Z
+LAST-MODIFIED:20261215T070114Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health IICS4all 2027 — international pre-proposal — opens
@@ -1879,7 +1879,7 @@ DESCRIPTION:Deadline: 2027-01-14T12:00:00+01:00 (confirmed). 12:00 CET expl
  ating countries\; consortium and funder-specific rules apply\nNext: Confir
  m trial scope\, eligible countries and investigator/host conditions. Swedi
  sh applicants also need Prisma by 21 January. Breakthrough T1D applicants
-  must confirm eligibility before submission.\nVerified: 2026-12-13. Check
+  must confirm eligibility before submission.\nVerified: 2026-12-15. Check
   the official call before relying on this record.\nhttps://era4health.eu/c
  alls/iics4all2027.php\nhttps://era4health.eu/calls/docs/ERA4Health_CallTex
  t_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-ap

@@ -941,10 +941,10 @@
       "deadline_status": "confirmed",
       "opens_on": "2026-10-27",
       "withdrawn": false,
-      "last_verified": "2026-12-13",
-      "updated_at": "2026-12-13T07:03:03Z",
-      "revision": 1,
-      "change": "Newly recorded from official sources on 13 December; the call was announced earlier.",
+      "last_verified": "2026-12-15",
+      "updated_at": "2026-12-15T07:01:14Z",
+      "revision": 2,
+      "change": "30-day calendar reminder. Re-read landing page, call text, applicant guidelines and Swedish call. Deadline and recorded gates unchanged; individual national eligibility still needs checking.",
       "id": "era4health-iics4all-2027-preproposal",
       "title": "ERA4Health IICS4all 2027 — international pre-proposal",
       "deadline": "2027-01-14T12:00:00+01:00",
@@ -1153,6 +1153,26 @@
       "updated_at": "2026-12-14T07:04:00Z",
       "revision": 1,
       "change": "Added following official-source review on 14 December. This call opened earlier."
+    },
+    {
+      "id": "vinnova-international-planning-2027",
+      "title": "Vinnova international application planning 2027",
+      "track": "Company and institutional planning",
+      "geography": "Sweden",
+      "eligibility": "Swedish SMEs, academia, research institutes, public sector and civil society preparing an international research and innovation application. Final conditions await opening.",
+      "deadline": null,
+      "deadline_status": "unknown",
+      "time_basis": "Opening planned for January 2027. Exact opening, closing date and cutoff time unpublished.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://www.vinnova.se/e/utlysning-2026-00442/planeringsbidrag-infor-internationell-2026-04381/"
+      ],
+      "next_action": "Identify a suitable international call. At opening, confirm that it is covered and check final applicant and planning-cost conditions before proceeding.",
+      "last_verified": "2026-12-15",
+      "updated_at": "2026-12-15T07:01:14Z",
+      "revision": 1,
+      "change": "Newly recorded planned support. Eligible destination calls will be listed at opening. No January day or deadline inferred."
     }
   ]
 }

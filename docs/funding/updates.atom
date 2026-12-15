@@ -2,12 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
   <title>Project LIVE funding updates</title>
-  <updated>2026-12-14T07:04:00Z</updated>
+  <updated>2026-12-15T07:01:14Z</updated>
   <link href="https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom" rel="self" />
   <link href="https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding" />
   <author>
     <name>Project LIVE contributors</name>
   </author>
+  <entry>
+    <id>urn:uuid:3aab0ee3-cabf-5069-8880-85245e25e13b</id>
+    <title>ERA4Health IICS4all 2027 — international pre-proposal</title>
+    <updated>2026-12-15T07:01:14Z</updated>
+    <link href="https://era4health.eu/calls/iics4all2027.php" />
+    <content type="text">30-day calendar reminder. Re-read landing page, call text, applicant guidelines and Swedish call. Deadline and recorded gates unchanged; individual national eligibility still needs checking.
+
+Deadline: 2027-01-14T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated..
+Who: Multinational investigator-initiated phase III randomised comparative-effectiveness or off-patent repurposing studies. New interventions, non-CE-marked devices and observational-only studies are excluded. Check every funder's national rules.
+Where: At least three participating countries; consortium and funder-specific rules apply
+Next: Confirm trial scope, eligible countries and investigator/host conditions. Swedish applicants also need Prisma by 21 January. Breakthrough T1D applicants must confirm eligibility before submission.
+Verified: 2026-12-15. Check the official call before relying on this record.
+https://era4health.eu/calls/iics4all2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
+https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:07fa0a30-a292-50e1-858f-a6841dc52e31</id>
+    <title>Vinnova international application planning 2027</title>
+    <updated>2026-12-15T07:01:14Z</updated>
+    <link href="https://www.vinnova.se/e/utlysning-2026-00442/planeringsbidrag-infor-internationell-2026-04381/" />
+    <content type="text">Newly recorded planned support. Eligible destination calls will be listed at opening. No January day or deadline inferred.
+
+Deadline: unknown (unknown). Opening planned for January 2027. Exact opening, closing date and cutoff time unpublished..
+Who: Swedish SMEs, academia, research institutes, public sector and civil society preparing an international research and innovation application. Final conditions await opening.
+Where: Sweden
+Next: Identify a suitable international call. At opening, confirm that it is covered and check final applicant and planning-cost conditions before proceeding.
+Verified: 2026-12-15. Check the official call before relying on this record.
+https://www.vinnova.se/e/utlysning-2026-00442/planeringsbidrag-infor-internationell-2026-04381/</content>
+  </entry>
   <entry>
     <id>urn:uuid:48fc647e-12df-5b96-aa04-118eada4c43a</id>
     <title>Forte dementia care — reviews or research uptake</title>
@@ -83,23 +114,6 @@ Verified: 2026-12-13. Check the official call before relying on this record.
 https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-studie-inom-behandlingsforskning.html
 https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlingsforskning.html
 https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-utlysningsaret-2027---nyheter-och-datum.html</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:3506bcf5-e5de-5e81-a073-1934448a938e</id>
-    <title>ERA4Health IICS4all 2027 — international pre-proposal</title>
-    <updated>2026-12-13T07:03:03Z</updated>
-    <link href="https://era4health.eu/calls/iics4all2027.php" />
-    <content type="text">Newly recorded from official sources on 13 December; the call was announced earlier.
-
-Deadline: 2027-01-14T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated..
-Who: Multinational investigator-initiated phase III randomised comparative-effectiveness or off-patent repurposing studies. New interventions, non-CE-marked devices and observational-only studies are excluded. Check every funder's national rules.
-Where: At least three participating countries; consortium and funder-specific rules apply
-Next: Confirm trial scope, eligible countries and investigator/host conditions. Swedish applicants also need Prisma by 21 January. Breakthrough T1D applicants must confirm eligibility before submission.
-Verified: 2026-12-13. Check the official call before relying on this record.
-https://era4health.eu/calls/iics4all2027.php
-https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
-https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
-https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html</content>
   </entry>
   <entry>
     <id>urn:uuid:54739363-060b-531d-bf12-99dc4eb7a11a</id>
