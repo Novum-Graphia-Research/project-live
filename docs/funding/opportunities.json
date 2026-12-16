@@ -537,10 +537,10 @@
         "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf"
       ],
       "next_action": "Assess independent-track fit and public benefit; read full eligibility and participation requirements. This LOI is the main selection gate. AI may support thinking, clarity and translation, but must not generate full answers or replace personal input.",
-      "last_verified": "2026-12-11",
-      "updated_at": "2026-12-11T00:00:00Z",
-      "revision": 1,
-      "change": "Added from official sources in the cross-sector funding review; no application or eligibility approval implied."
+      "last_verified": "2026-12-16",
+      "updated_at": "2026-12-16T07:05:49Z",
+      "revision": 2,
+      "change": "Official sources re-read on 16 December before the source review became due. Recorded deadline and eligibility unchanged; see the dated review for scope and limits."
     },
     {
       "id": "mozilla-fellowship-2027-full",
@@ -579,10 +579,10 @@
         "https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens"
       ],
       "next_action": "Check actual industrial need, independent partners and financing capacity before preparing an application. A general resilience theme alone does not establish fit.",
-      "last_verified": "2026-12-11",
-      "updated_at": "2026-12-11T00:00:00Z",
-      "revision": 1,
-      "change": "Added from official sources in the cross-sector funding review; no application or eligibility approval implied."
+      "last_verified": "2026-12-16",
+      "updated_at": "2026-12-16T07:05:49Z",
+      "revision": 2,
+      "change": "Official sources re-read on 16 December before the source review became due. Recorded deadline and eligibility unchanged; see the dated review for scope and limits."
     },
     {
       "id": "sovereign-tech-fund-watch",
@@ -662,10 +662,10 @@
         "https://www.breakthrought1d.org/explore-research/funding-opportunities/"
       ],
       "next_action": "Community opportunity for autoimmune-mechanism researchers. Check RMS360 proposal requirements and industry documentation; not a general diabetes-device grant.",
-      "last_verified": "2026-12-11",
-      "updated_at": "2026-12-11T07:00:00Z",
-      "revision": 1,
-      "change": "Added in the 11 December source review; availability and eligibility are distinct."
+      "last_verified": "2026-12-16",
+      "updated_at": "2026-12-16T07:05:49Z",
+      "revision": 2,
+      "change": "Official sources re-read on 16 December before the source review became due. Recorded deadline and eligibility unchanged; see the dated review for scope and limits."
     },
     {
       "id": "bt1d-project-concepts-2027-round-2",
@@ -784,10 +784,10 @@
         "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
       ],
       "next_action": "Confirm admission to the full stage and current portal requirements before choosing this batch.",
-      "last_verified": "2026-12-11",
-      "updated_at": "2026-12-11T07:00:00Z",
-      "revision": 1,
-      "change": "Added in the 11 December source review; availability and eligibility are distinct."
+      "last_verified": "2026-12-16",
+      "updated_at": "2026-12-16T07:05:49Z",
+      "revision": 2,
+      "change": "Official sources re-read on 16 December before the source review became due. Recorded deadline and eligibility unchanged; see the dated review for scope and limits."
     },
     {
       "id": "eic-accelerator-full-2027-03-17",
@@ -1173,6 +1173,99 @@
       "updated_at": "2026-12-15T07:01:14Z",
       "revision": 1,
       "change": "Newly recorded planned support. Eligible destination calls will be listed at opening. No January day or deadline inferred."
+    },
+    {
+      "id": "nlnet-geocommons-2027-03",
+      "title": "NLnet GeoCommons — first call",
+      "track": "Open geospatial technology",
+      "geography": "International with a strong European dimension; ordinarily at least 60% of funds to participants from Horizon Europe-eligible countries",
+      "eligibility": "Individuals, informal groups and organisations can apply for geospatial R&D. Results must be openly licensed, with scientific outputs open access. GenAI projects are excluded unless directly relevant and already used by more than one million active human users; non-generative automation is allowed. Check conflict-of-interest exclusions and the human-authorship policy.",
+      "deadline": "2027-03-03T12:00:00+01:00",
+      "deadline_status": "confirmed",
+      "time_basis": "Funder explicitly states 3 March 2027 at 12:00 CET (noon).",
+      "opens_on": "2027-01-03",
+      "withdrawn": false,
+      "sources": [
+        "https://nlnet.nl/geocommons/",
+        "https://nlnet.nl/geocommons/eligibility/",
+        "https://nlnet.nl/geocommons/guideforapplicants/",
+        "https://nlnet.nl/geocommons/faq/",
+        "https://nlnet.nl/foundation/policies/generativeAI/2.0/"
+      ],
+      "next_action": "For followers developing reusable geospatial components: check thematic fit, European dimension and GenAI/provenance restrictions before the January opening. Applications must be human-written in English. Later clarification is invitation-based; no separate fixed LOI date is published. Generic health AI is not sufficient fit.",
+      "last_verified": "2026-12-16",
+      "updated_at": "2026-12-16T07:05:49Z",
+      "revision": 1,
+      "change": "Newly recorded from official call, eligibility, guide, FAQ and policy. Opens 3 January and closes 3 March 2027; distinct from the existing January Restack/CodeSupply cutoff."
+    },
+    {
+      "track": "Transnational health-systems research",
+      "geography": "Participating funder countries, including Sweden; country-specific eligibility applies",
+      "eligibility": "Implementation research on health and care workforce transformation. Requires 3-9 independent funded partners, at least three participating countries and two EU/associated countries; maximum two funded partners per country. National annexes govern funding. Swedish leads need a doctorate and an approved research host; Forte funds non-economic activity. End-user consultation is required.",
+      "withdrawn": false,
+      "sources": [
+        "https://www.thcspartnership.eu/funding/jtc-2027.kl",
+        "https://www.thcspartnership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf",
+        "https://www.thcspartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf",
+        "https://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs"
+      ],
+      "last_verified": "2026-12-16",
+      "updated_at": "2026-12-16T07:05:49Z",
+      "revision": 1,
+      "id": "thcs-workforce-2027-preproposal",
+      "title": "THCS workforce transformation 2027 — pre-proposal",
+      "deadline": "2027-01-21T14:00:00+01:00",
+      "deadline_status": "confirmed",
+      "time_basis": "THCS call explicitly states 14:00 CET.",
+      "opens_on": "2026-11-16",
+      "next_action": "Confirm an implementation question about workforce capability and each partner's national eligibility. Technology must support workforce transformation. Submit through the coordinator to THCS; Swedish Prisma registration is not required at this stage.",
+      "change": "Newly recorded international first gate. Call version 1.5 dated 15 December was read; its latest amendment concerns contact details, not these deadlines."
+    },
+    {
+      "track": "Transnational health-systems research",
+      "geography": "Participating funder countries, including Sweden; country-specific eligibility applies",
+      "eligibility": "Implementation research on health and care workforce transformation. Requires 3-9 independent funded partners, at least three participating countries and two EU/associated countries; maximum two funded partners per country. National annexes govern funding. Swedish leads need a doctorate and an approved research host; Forte funds non-economic activity. End-user consultation is required.",
+      "withdrawn": false,
+      "sources": [
+        "https://www.thcspartnership.eu/funding/jtc-2027.kl",
+        "https://www.thcspartnership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf",
+        "https://www.thcspartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf",
+        "https://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs"
+      ],
+      "last_verified": "2026-12-16",
+      "updated_at": "2026-12-16T07:05:49Z",
+      "revision": 1,
+      "id": "thcs-workforce-2027-full",
+      "title": "THCS workforce transformation 2027 — invited full proposal",
+      "deadline": "2027-06-24T14:00:00+02:00",
+      "deadline_status": "confirmed",
+      "time_basis": "THCS call explicitly states 14:00 CEST.",
+      "opens_on": null,
+      "next_action": "Only invited pre-proposals advance. Follow invitation instructions and each national annex; Swedish applicants also need the separate Forte Prisma registration whose dates remain unknown.",
+      "change": "Newly recorded invitation-only full stage; does not provide direct entry after the January pre-proposal deadline."
+    },
+    {
+      "track": "Transnational health-systems research",
+      "geography": "Participating funder countries, including Sweden; country-specific eligibility applies",
+      "eligibility": "Implementation research on health and care workforce transformation. Requires 3-9 independent funded partners, at least three participating countries and two EU/associated countries; maximum two funded partners per country. National annexes govern funding. Swedish leads need a doctorate and an approved research host; Forte funds non-economic activity. End-user consultation is required.",
+      "withdrawn": false,
+      "sources": [
+        "https://www.thcspartnership.eu/funding/jtc-2027.kl",
+        "https://www.thcspartnership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf",
+        "https://www.thcspartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf",
+        "https://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs"
+      ],
+      "last_verified": "2026-12-16",
+      "updated_at": "2026-12-16T07:05:49Z",
+      "revision": 1,
+      "id": "thcs-workforce-2027-swedish-registration",
+      "title": "THCS workforce transformation 2027 — Swedish Prisma registration watch",
+      "deadline": null,
+      "deadline_status": "unknown",
+      "time_basis": "Forte has not yet published opening or closing dates for the Swedish registration.",
+      "opens_on": null,
+      "next_action": "Swedish applicants invited to the full stage must register with Forte in Prisma. Ensure an approved administering organisation and account, and watch Forte for the separate dates. Do not assume the international cutoff also governs Prisma.",
+      "change": "Newly recorded mandatory national full-stage step with dates explicitly unknown on the Forte page."
     }
   ]
 }

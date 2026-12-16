@@ -1015,9 +1015,9 @@ DTEND;VALUE=DATE:20261202
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:b0f3854e-9251-52eb-ad4d-22161de35166
-DTSTAMP:20261211T000000Z
-LAST-MODIFIED:20261211T000000Z
-SEQUENCE:1
+DTSTAMP:20261216T070549Z
+LAST-MODIFIED:20261216T070549Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Mozilla Fellowship 2027: mandatory Letter of Intent — deadline
@@ -1032,7 +1032,7 @@ DESCRIPTION:Deadline: 2026-12-18T08:59:00+01:00 (confirmed). Funder states
   read full eligibility and participation requirements. This LOI is the mai
  n selection gate. AI may support thinking\, clarity and translation\, but
   must not generate full answers or replace personal input.\nVerified: 2026
- -12-11. Check the official call before relying on this record.\nhttps://ww
+ -12-16. Check the official call before relying on this record.\nhttps://ww
  w.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for
  -applications/\nhttps://www.mozillafoundation.org/en/what-we-do/grantmakin
  g/fellowship/2027-call-for-applications/faqs/\nhttps://assets.mofoprod.net
@@ -1068,9 +1068,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:ae64adee-3bc9-5514-8b64-3eb079759376
-DTSTAMP:20261211T000000Z
-LAST-MODIFIED:20261211T000000Z
-SEQUENCE:1
+DTSTAMP:20261216T070549Z
+LAST-MODIFIED:20261216T070549Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Mozilla Fellowship 2027: mandatory Letter of Intent — opens
@@ -1085,7 +1085,7 @@ DESCRIPTION:Deadline: 2026-12-18T08:59:00+01:00 (confirmed). Funder states
   read full eligibility and participation requirements. This LOI is the mai
  n selection gate. AI may support thinking\, clarity and translation\, but
   must not generate full answers or replace personal input.\nVerified: 2026
- -12-11. Check the official call before relying on this record.\nhttps://ww
+ -12-16. Check the official call before relying on this record.\nhttps://ww
  w.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for
  -applications/\nhttps://www.mozillafoundation.org/en/what-we-do/grantmakin
  g/fellowship/2027-call-for-applications/faqs/\nhttps://assets.mofoprod.net
@@ -1173,9 +1173,9 @@ DTEND;VALUE=DATE:20270217
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:d96fae6d-c14f-5722-8509-20f16cbf525d
-DTSTAMP:20261211T000000Z
-LAST-MODIFIED:20261211T000000Z
-SEQUENCE:1
+DTSTAMP:20261216T070549Z
+LAST-MODIFIED:20261216T070549Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova: cybersecurity\, AI and resilience — deadline
@@ -1188,7 +1188,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedi
  unded partners require Swedish establishment\nNext: Check actual industria
  l need\, independent partners and financing capacity before preparing an a
  pplication. A general resilience theme alone does not establish fit.\nVeri
- fied: 2026-12-11. Check the official call before relying on this record.\n
+ fied: 2026-12-16. Check the official call before relying on this record.\n
  https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/c
  ybersakerhet-ai-och-resiliens
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
@@ -1222,9 +1222,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:00ea9edb-da3f-59b8-a253-2e12ebb523aa
-DTSTAMP:20261211T000000Z
-LAST-MODIFIED:20261211T000000Z
-SEQUENCE:1
+DTSTAMP:20261216T070549Z
+LAST-MODIFIED:20261216T070549Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova: cybersecurity\, AI and resilience — opens
@@ -1237,7 +1237,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedi
  unded partners require Swedish establishment\nNext: Check actual industria
  l need\, independent partners and financing capacity before preparing an a
  pplication. A general resilience theme alone does not establish fit.\nVeri
- fied: 2026-12-11. Check the official call before relying on this record.\n
+ fied: 2026-12-16. Check the official call before relying on this record.\n
  https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/c
  ybersakerhet-ai-och-resiliens
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
@@ -1247,9 +1247,9 @@ DTEND;VALUE=DATE:20261014
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:3ef199e9-a8ee-585b-94d1-b1baae988dee
-DTSTAMP:20261211T070000Z
-LAST-MODIFIED:20261211T070000Z
-SEQUENCE:1
+DTSTAMP:20261216T070549Z
+LAST-MODIFIED:20261216T070549Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Breakthrough T1D Common Mechanisms: proposal — deadline
@@ -1261,7 +1261,7 @@ DESCRIPTION:Deadline: 2027-01-07T17:00:00-05:00 (confirmed). 17:00 US Easte
  : International\; no citizenship restriction\nNext: Community opportunity
   for autoimmune-mechanism researchers. Check RMS360 proposal requirements
   and industry documentation\; not a general diabetes-device grant.\nVerifi
- ed: 2026-12-11. Check the official call before relying on this record.\nht
+ ed: 2026-12-16. Check the official call before relying on this record.\nht
  tps://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsR
  FAFY27.pdf\nhttps://www.breakthrought1d.org/explore-research/funding-oppor
  tunities/
@@ -1483,9 +1483,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:84a4c652-a52d-56e1-af24-69abb061f1b9
-DTSTAMP:20261211T070000Z
-LAST-MODIFIED:20261211T070000Z
-SEQUENCE:1
+DTSTAMP:20261216T070549Z
+LAST-MODIFIED:20261216T070549Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EIC Accelerator full-proposal batch 2027-01-20 — deadline
@@ -1494,7 +1494,7 @@ DESCRIPTION:Deadline: 2027-01-20T17:00:00+01:00 (confirmed). 17:00 Brussels
  st Track/Plug-In route\; see the short-proposal record.\nWhere: EU and eli
  gible associated-country applicants\nNext: Confirm admission to the full s
  tage and current portal requirements before choosing this batch.\nVerified
- : 2026-12-11. Check the official call before relying on this record.\nhttp
+ : 2026-12-16. Check the official call before relying on this record.\nhttp
  s://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
 URL:https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
 DTSTART:20270120T160000Z
@@ -2388,6 +2388,225 @@ DESCRIPTION:Deadline: 2027-06-09T12:00:00+02:00 (confirmed). 12:00 CEST exp
  RA4Health_JTC10_guidelines-applicants.pdf
 URL:https://era4health.eu/calls/NanoDiagNCD2027.php
 DTSTART:20270609T100000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:100fc067-3279-5ae7-b65d-fa9c99706f4a
+DTSTAMP:20261216T070549Z
+LAST-MODIFIED:20261216T070549Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:NLnet GeoCommons — first call — deadline
+DESCRIPTION:Deadline: 2027-03-03T12:00:00+01:00 (confirmed). Funder explici
+ tly states 3 March 2027 at 12:00 CET (noon)..\nWho: Individuals\, informal
+  groups and organisations can apply for geospatial R&D. Results must be op
+ enly licensed\, with scientific outputs open access. GenAI projects are ex
+ cluded unless directly relevant and already used by more than one million
+  active human users\; non-generative automation is allowed. Check conflict
+ -of-interest exclusions and the human-authorship policy.\nWhere: Internati
+ onal with a strong European dimension\; ordinarily at least 60% of funds t
+ o participants from Horizon Europe-eligible countries\nNext: For followers
+  developing reusable geospatial components: check thematic fit\, European
+  dimension and GenAI/provenance restrictions before the January opening. A
+ pplications must be human-written in English. Later clarification is invit
+ ation-based\; no separate fixed LOI date is published. Generic health AI i
+ s not sufficient fit.\nVerified: 2026-12-16. Check the official call befor
+ e relying on this record.\nhttps://nlnet.nl/geocommons/\nhttps://nlnet.nl/
+ geocommons/eligibility/\nhttps://nlnet.nl/geocommons/guideforapplicants/\n
+ https://nlnet.nl/geocommons/faq/\nhttps://nlnet.nl/foundation/policies/gen
+ erativeAI/2.0/
+URL:https://nlnet.nl/geocommons/
+DTSTART:20270303T110000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:f5b88a8c-9c71-534e-853c-c9d08eb252b2
+DTSTAMP:20261216T070549Z
+LAST-MODIFIED:20261216T070549Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:NLnet GeoCommons — first call — opens
+DESCRIPTION:Deadline: 2027-03-03T12:00:00+01:00 (confirmed). Funder explici
+ tly states 3 March 2027 at 12:00 CET (noon)..\nWho: Individuals\, informal
+  groups and organisations can apply for geospatial R&D. Results must be op
+ enly licensed\, with scientific outputs open access. GenAI projects are ex
+ cluded unless directly relevant and already used by more than one million
+  active human users\; non-generative automation is allowed. Check conflict
+ -of-interest exclusions and the human-authorship policy.\nWhere: Internati
+ onal with a strong European dimension\; ordinarily at least 60% of funds t
+ o participants from Horizon Europe-eligible countries\nNext: For followers
+  developing reusable geospatial components: check thematic fit\, European
+  dimension and GenAI/provenance restrictions before the January opening. A
+ pplications must be human-written in English. Later clarification is invit
+ ation-based\; no separate fixed LOI date is published. Generic health AI i
+ s not sufficient fit.\nVerified: 2026-12-16. Check the official call befor
+ e relying on this record.\nhttps://nlnet.nl/geocommons/\nhttps://nlnet.nl/
+ geocommons/eligibility/\nhttps://nlnet.nl/geocommons/guideforapplicants/\n
+ https://nlnet.nl/geocommons/faq/\nhttps://nlnet.nl/foundation/policies/gen
+ erativeAI/2.0/
+URL:https://nlnet.nl/geocommons/
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:4bcfe6b2-41a8-56e9-94b8-8381c700125d
+DTSTAMP:20261216T070549Z
+LAST-MODIFIED:20261216T070549Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:THCS workforce transformation 2027 — pre-proposal — deadline
+DESCRIPTION:Deadline: 2027-01-21T14:00:00+01:00 (confirmed). THCS call expl
+ icitly states 14:00 CET..\nWho: Implementation research on health and care
+  workforce transformation. Requires 3-9 independent funded partners\, at l
+ east three participating countries and two EU/associated countries\; maxim
+ um two funded partners per country. National annexes govern funding. Swedi
+ sh leads need a doctorate and an approved research host\; Forte funds non-
+ economic activity. End-user consultation is required.\nWhere: Participatin
+ g funder countries\, including Sweden\; country-specific eligibility appli
+ es\nNext: Confirm an implementation question about workforce capability an
+ d each partner's national eligibility. Technology must support workforce t
+ ransformation. Submit through the coordinator to THCS\; Swedish Prisma reg
+ istration is not required at this stage.\nVerified: 2026-12-16. Check the
+  official call before relying on this record.\nhttps://www.thcspartnership
+ .eu/funding/jtc-2027.kl\nhttps://www.thcspartnership.eu/kdocs/2256752/thcs
+ -jtc-2027-call-text-v1-5.pdf\nhttps://www.thcspartnership.eu/kdocs/2254754
+ /thcs-jtc-2027-guidelines-applicants-v1.0.pdf\nhttps://forte.se/sok-finans
+ iering/utlysningar/framtidens-vardsystem-2027-thcs
+URL:https://www.thcspartnership.eu/funding/jtc-2027.kl
+DTSTART:20270121T130000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:93f8537c-4ec5-525c-a62c-986d4207b6f2
+DTSTAMP:20261216T070549Z
+LAST-MODIFIED:20261216T070549Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:THCS workforce transformation 2027 — pre-proposal — opens
+DESCRIPTION:Deadline: 2027-01-21T14:00:00+01:00 (confirmed). THCS call expl
+ icitly states 14:00 CET..\nWho: Implementation research on health and care
+  workforce transformation. Requires 3-9 independent funded partners\, at l
+ east three participating countries and two EU/associated countries\; maxim
+ um two funded partners per country. National annexes govern funding. Swedi
+ sh leads need a doctorate and an approved research host\; Forte funds non-
+ economic activity. End-user consultation is required.\nWhere: Participatin
+ g funder countries\, including Sweden\; country-specific eligibility appli
+ es\nNext: Confirm an implementation question about workforce capability an
+ d each partner's national eligibility. Technology must support workforce t
+ ransformation. Submit through the coordinator to THCS\; Swedish Prisma reg
+ istration is not required at this stage.\nVerified: 2026-12-16. Check the
+  official call before relying on this record.\nhttps://www.thcspartnership
+ .eu/funding/jtc-2027.kl\nhttps://www.thcspartnership.eu/kdocs/2256752/thcs
+ -jtc-2027-call-text-v1-5.pdf\nhttps://www.thcspartnership.eu/kdocs/2254754
+ /thcs-jtc-2027-guidelines-applicants-v1.0.pdf\nhttps://forte.se/sok-finans
+ iering/utlysningar/framtidens-vardsystem-2027-thcs
+URL:https://www.thcspartnership.eu/funding/jtc-2027.kl
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:f56fa4c2-25be-540a-80c7-104152d64d46
+DTSTAMP:20261216T070549Z
+LAST-MODIFIED:20261216T070549Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:THCS workforce transformation 2027 — invited full proposal — de
+ adline
+DESCRIPTION:Deadline: 2027-06-24T14:00:00+02:00 (confirmed). THCS call expl
+ icitly states 14:00 CEST..\nWho: Implementation research on health and car
+ e workforce transformation. Requires 3-9 independent funded partners\, at
+  least three participating countries and two EU/associated countries\; max
+ imum two funded partners per country. National annexes govern funding. Swe
+ dish leads need a doctorate and an approved research host\; Forte funds no
+ n-economic activity. End-user consultation is required.\nWhere: Participat
+ ing funder countries\, including Sweden\; country-specific eligibility app
+ lies\nNext: Only invited pre-proposals advance. Follow invitation instruct
+ ions and each national annex\; Swedish applicants also need the separate F
+ orte Prisma registration whose dates remain unknown.\nVerified: 2026-12-16
+ . Check the official call before relying on this record.\nhttps://www.thcs
+ partnership.eu/funding/jtc-2027.kl\nhttps://www.thcspartnership.eu/kdocs/2
+ 256752/thcs-jtc-2027-call-text-v1-5.pdf\nhttps://www.thcspartnership.eu/kd
+ ocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf\nhttps://forte.se
+ /sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs
+URL:https://www.thcspartnership.eu/funding/jtc-2027.kl
+DTSTART:20270624T120000Z
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P60D
