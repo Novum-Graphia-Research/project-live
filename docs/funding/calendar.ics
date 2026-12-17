@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Project LIVE funding opportunities
 BEGIN:VEVENT
 UID:urn:uuid:4d91a426-e05e-5907-be2b-6d6c3a0b91b3
-DTSTAMP:20261212T070305Z
-LAST-MODIFIED:20261212T070305Z
-SEQUENCE:3
+DTSTAMP:20261217T070343Z
+LAST-MODIFIED:20261217T070343Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:NLnet Restack / CodeSupply January 2027 call — deadline
@@ -22,7 +22,7 @@ DESCRIPTION:Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET expl
   EU-supported funds require a European dimension\nNext: Check working-meth
  od compatibility before writing. Pre-existing AI-generated code is not aut
  omatically disqualifying but must be disclosed\; do not manufacture a depe
- ndency boundary to evade the policy.\nVerified: 2026-12-12. Check the offi
+ ndency boundary to evade the policy.\nVerified: 2026-12-17. Check the offi
  cial call before relying on this record.\nhttps://nlnet.nl/propose/\nhttps
  ://nlnet.nl/restack/\nhttps://nlnet.nl/codesupply/\nhttps://nlnet.nl/found
  ation/policies/generativeAI/2.0/\nhttps://nlnet.nl/foundation/policies/gen
@@ -57,9 +57,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:76a45769-1032-57da-90b5-854f16ba869d
-DTSTAMP:20261212T070305Z
-LAST-MODIFIED:20261212T070305Z
-SEQUENCE:3
+DTSTAMP:20261217T070343Z
+LAST-MODIFIED:20261217T070343Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:NLnet Restack / CodeSupply January 2027 call — opens
@@ -74,7 +74,7 @@ DESCRIPTION:Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET expl
   EU-supported funds require a European dimension\nNext: Check working-meth
  od compatibility before writing. Pre-existing AI-generated code is not aut
  omatically disqualifying but must be disclosed\; do not manufacture a depe
- ndency boundary to evade the policy.\nVerified: 2026-12-12. Check the offi
+ ndency boundary to evade the policy.\nVerified: 2026-12-17. Check the offi
  cial call before relying on this record.\nhttps://nlnet.nl/propose/\nhttps
  ://nlnet.nl/restack/\nhttps://nlnet.nl/codesupply/\nhttps://nlnet.nl/found
  ation/policies/generativeAI/2.0/\nhttps://nlnet.nl/foundation/policies/gen
@@ -85,9 +85,9 @@ DTEND;VALUE=DATE:20261104
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:767f0a64-e0d3-5878-96f6-1419ed07b5c5
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:2
+DTSTAMP:20261217T070343Z
+LAST-MODIFIED:20261217T070343Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova Innovativa Startups 2026 — deadline
@@ -97,7 +97,7 @@ DESCRIPTION:Deadline: 2027-01-12T14:00:00+01:00 (confirmed). 14:00 on Swedi
  urnover/balance-sheet and distribution limits. Check all conditions at dec
  ision date.\nWhere: Sweden\nNext: Community opportunity: check company age
   and every eligibility condition before investing application work.\nVerif
- ied: 2026-12-12. Check the official call before relying on this record.\nh
+ ied: 2026-12-17. Check the official call before relying on this record.\nh
  ttps://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
 URL:https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
 DTSTART:20270112T130000Z
@@ -129,9 +129,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:aaf09d13-ad71-5a52-9410-bb7d0d04c320
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:2
+DTSTAMP:20261217T070343Z
+LAST-MODIFIED:20261217T070343Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova Innovativa Startups 2026 — opens
@@ -141,7 +141,7 @@ DESCRIPTION:Deadline: 2027-01-12T14:00:00+01:00 (confirmed). 14:00 on Swedi
  urnover/balance-sheet and distribution limits. Check all conditions at dec
  ision date.\nWhere: Sweden\nNext: Community opportunity: check company age
   and every eligibility condition before investing application work.\nVerif
- ied: 2026-12-12. Check the official call before relying on this record.\nh
+ ied: 2026-12-17. Check the official call before relying on this record.\nh
  ttps://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
 URL:https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
 DTSTART;VALUE=DATE:20261012
@@ -149,9 +149,9 @@ DTEND;VALUE=DATE:20261013
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:614c5b71-e8a5-5c12-87ee-a786f78a0bac
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:2
+DTSTAMP:20261217T070343Z
+LAST-MODIFIED:20261217T070343Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EFSD / Novo diabetes research in Europe — deadline
@@ -161,7 +161,7 @@ DESCRIPTION:Deadline: 2027-02-01T12:00:00+01:00 (confirmed). 12:00 CET expl
  rogramme specifies otherwise.\nWhere: Europe and associated countries unde
  r EFSD rules\nNext: Verify host status\, investigator eligibility and perm
  itted company involvement\; do not assume a company-academic consortium is
-  eligible.\nVerified: 2026-12-12. Check the official call before relying o
+  eligible.\nVerified: 2026-12-17. Check the official call before relying o
  n this record.\nhttps://www.europeandiabetesfoundation.org/programmes/prog
  ramme-calls/efsd-and-novo-nordisk-as-programme-for-diabetes-research-in-eu
  rope-call/\nhttps://www.europeandiabetesfoundation.org/help-and-resources/
@@ -197,9 +197,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:688079d1-a84a-5f1c-aa13-9d7f25cf313e
-DTSTAMP:20261212T123710Z
-LAST-MODIFIED:20261212T123710Z
-SEQUENCE:3
+DTSTAMP:20261217T070343Z
+LAST-MODIFIED:20261217T070343Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova future innovative life science solutions — deadline
@@ -211,7 +211,7 @@ DESCRIPTION:Deadline: 2027-02-09T14:00:00+01:00 (confirmed). 14:00 on Swedi
  weden\; check establishment rules for funded parties\nNext: Check the cons
  ortium and each SME against the call. If no annual report has been filed\,
   verify the required certificate from an auditor or authorized accounting
-  consultant.\nVerified: 2026-12-12. Check the official call before relying
+  consultant.\nVerified: 2026-12-17. Check the official call before relying
   on this record.\nhttps://www.vinnova.se/e/utlysning-for-initiering-av-202
  6-01816/framtidens-innovativa-losningar-inom-2026-01895
 URL:https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtid
@@ -245,9 +245,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:f10b839c-60c5-5bd2-b52b-0bb8baaff815
-DTSTAMP:20261212T123710Z
-LAST-MODIFIED:20261212T123710Z
-SEQUENCE:3
+DTSTAMP:20261217T070343Z
+LAST-MODIFIED:20261217T070343Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova future innovative life science solutions — opens
@@ -259,7 +259,7 @@ DESCRIPTION:Deadline: 2027-02-09T14:00:00+01:00 (confirmed). 14:00 on Swedi
  weden\; check establishment rules for funded parties\nNext: Check the cons
  ortium and each SME against the call. If no annual report has been filed\,
   verify the required certificate from an auditor or authorized accounting
-  consultant.\nVerified: 2026-12-12. Check the official call before relying
+  consultant.\nVerified: 2026-12-17. Check the official call before relying
   on this record.\nhttps://www.vinnova.se/e/utlysning-for-initiering-av-202
  6-01816/framtidens-innovativa-losningar-inom-2026-01895
 URL:https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtid
@@ -269,9 +269,9 @@ DTEND;VALUE=DATE:20261002
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:c6b21a00-a919-50fa-a4d6-fea2d36492d8
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:2
+DTSTAMP:20261217T070343Z
+LAST-MODIFIED:20261217T070343Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EFSD / Lilly Young Investigator Research Award — deadline
@@ -281,7 +281,7 @@ DESCRIPTION:Deadline: 2027-02-15T12:00:00+01:00 (confirmed). 12:00 CET on t
  s and existing EFSD awards.\nWhere: Europe and associated countries under
   EFSD rules\nNext: Check the named applicant's career eligibility and inst
  itutional conditions. This is not a general company grant.\nVerified: 2026
- -12-12. Check the official call before relying on this record.\nhttps://ww
+ -12-17. Check the official call before relying on this record.\nhttps://ww
  w.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-lilly
  -young-investigator-research-award-programme/\nhttps://www.europeandiabete
  sfoundation.org/help-and-resources/general-regulations/
@@ -431,9 +431,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:ff9962eb-d810-5001-a1dd-83da996360f4
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:2
+DTSTAMP:20261217T070343Z
+LAST-MODIFIED:20261217T070343Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Eurostars spring 2027\, call 12 — deadline
@@ -445,7 +445,7 @@ DESCRIPTION:Deadline: 2027-03-04T14:00:00+01:00 (confirmed). 14:00 CET expl
  nWhere: International Eurostars consortium\; national funding rules apply\
  nNext: Check SME cost share\, participant/country caps\, signatures and ea
  ch national annex. Central portal confirms 17 December opening\; do not in
- fer eligibility for any named partner.\nVerified: 2026-12-12. Check the of
+ fer eligibility for any named partner.\nVerified: 2026-12-17. Check the of
  ficial call before relying on this record.\nhttps://www.vinnova.se/en/call
  s-for-proposals/eurostars/eurostars-spring-2027-call-12/\nhttps://www.vinn
  ova.se/eurostars/\nhttps://myeurekaproject.org/competition/31/overview
@@ -480,9 +480,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:eee48393-4694-5cc5-946b-5c63aaa43a89
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:2
+DTSTAMP:20261217T070343Z
+LAST-MODIFIED:20261217T070343Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Eurostars spring 2027\, call 12 — opens
@@ -494,7 +494,7 @@ DESCRIPTION:Deadline: 2027-03-04T14:00:00+01:00 (confirmed). 14:00 CET expl
  nWhere: International Eurostars consortium\; national funding rules apply\
  nNext: Check SME cost share\, participant/country caps\, signatures and ea
  ch national annex. Central portal confirms 17 December opening\; do not in
- fer eligibility for any named partner.\nVerified: 2026-12-12. Check the of
+ fer eligibility for any named partner.\nVerified: 2026-12-17. Check the of
  ficial call before relying on this record.\nhttps://www.vinnova.se/en/call
  s-for-proposals/eurostars/eurostars-spring-2027-call-12/\nhttps://www.vinn
  ova.se/eurostars/\nhttps://myeurekaproject.org/competition/31/overview
@@ -574,9 +574,9 @@ DTEND;VALUE=DATE:20270204
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:1832449f-2045-5162-bd7d-a9017fefacd9
-DTSTAMP:20261212T123710Z
-LAST-MODIFIED:20261212T123710Z
-SEQUENCE:2
+DTSTAMP:20261217T070343Z
+LAST-MODIFIED:20261217T070343Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova efficient development of cyber-physical systems — deadlin
@@ -589,7 +589,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish
   total eligible project costs.\nWhere: Sweden\; funded parties must meet S
  wedish entity/establishment rules\nNext: Confirm a shared industrial probl
  em\, participating companies\, eligible costs and application/CV annexes b
- efore preparing a proposal.\nVerified: 2026-12-12. Check the official call
+ efore preparing a proposal.\nVerified: 2026-12-17. Check the official call
   before relying on this record.\nhttps://www.vinnova.se/e/avancerad-digita
  lisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
@@ -623,9 +623,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:a2557b77-82ff-5a9d-800e-bdc8c6ee4b54
-DTSTAMP:20261212T123710Z
-LAST-MODIFIED:20261212T123710Z
-SEQUENCE:2
+DTSTAMP:20261217T070343Z
+LAST-MODIFIED:20261217T070343Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova efficient development of cyber-physical systems — opens
@@ -637,7 +637,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish
   total eligible project costs.\nWhere: Sweden\; funded parties must meet S
  wedish entity/establishment rules\nNext: Confirm a shared industrial probl
  em\, participating companies\, eligible costs and application/CV annexes b
- efore preparing a proposal.\nVerified: 2026-12-12. Check the official call
+ efore preparing a proposal.\nVerified: 2026-12-17. Check the official call
   before relying on this record.\nhttps://www.vinnova.se/e/avancerad-digita
  lisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
@@ -2632,5 +2632,82 @@ ACTION:DISPLAY
 TRIGGER:-P1D
 DESCRIPTION:Review funding deadline and eligibility
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:1e62bb44-acbc-5b5a-b09c-f5810dc4fb60
+DTSTAMP:20261217T070343Z
+LAST-MODIFIED:20261217T070343Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:TIME UNVERIFIED: Swedish Research Council exploratory grant for gro
+ undbreaking research 2027 — deadline
+DESCRIPTION:Deadline: 2027-04-20 (confirmed). Date published on the upcomin
+ g call page\; cutoff time and timezone not yet specified..\nWho: Upcoming
+  call for transformative research across all subject areas. Investigator\,
+  administering-organization and participation requirements have not yet be
+ en published\; do not infer company or individual eligibility.\nWhere: Swe
+ dish Research Council programme\; eligible host countries and applicant co
+ nditions await full call\nNext: Follow the 17 March opening for applicant
+  and host rules\, submission stages and exact cutoff. Assess fit for a sho
+ rt test of a potentially groundbreaking research idea\; later support is n
+ ot assured.\nVerified: 2026-12-17. Check the official call before relying
+  on this record.\nhttps://www.vr.se/soka-finansiering/utlysningar/2026-11-
+ 11-explorativt-bidrag-inom-banbrytande-forskning-2027.html
+URL:https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-explorativt-
+ bidrag-inom-banbrytande-forskning-2027.html
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:7a7551c4-5d96-55d9-8916-537a6d2947b2
+DTSTAMP:20261217T070343Z
+LAST-MODIFIED:20261217T070343Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Swedish Research Council exploratory grant for groundbreaking resea
+ rch 2027 — opens
+DESCRIPTION:Deadline: 2027-04-20 (confirmed). Date published on the upcomin
+ g call page\; cutoff time and timezone not yet specified..\nWho: Upcoming
+  call for transformative research across all subject areas. Investigator\,
+  administering-organization and participation requirements have not yet be
+ en published\; do not infer company or individual eligibility.\nWhere: Swe
+ dish Research Council programme\; eligible host countries and applicant co
+ nditions await full call\nNext: Follow the 17 March opening for applicant
+  and host rules\, submission stages and exact cutoff. Assess fit for a sho
+ rt test of a potentially groundbreaking research idea\; later support is n
+ ot assured.\nVerified: 2026-12-17. Check the official call before relying
+  on this record.\nhttps://www.vr.se/soka-finansiering/utlysningar/2026-11-
+ 11-explorativt-bidrag-inom-banbrytande-forskning-2027.html
+URL:https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-explorativt-
+ bidrag-inom-banbrytande-forskning-2027.html
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
 END:VEVENT
 END:VCALENDAR

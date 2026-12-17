@@ -1,6 +1,6 @@
 # Funding sources and coverage
 
-**Latest source review: 16 December 2026.** The register carries the verification
+**Latest source review: 17 December 2026.** The register carries the verification
 date for each lead. These are discovery sources, not blanket eligibility claims.
 Use official call pages to add deadlines. Never copy a commercial aggregator's
 date without verifying it with the funder.
@@ -65,6 +65,13 @@ The 11 December review screened these leads; they were not rechecked in this pas
   displayed a closed 2023 competition. No new call was verified in that review.
 
 ## Source-review record
+
+The [17 December review](reviews/2026-12-17.md) records the Eurostars opening,
+Mozilla one-day and EFSD/Lilly 60-day reminders, and a new VR exploratory-research
+watch. Seven existing records receive verified source renewals. The Breakthrough
+Innovative Awards PDF could not be read, so its verification date is unchanged;
+its next review is due 19 December. The Horizon portal gap remains. Draft PR #42
+still awaits approval before these updates reach main.
 
 The [16 December review](reviews/2026-12-16.md) adds GeoCommons and the THCS
 workforce call, including its invited and Swedish stages. Four near-term source
