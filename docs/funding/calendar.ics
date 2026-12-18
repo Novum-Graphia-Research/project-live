@@ -647,9 +647,9 @@ DTEND;VALUE=DATE:20261014
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:10e55fe4-1f4e-5a5c-8955-335552e797ff
-DTSTAMP:20261212T123710Z
-LAST-MODIFIED:20261212T123710Z
-SEQUENCE:2
+DTSTAMP:20261218T070140Z
+LAST-MODIFIED:20261218T070140Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Breakthrough T1D FY27 Innovative Awards — full proposal — deadl
@@ -662,7 +662,7 @@ DESCRIPTION:Deadline: 2027-01-27T17:00:00-05:00 (confirmed). 17:00 Eastern
  eration alone are excluded.\nWhere: US and foreign non-profit/public organ
  izations\nNext: Submit the full proposal directly in RMS360. The RFA lists
   no separate LOI. Check host eligibility\, templates and extra documentati
- on for human-subject research.\nVerified: 2026-12-12. Check the official c
+ on for human-subject research.\nVerified: 2026-12-18. Check the official c
  all before relying on this record.\nhttps://www.breakthrought1d.org/wp-con
  tent/uploads/2026/12/FY27InnovativeRFA.pdf
 URL:https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27Innovati
@@ -1733,9 +1733,9 @@ DTEND;VALUE=DATE:20270604
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:056eabc4-832e-5374-909f-c88ce84526a3
-DTSTAMP:20261213T070303Z
-LAST-MODIFIED:20261213T070303Z
-SEQUENCE:2
+DTSTAMP:20261218T070009Z
+LAST-MODIFIED:20261218T070009Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:TIME UNVERIFIED: Swedish Research Council clinical treatment studie
@@ -1748,7 +1748,7 @@ DESCRIPTION:Deadline: 2027-02-09 (confirmed). Date confirmed by upcoming ca
  7 administering-organization rules await full call\nNext: Prepare institut
  ional and regional support for direct full submission\; recheck full 2027
   eligibility and cutoff clock when the call opens on 5 January.\nVerified:
-  2026-12-13. Check the official call before relying on this record.\nhttps
+  2026-12-18. Check the official call before relying on this record.\nhttps
  ://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-
  studie-inom-behandlingsforskning.html\nhttps://www.vr.se/aktuellt/nyheter/
  nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlings
@@ -1786,9 +1786,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:5c618d38-6a01-5d49-a6d2-7e78e60a9fcf
-DTSTAMP:20261213T070303Z
-LAST-MODIFIED:20261213T070303Z
-SEQUENCE:2
+DTSTAMP:20261218T070009Z
+LAST-MODIFIED:20261218T070009Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Swedish Research Council clinical treatment studies 2027 — opens
@@ -1800,7 +1800,7 @@ DESCRIPTION:Deadline: 2027-02-09 (confirmed). Date confirmed by upcoming ca
  7 administering-organization rules await full call\nNext: Prepare institut
  ional and regional support for direct full submission\; recheck full 2027
   eligibility and cutoff clock when the call opens on 5 January.\nVerified:
-  2026-12-13. Check the official call before relying on this record.\nhttps
+  2026-12-18. Check the official call before relying on this record.\nhttps
  ://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-
  studie-inom-behandlingsforskning.html\nhttps://www.vr.se/aktuellt/nyheter/
  nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlings
@@ -1813,9 +1813,9 @@ DTEND;VALUE=DATE:20270106
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:576b7cd7-3581-5212-ab24-e9a7acd67cd4
-DTSTAMP:20261215T070114Z
-LAST-MODIFIED:20261215T070114Z
-SEQUENCE:2
+DTSTAMP:20261218T070009Z
+LAST-MODIFIED:20261218T070009Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health IICS4all 2027 — international pre-proposal — deadlin
@@ -1826,15 +1826,15 @@ DESCRIPTION:Deadline: 2027-01-14T12:00:00+01:00 (confirmed). 12:00 CET expl
  erventions\, non-CE-marked devices and observational-only studies are excl
  uded. Check every funder's national rules.\nWhere: At least three particip
  ating countries\; consortium and funder-specific rules apply\nNext: Confir
- m trial scope\, eligible countries and investigator/host conditions. Swedi
- sh applicants also need Prisma by 21 January. Breakthrough T1D applicants
-  must confirm eligibility before submission.\nVerified: 2026-12-15. Check
-  the official call before relying on this record.\nhttps://era4health.eu/c
- alls/iics4all2027.php\nhttps://era4health.eu/calls/docs/ERA4Health_CallTex
- t_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-ap
- plicants.pdf\nhttps://www.vr.se/soka-finansiering/utlysningar/2026-10-19-p
- rojektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health
- .html
+ m trial scope and every national rule. Swedish applicants must notify the
+  VR national contact before consortium submission and also submit Prisma b
+ y 21 January. Breakthrough T1D applicants must confirm eligibility before
+  submission.\nVerified: 2026-12-18. Check the official call before relying
+  on this record.\nhttps://era4health.eu/calls/iics4all2027.php\nhttps://er
+ a4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf\nhttps://era4health.eu
+ /calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf\nhttps://www.vr.se/s
+ oka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-
+ samarbeten-inom-halsoforskning-era4health.html
 URL:https://era4health.eu/calls/iics4all2027.php
 DTSTART:20270114T110000Z
 BEGIN:VALARM
@@ -1865,9 +1865,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:3284d53d-62cb-561b-b512-c8a7b044db0c
-DTSTAMP:20261215T070114Z
-LAST-MODIFIED:20261215T070114Z
-SEQUENCE:2
+DTSTAMP:20261218T070009Z
+LAST-MODIFIED:20261218T070009Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health IICS4all 2027 — international pre-proposal — opens
@@ -1877,24 +1877,24 @@ DESCRIPTION:Deadline: 2027-01-14T12:00:00+01:00 (confirmed). 12:00 CET expl
  erventions\, non-CE-marked devices and observational-only studies are excl
  uded. Check every funder's national rules.\nWhere: At least three particip
  ating countries\; consortium and funder-specific rules apply\nNext: Confir
- m trial scope\, eligible countries and investigator/host conditions. Swedi
- sh applicants also need Prisma by 21 January. Breakthrough T1D applicants
-  must confirm eligibility before submission.\nVerified: 2026-12-15. Check
-  the official call before relying on this record.\nhttps://era4health.eu/c
- alls/iics4all2027.php\nhttps://era4health.eu/calls/docs/ERA4Health_CallTex
- t_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-ap
- plicants.pdf\nhttps://www.vr.se/soka-finansiering/utlysningar/2026-10-19-p
- rojektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health
- .html
+ m trial scope and every national rule. Swedish applicants must notify the
+  VR national contact before consortium submission and also submit Prisma b
+ y 21 January. Breakthrough T1D applicants must confirm eligibility before
+  submission.\nVerified: 2026-12-18. Check the official call before relying
+  on this record.\nhttps://era4health.eu/calls/iics4all2027.php\nhttps://er
+ a4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf\nhttps://era4health.eu
+ /calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf\nhttps://www.vr.se/s
+ oka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-
+ samarbeten-inom-halsoforskning-era4health.html
 URL:https://era4health.eu/calls/iics4all2027.php
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:c1153813-35f4-5e92-8fe9-1bf7b45413c4
-DTSTAMP:20261213T070303Z
-LAST-MODIFIED:20261213T070303Z
-SEQUENCE:1
+DTSTAMP:20261218T070009Z
+LAST-MODIFIED:20261218T070009Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health IICS4all 2027 — Swedish parallel pre-proposal — dead
@@ -1903,15 +1903,17 @@ DESCRIPTION:Deadline: 2027-01-21T14:00:00+01:00 (confirmed). 14:00 Swedish
   page\, interpreted as Europe/Stockholm CET..\nWho: Researcher holding a d
  octorate at a VR-approved host\, employment at least 20% during the award.
   Company researchers cannot receive VR funding.\nWhere: Sweden\, with mand
- atory international consortium\nNext: International pre-proposal must alre
- ady be submitted by 14 January. Submit matching Swedish application and ve
- rify single-consortium and grant-overlap restrictions.\nVerified: 2026-12-
- 13. Check the official call before relying on this record.\nhttps://era4he
- alth.eu/calls/iics4all2027.php\nhttps://era4health.eu/calls/docs/ERA4Healt
- h_CallText_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_JTC9_guid
- elines-applicants.pdf\nhttps://www.vr.se/soka-finansiering/utlysningar/202
- 6-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-e
- ra4health.html
+ atory international consortium\nNext: Notify the VR national contact befor
+ e international submission by 14 January. Submit matching Prisma applicati
+ on by 21 January. Check responsible-internationalisation attestation and h
+ ost guidance\, single-consortium and grant-overlap restrictions.\nVerified
+ : 2026-12-18. Check the official call before relying on this record.\nhttp
+ s://era4health.eu/calls/iics4all2027.php\nhttps://era4health.eu/calls/docs
+ /ERA4Health_CallText_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health
+ _JTC9_guidelines-applicants.pdf\nhttps://www.vr.se/soka-finansiering/utlys
+ ningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsof
+ orskning-era4health.html\nhttps://www.vr.se/soka-finansiering/krav-och-vil
+ lkor/internationellt-samarbete.html
 URL:https://era4health.eu/calls/iics4all2027.php
 DTSTART:20270121T130000Z
 BEGIN:VALARM
@@ -1942,9 +1944,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:a49e7d62-c766-5fa7-9528-7a72e9f1c4b2
-DTSTAMP:20261213T070303Z
-LAST-MODIFIED:20261213T070303Z
-SEQUENCE:1
+DTSTAMP:20261218T070009Z
+LAST-MODIFIED:20261218T070009Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health IICS4all 2027 — Swedish parallel pre-proposal — open
@@ -1953,15 +1955,17 @@ DESCRIPTION:Deadline: 2027-01-21T14:00:00+01:00 (confirmed). 14:00 Swedish
   page\, interpreted as Europe/Stockholm CET..\nWho: Researcher holding a d
  octorate at a VR-approved host\, employment at least 20% during the award.
   Company researchers cannot receive VR funding.\nWhere: Sweden\, with mand
- atory international consortium\nNext: International pre-proposal must alre
- ady be submitted by 14 January. Submit matching Swedish application and ve
- rify single-consortium and grant-overlap restrictions.\nVerified: 2026-12-
- 13. Check the official call before relying on this record.\nhttps://era4he
- alth.eu/calls/iics4all2027.php\nhttps://era4health.eu/calls/docs/ERA4Healt
- h_CallText_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_JTC9_guid
- elines-applicants.pdf\nhttps://www.vr.se/soka-finansiering/utlysningar/202
- 6-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-e
- ra4health.html
+ atory international consortium\nNext: Notify the VR national contact befor
+ e international submission by 14 January. Submit matching Prisma applicati
+ on by 21 January. Check responsible-internationalisation attestation and h
+ ost guidance\, single-consortium and grant-overlap restrictions.\nVerified
+ : 2026-12-18. Check the official call before relying on this record.\nhttp
+ s://era4health.eu/calls/iics4all2027.php\nhttps://era4health.eu/calls/docs
+ /ERA4Health_CallText_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health
+ _JTC9_guidelines-applicants.pdf\nhttps://www.vr.se/soka-finansiering/utlys
+ ningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsof
+ orskning-era4health.html\nhttps://www.vr.se/soka-finansiering/krav-och-vil
+ lkor/internationellt-samarbete.html
 URL:https://era4health.eu/calls/iics4all2027.php
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
@@ -2018,9 +2022,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:61a6408d-1082-5420-9818-a95ca1675e8f
-DTSTAMP:20261213T070303Z
-LAST-MODIFIED:20261213T070303Z
-SEQUENCE:1
+DTSTAMP:20261218T070009Z
+LAST-MODIFIED:20261218T070009Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health IICS4all 2027 — invited Swedish parallel full proposal
@@ -2028,14 +2032,16 @@ SUMMARY:ERA4Health IICS4all 2027 — invited Swedish parallel full proposal
 DESCRIPTION:Deadline: 2027-06-21T14:00:00+02:00 (confirmed). 14:00 Swedish
   page\, interpreted as Europe/Stockholm CEST..\nWho: Same Swedish eligibil
  ity as the pre-proposal. Invited consortia only.\nWhere: Sweden\, with man
- datory international consortium\nNext: Match international full proposal d
- ue 14 June. Arrange host signature within seven calendar days.\nVerified:
-  2026-12-13. Check the official call before relying on this record.\nhttps
- ://era4health.eu/calls/iics4all2027.php\nhttps://era4health.eu/calls/docs/
- ERA4Health_CallText_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_
- JTC9_guidelines-applicants.pdf\nhttps://www.vr.se/soka-finansiering/utlysn
- ingar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsofo
- rskning-era4health.html
+ datory international consortium\nNext: Invited consortia only: match inter
+ national full proposal due 14 June. Check the responsible-internationalisa
+ tion attestation and host guidance. Arrange host signature within seven ca
+ lendar days.\nVerified: 2026-12-18. Check the official call before relying
+  on this record.\nhttps://era4health.eu/calls/iics4all2027.php\nhttps://er
+ a4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf\nhttps://era4health.eu
+ /calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf\nhttps://www.vr.se/s
+ oka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-
+ samarbeten-inom-halsoforskning-era4health.html\nhttps://www.vr.se/soka-fin
+ ansiering/krav-och-villkor/internationellt-samarbete.html
 URL:https://era4health.eu/calls/iics4all2027.php
 DTSTART:20270621T120000Z
 BEGIN:VALARM

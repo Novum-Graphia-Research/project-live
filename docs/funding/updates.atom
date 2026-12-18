@@ -2,12 +2,95 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
   <title>Project LIVE funding updates</title>
-  <updated>2026-12-17T07:03:43Z</updated>
+  <updated>2026-12-18T07:01:40Z</updated>
   <link href="https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom" rel="self" />
   <link href="https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding" />
   <author>
     <name>Project LIVE contributors</name>
   </author>
+  <entry>
+    <id>urn:uuid:6ac1bba2-d4d9-5218-b871-4478b543b5ae</id>
+    <title>Breakthrough T1D FY27 Innovative Awards — full proposal</title>
+    <updated>2026-12-18T07:01:40Z</updated>
+    <link href="https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27InnovativeRFA.pdf" />
+    <content type="text">Full RFA recovered through the official directory link and read on 18 December. Previous retrieval gap resolved; direct full proposal, eligibility and 27 January 17:00 Eastern cutoff unchanged.
+
+Deadline: 2027-01-27T17:00:00-05:00 (confirmed). 17:00 Eastern explicitly stated in RFA; January EST = 23:00 CET.
+Who: Qualified doctoral/equivalent investigators with faculty/equivalent positions. Focused, testable high-risk T1D research; preliminary data not required. Not a direct for-profit company award. Merely incremental studies and resource generation alone are excluded.
+Where: US and foreign non-profit/public organizations
+Next: Submit the full proposal directly in RMS360. The RFA lists no separate LOI. Check host eligibility, templates and extra documentation for human-subject research.
+Verified: 2026-12-18. Check the official call before relying on this record.
+https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27InnovativeRFA.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:3f22457b-dd6f-5820-82aa-e5630b210052</id>
+    <title>Swedish Research Council clinical treatment studies 2027</title>
+    <updated>2026-12-18T07:00:09Z</updated>
+    <link href="https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-studie-inom-behandlingsforskning.html" />
+    <content type="text">Official announcement and both procedure notices re-read on 18 December; dates unchanged. Full eligibility and cutoff clock remain unpublished.
+
+Deadline: 2027-02-09 (confirmed). Date confirmed by upcoming call. Closing time and timezone not yet published..
+Who: Swedish clinical-research route. The 2027 procedure requires a full application directly and support letters from every participating region. Final investigator, host and study requirements await the actual call.
+Where: Sweden; exact 2027 administering-organization rules await full call
+Next: Prepare institutional and regional support for direct full submission; recheck full 2027 eligibility and cutoff clock when the call opens on 5 January.
+Verified: 2026-12-18. Check the official call before relying on this record.
+https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-studie-inom-behandlingsforskning.html
+https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlingsforskning.html
+https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-utlysningsaret-2027---nyheter-och-datum.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:105d37a0-7a45-5870-8c08-1fe424e2f09c</id>
+    <title>ERA4Health IICS4all 2027 — international pre-proposal</title>
+    <updated>2026-12-18T07:00:09Z</updated>
+    <link href="https://era4health.eu/calls/iics4all2027.php" />
+    <content type="text">Swedish prerequisite clarified from the national annex: contact VR before the consortium submission; dates unchanged.
+
+Deadline: 2027-01-14T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated..
+Who: Multinational investigator-initiated phase III randomised comparative-effectiveness or off-patent repurposing studies. New interventions, non-CE-marked devices and observational-only studies are excluded. Check every funder's national rules.
+Where: At least three participating countries; consortium and funder-specific rules apply
+Next: Confirm trial scope and every national rule. Swedish applicants must notify the VR national contact before consortium submission and also submit Prisma by 21 January. Breakthrough T1D applicants must confirm eligibility before submission.
+Verified: 2026-12-18. Check the official call before relying on this record.
+https://era4health.eu/calls/iics4all2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
+https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:0d9d0804-7492-5dc9-998c-a61de1aae09f</id>
+    <title>ERA4Health IICS4all 2027 — Swedish parallel pre-proposal</title>
+    <updated>2026-12-18T07:00:09Z</updated>
+    <link href="https://era4health.eu/calls/iics4all2027.php" />
+    <content type="text">VR page updated 17 December adds responsible-internationalisation attestation. Previously omitted advance contact requirement now recorded from the national annex; dates unchanged.
+
+Deadline: 2027-01-21T14:00:00+01:00 (confirmed). 14:00 Swedish page, interpreted as Europe/Stockholm CET..
+Who: Researcher holding a doctorate at a VR-approved host, employment at least 20% during the award. Company researchers cannot receive VR funding.
+Where: Sweden, with mandatory international consortium
+Next: Notify the VR national contact before international submission by 14 January. Submit matching Prisma application by 21 January. Check responsible-internationalisation attestation and host guidance, single-consortium and grant-overlap restrictions.
+Verified: 2026-12-18. Check the official call before relying on this record.
+https://era4health.eu/calls/iics4all2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
+https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html
+https://www.vr.se/soka-finansiering/krav-och-villkor/internationellt-samarbete.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:3f54a3ba-3d33-501c-9e3d-6dde4b8a345d</id>
+    <title>ERA4Health IICS4all 2027 — invited Swedish parallel full proposal</title>
+    <updated>2026-12-18T07:00:09Z</updated>
+    <link href="https://era4health.eu/calls/iics4all2027.php" />
+    <content type="text">VR responsible-internationalisation attestation added to the Swedish full-stage checks; dates unchanged.
+
+Deadline: 2027-06-21T14:00:00+02:00 (confirmed). 14:00 Swedish page, interpreted as Europe/Stockholm CEST..
+Who: Same Swedish eligibility as the pre-proposal. Invited consortia only.
+Where: Sweden, with mandatory international consortium
+Next: Invited consortia only: match international full proposal due 14 June. Check the responsible-internationalisation attestation and host guidance. Arrange host signature within seven calendar days.
+Verified: 2026-12-18. Check the official call before relying on this record.
+https://era4health.eu/calls/iics4all2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
+https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html
+https://www.vr.se/soka-finansiering/krav-och-villkor/internationellt-samarbete.html</content>
+  </entry>
   <entry>
     <id>urn:uuid:31bccf5e-6a27-564c-b65d-800a9d9fe01b</id>
     <title>NLnet Restack / CodeSupply January 2027 call</title>
@@ -257,23 +340,6 @@ https://www.thcspartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants
 https://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs</content>
   </entry>
   <entry>
-    <id>urn:uuid:3aab0ee3-cabf-5069-8880-85245e25e13b</id>
-    <title>ERA4Health IICS4all 2027 — international pre-proposal</title>
-    <updated>2026-12-15T07:01:14Z</updated>
-    <link href="https://era4health.eu/calls/iics4all2027.php" />
-    <content type="text">30-day calendar reminder. Re-read landing page, call text, applicant guidelines and Swedish call. Deadline and recorded gates unchanged; individual national eligibility still needs checking.
-
-Deadline: 2027-01-14T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated..
-Who: Multinational investigator-initiated phase III randomised comparative-effectiveness or off-patent repurposing studies. New interventions, non-CE-marked devices and observational-only studies are excluded. Check every funder's national rules.
-Where: At least three participating countries; consortium and funder-specific rules apply
-Next: Confirm trial scope, eligible countries and investigator/host conditions. Swedish applicants also need Prisma by 21 January. Breakthrough T1D applicants must confirm eligibility before submission.
-Verified: 2026-12-15. Check the official call before relying on this record.
-https://era4health.eu/calls/iics4all2027.php
-https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
-https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
-https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html</content>
-  </entry>
-  <entry>
     <id>urn:uuid:07fa0a30-a292-50e1-858f-a6841dc52e31</id>
     <title>Vinnova international application planning 2027</title>
     <updated>2026-12-15T07:01:14Z</updated>
@@ -348,39 +414,6 @@ https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf
 https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf</content>
   </entry>
   <entry>
-    <id>urn:uuid:31e58c01-eb70-527b-840f-f256d640b9b0</id>
-    <title>Swedish Research Council clinical treatment studies 2027</title>
-    <updated>2026-12-13T07:03:03Z</updated>
-    <link href="https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-studie-inom-behandlingsforskning.html" />
-    <content type="text">Previously unknown dates resolved from the official upcoming call: 5 January–9 February 2027. Clock and full conditions remain unverified.
-
-Deadline: 2027-02-09 (confirmed). Date confirmed by upcoming call. Closing time and timezone not yet published..
-Who: Swedish clinical-research route. The 2027 procedure requires a full application directly and support letters from every participating region. Final investigator, host and study requirements await the actual call.
-Where: Sweden; exact 2027 administering-organization rules await full call
-Next: Prepare institutional and regional support for direct full submission; recheck full 2027 eligibility and cutoff clock when the call opens on 5 January.
-Verified: 2026-12-13. Check the official call before relying on this record.
-https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-studie-inom-behandlingsforskning.html
-https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlingsforskning.html
-https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-utlysningsaret-2027---nyheter-och-datum.html</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:54739363-060b-531d-bf12-99dc4eb7a11a</id>
-    <title>ERA4Health IICS4all 2027 — Swedish parallel pre-proposal</title>
-    <updated>2026-12-13T07:03:03Z</updated>
-    <link href="https://era4health.eu/calls/iics4all2027.php" />
-    <content type="text">Newly recorded from official sources on 13 December; the call was announced earlier.
-
-Deadline: 2027-01-21T14:00:00+01:00 (confirmed). 14:00 Swedish page, interpreted as Europe/Stockholm CET..
-Who: Researcher holding a doctorate at a VR-approved host, employment at least 20% during the award. Company researchers cannot receive VR funding.
-Where: Sweden, with mandatory international consortium
-Next: International pre-proposal must already be submitted by 14 January. Submit matching Swedish application and verify single-consortium and grant-overlap restrictions.
-Verified: 2026-12-13. Check the official call before relying on this record.
-https://era4health.eu/calls/iics4all2027.php
-https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
-https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
-https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html</content>
-  </entry>
-  <entry>
     <id>urn:uuid:881960b8-02d6-5bc0-b8da-67be196a6533</id>
     <title>ERA4Health IICS4all 2027 — invited international full proposal</title>
     <updated>2026-12-13T07:03:03Z</updated>
@@ -391,23 +424,6 @@ Deadline: 2027-06-14T12:00:00+02:00 (confirmed). 12:00 CEST explicitly stated..
 Who: Multinational investigator-initiated phase III randomised comparative-effectiveness or off-patent repurposing studies. New interventions, non-CE-marked devices and observational-only studies are excluded. Check every funder's national rules. Invitation after pre-proposal required.
 Where: At least three participating countries; consortium and funder-specific rules apply
 Next: Advance only after invitation. Match the Swedish full proposal due 21 June.
-Verified: 2026-12-13. Check the official call before relying on this record.
-https://era4health.eu/calls/iics4all2027.php
-https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
-https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
-https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:84623d9a-0edf-5ada-bf8a-ec572943a5df</id>
-    <title>ERA4Health IICS4all 2027 — invited Swedish parallel full proposal</title>
-    <updated>2026-12-13T07:03:03Z</updated>
-    <link href="https://era4health.eu/calls/iics4all2027.php" />
-    <content type="text">Newly recorded from official sources on 13 December; the call was announced earlier.
-
-Deadline: 2027-06-21T14:00:00+02:00 (confirmed). 14:00 Swedish page, interpreted as Europe/Stockholm CEST..
-Who: Same Swedish eligibility as the pre-proposal. Invited consortia only.
-Where: Sweden, with mandatory international consortium
-Next: Match international full proposal due 14 June. Arrange host signature within seven calendar days.
 Verified: 2026-12-13. Check the official call before relying on this record.
 https://era4health.eu/calls/iics4all2027.php
 https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
@@ -516,20 +532,6 @@ Verified: 2026-12-12. Check the official call before relying on this record.
 https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en
 https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf
 https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:d54c7351-06ea-50d1-969a-06eb4dbea2df</id>
-    <title>Breakthrough T1D FY27 Innovative Awards — full proposal</title>
-    <updated>2026-12-12T12:37:10Z</updated>
-    <link href="https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27InnovativeRFA.pdf" />
-    <content type="text">Restored direct full submission and exclusions for incremental and resource-only work.
-
-Deadline: 2027-01-27T17:00:00-05:00 (confirmed). 17:00 Eastern explicitly stated in RFA; January EST = 23:00 CET.
-Who: Qualified doctoral/equivalent investigators with faculty/equivalent positions. Focused, testable high-risk T1D research; preliminary data not required. Not a direct for-profit company award. Merely incremental studies and resource generation alone are excluded.
-Where: US and foreign non-profit/public organizations
-Next: Submit the full proposal directly in RMS360. The RFA lists no separate LOI. Check host eligibility, templates and extra documentation for human-subject research.
-Verified: 2026-12-12. Check the official call before relying on this record.
-https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27InnovativeRFA.pdf</content>
   </entry>
   <entry>
     <id>urn:uuid:0bc31659-f6be-5168-92c0-c1ca22b9ed13</id>
