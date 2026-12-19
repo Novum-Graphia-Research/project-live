@@ -1,6 +1,6 @@
 # Funding sources and coverage
 
-**Latest source review: 18 December 2026.** The register carries the verification
+**Latest source review: 19 December 2026.** The register carries the verification
 date for each lead. These are discovery sources, not blanket eligibility claims.
 Use official call pages to add deadlines. Never copy a commercial aggregator's
 date without verifying it with the funder.
@@ -65,6 +65,11 @@ The 11 December review screened these leads; they were not rechecked in this pas
   displayed a closed 2023 competition. No new call was verified in that review.
 
 ## Source-review record
+
+The [19 December review](reviews/2026-12-19.md) records the passed Mozilla LOI
+cutoff and Horizon NCD's preliminary 60-day reminder. Mozilla's two stages and
+NanoDiagNCD receive source renewals. Horizon's portal remains unreadable, so its
+verification date is retained. Draft PR #42 still awaits approval for main.
 
 The [18 December review](reviews/2026-12-18.md) updates Swedish IICS4all
 prerequisites and renews the clinical-study watch. Five records were verified;

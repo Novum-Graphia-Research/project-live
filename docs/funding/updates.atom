@@ -2,12 +2,75 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
   <title>Project LIVE funding updates</title>
-  <updated>2026-12-18T07:01:40Z</updated>
+  <updated>2026-12-19T07:00:05Z</updated>
   <link href="https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom" rel="self" />
   <link href="https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding" />
   <author>
     <name>Project LIVE contributors</name>
   </author>
+  <entry>
+    <id>urn:uuid:8f31f9d6-0990-5150-9e5e-140ebfef0f9d</id>
+    <title>Horizon Health NCD interventions — stage 1</title>
+    <updated>2026-12-19T07:00:05Z</updated>
+    <link href="https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf" />
+    <content type="text">60-day preliminary planning reminder on 19 December. HaDEA and work programme re-read; live topic portal still unreadable. Previous verification date retained because the submission-date conflict remains unresolved.
+
+Deadline: 2027-02-17T17:00:00+01:00 (preliminary). Work-programme planning reminder at 17:00 Brussels local time; prior indexed portal dates conflict and the live portal remains unreadable. Not a resolved submission cutoff..
+Who: HORIZON-HLTH-2027-02-DISEASE-01-two-stage: completed clinical proof of concept, trial protocol and preliminary ethics/regulatory consultations required; general consortium rules also apply.
+Where: EU / eligible associated and topic-exception countries
+Next: Plan against the earlier work-programme date, but resolve the discrepancy with the live portal or national contact point before relying on it. See horizon-health-ncd-2027-date-conflict.
+Verified: 2026-12-12. Check the official call before relying on this record.
+https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf
+https://hadea.ec.europa.eu/calls-proposals/innovative-healthcare-interventions-non-communicable-diseases_en</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:d8cdab00-7998-5fa3-93bb-ce8f5e98e4f0</id>
+    <title>Mozilla Fellowship 2027: mandatory Letter of Intent</title>
+    <updated>2026-12-19T07:00:05Z</updated>
+    <link href="https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/" />
+    <content type="text">Call, FAQ and RFP re-read on 19 December. The 18 December 08:59 CET LOI cutoff has passed; no extension announced. Historical deadline retained.
+
+Deadline: 2026-12-18T08:59:00+01:00 (confirmed). Funder states 17 December 2026 23:59 Pacific (UTC-8); converted to 18 December 08:59 Europe/Stockholm (CET)..
+Who: Individuals only. Independent track can connect to a for-profit entity, but outputs must serve public benefit, be openly available and usable without buying its product. A working tool or prototype is expected by the end of the fellowship; philosophy-only work is not the technical track.
+Where: International; legal receipt of US grant funds required
+Next: LOI cutoff has passed. The FAQ rejects late submissions and extensions. Submitted applicants should retain confirmation and await the selection process; the March full stage is invitation-only.
+Verified: 2026-12-19. Check the official call before relying on this record.
+https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/
+https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/
+https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:67a94af5-2ba6-54c5-b2a7-02600c0d2db7</id>
+    <title>Mozilla Fellowship 2027: full application, invitation only</title>
+    <updated>2026-12-19T07:00:05Z</updated>
+    <link href="https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/" />
+    <content type="text">Sources re-read after the mandatory LOI cutoff passed; invitation-only dependency clarified. Full-stage deadline unchanged.
+
+Deadline: 2027-03-13T08:59:00+01:00 (confirmed). 12 March 2027 at 23:59 Pacific (UTC-8), equivalent to 13 March at 08:59 CET in Stockholm..
+Who: Only shortlisted LOI applicants invited on 16 February 2027 may submit. This deadline does not reopen the initial application stage.
+Where: International; invited applicants only
+Next: Only applicants who submitted the mandatory December LOI and receive an invitation may proceed. Check for an invitation on 16 February; this full-stage deadline is not a new entry route.
+Verified: 2026-12-19. Check the official call before relying on this record.
+https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/
+https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/
+https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:0ab13469-8e9c-5d33-ac92-9f23ea6a51fd</id>
+    <title>ERA4Health NanoDiagNCD — pre-proposal</title>
+    <updated>2026-12-19T07:00:05Z</updated>
+    <link href="https://era4health.eu/calls/NanoDiagNCD2027.php" />
+    <content type="text">Landing page, call text and applicant guidelines re-read on 19 December before the source review became due. Recorded dates and scope unchanged; each national annex still requires applicant-specific checking.
+
+Deadline: 2027-01-19T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated..
+Who: Nanotechnology must be central to NCD diagnostics or theranostics. At least three funded partners in three participating countries, including two EU or associated countries. National rules determine eligible entities.
+Where: Participating countries; Sweden is absent from the funder list
+Next: For nano-enabled sensing researchers. Check Annex I for every partner and any national submission gates. Sweden has no listed funder; self-funded participation requires the collaborator rules.
+Verified: 2026-12-19. Check the official call before relying on this record.
+https://era4health.eu/calls/NanoDiagNCD2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf</content>
+  </entry>
   <entry>
     <id>urn:uuid:6ac1bba2-d4d9-5218-b871-4478b543b5ae</id>
     <title>Breakthrough T1D FY27 Innovative Awards — full proposal</title>
@@ -212,22 +275,6 @@ Verified: 2026-12-17. Check the official call before relying on this record.
 https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-explorativt-bidrag-inom-banbrytande-forskning-2027.html</content>
   </entry>
   <entry>
-    <id>urn:uuid:ab6fe6fc-56e3-5186-a7a5-0fb47ffdb493</id>
-    <title>Mozilla Fellowship 2027: mandatory Letter of Intent</title>
-    <updated>2026-12-16T07:05:49Z</updated>
-    <link href="https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/" />
-    <content type="text">Official sources re-read on 16 December before the source review became due. Recorded deadline and eligibility unchanged; see the dated review for scope and limits.
-
-Deadline: 2026-12-18T08:59:00+01:00 (confirmed). Funder states 17 December 2026 23:59 Pacific (UTC-8); converted to 18 December 08:59 Europe/Stockholm (CET)..
-Who: Individuals only. Independent track can connect to a for-profit entity, but outputs must serve public benefit, be openly available and usable without buying its product. A working tool or prototype is expected by the end of the fellowship; philosophy-only work is not the technical track.
-Where: International; legal receipt of US grant funds required
-Next: Assess independent-track fit and public benefit; read full eligibility and participation requirements. This LOI is the main selection gate. AI may support thinking, clarity and translation, but must not generate full answers or replace personal input.
-Verified: 2026-12-16. Check the official call before relying on this record.
-https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/
-https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/
-https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf</content>
-  </entry>
-  <entry>
     <id>urn:uuid:42570f01-acee-56e6-af02-222298af7682</id>
     <title>Vinnova: cybersecurity, AI and resilience</title>
     <updated>2026-12-16T07:05:49Z</updated>
@@ -382,22 +429,6 @@ Verified: 2026-12-14. Check the official call before relying on this record.
 https://forte.se/sok-finansiering/utlysningar/vard-och-omsorg-for-personer-med-demenssjukdom-2027</content>
   </entry>
   <entry>
-    <id>urn:uuid:34197dff-0f9d-5303-958f-f4a934b2706b</id>
-    <title>ERA4Health NanoDiagNCD — pre-proposal</title>
-    <updated>2026-12-14T07:04:00Z</updated>
-    <link href="https://era4health.eu/calls/NanoDiagNCD2027.php" />
-    <content type="text">Added following official-source review on 14 December. This call opened earlier.
-
-Deadline: 2027-01-19T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated..
-Who: Nanotechnology must be central to NCD diagnostics or theranostics. At least three funded partners in three participating countries, including two EU or associated countries. National rules determine eligible entities.
-Where: Participating countries; Sweden is absent from the funder list
-Next: For nano-enabled sensing researchers. Check Annex I for every partner and any national submission gates. Sweden has no listed funder; self-funded participation requires the collaborator rules.
-Verified: 2026-12-14. Check the official call before relying on this record.
-https://era4health.eu/calls/NanoDiagNCD2027.php
-https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf
-https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf</content>
-  </entry>
-  <entry>
     <id>urn:uuid:974a2afb-5fb8-549f-b4f3-19617d4394e6</id>
     <title>ERA4Health NanoDiagNCD — invited full proposal</title>
     <updated>2026-12-14T07:04:00Z</updated>
@@ -548,22 +579,6 @@ Verified: 2026-12-12. Check the official call before relying on this record.
 https://professional.diabetes.org/research-grants/current-funding-opportunities-ada-scholars</content>
   </entry>
   <entry>
-    <id>urn:uuid:6c29a803-4e50-58e1-9dd1-2a6f62008064</id>
-    <title>Mozilla Fellowship 2027: full application, invitation only</title>
-    <updated>2026-12-12T12:37:10Z</updated>
-    <link href="https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/" />
-    <content type="text">Confirmed the exact invitation-only cutoff against the call and RFP. Pacific daylight saving begins two days after the deadline.
-
-Deadline: 2027-03-13T08:59:00+01:00 (confirmed). 12 March 2027 at 23:59 Pacific (UTC-8), equivalent to 13 March at 08:59 CET in Stockholm..
-Who: Only shortlisted LOI applicants invited on 16 February 2027 may submit. This deadline does not reopen the initial application stage.
-Where: International; invited applicants only
-Next: Submit the mandatory December LOI first. Check for an invitation on 16 February before preparing the full submission.
-Verified: 2026-12-12. Check the official call before relying on this record.
-https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/
-https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/
-https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf</content>
-  </entry>
-  <entry>
     <id>urn:uuid:d9dfaffb-5842-55f1-bf48-48402c9ba524</id>
     <title>Horizon Health NCD interventions: unresolved stage dates</title>
     <updated>2026-12-12T12:37:10Z</updated>
@@ -609,21 +624,6 @@ Next: NCD stage reminders are preliminary because PR #40 recorded conflicting in
 Verified: 2026-12-12. Check the official call before relying on this record.
 https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-1-health_en
 https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:1285023b-c490-5e88-9bc0-fd7f52f72a22</id>
-    <title>Horizon Health NCD interventions — stage 1</title>
-    <updated>2026-12-12T07:03:05Z</updated>
-    <link href="https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf" />
-    <content type="text">Corrected confirmed status to preliminary after reconciling PR #40's unresolved date conflict. HaDEA was re-read; the failed portal check is not marked verified.
-
-Deadline: 2027-02-17T17:00:00+01:00 (preliminary). Work-programme planning reminder at 17:00 Brussels local time; prior indexed portal dates conflict and the live portal remains unreadable. Not a resolved submission cutoff..
-Who: HORIZON-HLTH-2027-02-DISEASE-01-two-stage: completed clinical proof of concept, trial protocol and preliminary ethics/regulatory consultations required; general consortium rules also apply.
-Where: EU / eligible associated and topic-exception countries
-Next: Plan against the earlier work-programme date, but resolve the discrepancy with the live portal or national contact point before relying on it. See horizon-health-ncd-2027-date-conflict.
-Verified: 2026-12-12. Check the official call before relying on this record.
-https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf
-https://hadea.ec.europa.eu/calls-proposals/innovative-healthcare-interventions-non-communicable-diseases_en</content>
   </entry>
   <entry>
     <id>urn:uuid:f58759e2-dd8d-5941-b496-9686ee4965eb</id>

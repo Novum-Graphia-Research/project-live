@@ -811,9 +811,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:7601efaf-7768-5667-b893-86f42f30fa73
-DTSTAMP:20261212T070305Z
-LAST-MODIFIED:20261212T070305Z
-SEQUENCE:2
+DTSTAMP:20261219T070005Z
+LAST-MODIFIED:20261219T070005Z
+SEQUENCE:3
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SUMMARY:PRELIMINARY: Horizon Health NCD interventions — stage 1 — deadl
@@ -863,9 +863,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:9b6d179a-8c89-5335-a3ff-2cce009638ad
-DTSTAMP:20261212T070305Z
-LAST-MODIFIED:20261212T070305Z
-SEQUENCE:2
+DTSTAMP:20261219T070005Z
+LAST-MODIFIED:20261219T070005Z
+SEQUENCE:3
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SUMMARY:PRELIMINARY: Horizon Health NCD interventions — stage 1 — opens
@@ -1015,9 +1015,9 @@ DTEND;VALUE=DATE:20261202
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:b0f3854e-9251-52eb-ad4d-22161de35166
-DTSTAMP:20261216T070549Z
-LAST-MODIFIED:20261216T070549Z
-SEQUENCE:2
+DTSTAMP:20261219T070005Z
+LAST-MODIFIED:20261219T070005Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Mozilla Fellowship 2027: mandatory Letter of Intent — deadline
@@ -1028,15 +1028,14 @@ DESCRIPTION:Deadline: 2026-12-18T08:59:00+01:00 (confirmed). Funder states
  enly available and usable without buying its product. A working tool or pr
  ototype is expected by the end of the fellowship\; philosophy-only work is
   not the technical track.\nWhere: International\; legal receipt of US gran
- t funds required\nNext: Assess independent-track fit and public benefit\;
-  read full eligibility and participation requirements. This LOI is the mai
- n selection gate. AI may support thinking\, clarity and translation\, but
-  must not generate full answers or replace personal input.\nVerified: 2026
- -12-16. Check the official call before relying on this record.\nhttps://ww
- w.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for
- -applications/\nhttps://www.mozillafoundation.org/en/what-we-do/grantmakin
- g/fellowship/2027-call-for-applications/faqs/\nhttps://assets.mofoprod.net
- /network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf
+ t funds required\nNext: LOI cutoff has passed. The FAQ rejects late submis
+ sions and extensions. Submitted applicants should retain confirmation and
+  await the selection process\; the March full stage is invitation-only.\nV
+ erified: 2026-12-19. Check the official call before relying on this record
+ .\nhttps://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/
+ 2027-call-for-applications/\nhttps://www.mozillafoundation.org/en/what-we-
+ do/grantmaking/fellowship/2027-call-for-applications/faqs/\nhttps://assets
+ .mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf
 URL:https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/
  2027-call-for-applications/
 DTSTART:20261218T075900Z
@@ -1068,9 +1067,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:ae64adee-3bc9-5514-8b64-3eb079759376
-DTSTAMP:20261216T070549Z
-LAST-MODIFIED:20261216T070549Z
-SEQUENCE:2
+DTSTAMP:20261219T070005Z
+LAST-MODIFIED:20261219T070005Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Mozilla Fellowship 2027: mandatory Letter of Intent — opens
@@ -1081,15 +1080,14 @@ DESCRIPTION:Deadline: 2026-12-18T08:59:00+01:00 (confirmed). Funder states
  enly available and usable without buying its product. A working tool or pr
  ototype is expected by the end of the fellowship\; philosophy-only work is
   not the technical track.\nWhere: International\; legal receipt of US gran
- t funds required\nNext: Assess independent-track fit and public benefit\;
-  read full eligibility and participation requirements. This LOI is the mai
- n selection gate. AI may support thinking\, clarity and translation\, but
-  must not generate full answers or replace personal input.\nVerified: 2026
- -12-16. Check the official call before relying on this record.\nhttps://ww
- w.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for
- -applications/\nhttps://www.mozillafoundation.org/en/what-we-do/grantmakin
- g/fellowship/2027-call-for-applications/faqs/\nhttps://assets.mofoprod.net
- /network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf
+ t funds required\nNext: LOI cutoff has passed. The FAQ rejects late submis
+ sions and extensions. Submitted applicants should retain confirmation and
+  await the selection process\; the March full stage is invitation-only.\nV
+ erified: 2026-12-19. Check the official call before relying on this record
+ .\nhttps://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/
+ 2027-call-for-applications/\nhttps://www.mozillafoundation.org/en/what-we-
+ do/grantmaking/fellowship/2027-call-for-applications/faqs/\nhttps://assets
+ .mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf
 URL:https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/
  2027-call-for-applications/
 DTSTART;VALUE=DATE:20261020
@@ -1097,9 +1095,9 @@ DTEND;VALUE=DATE:20261021
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:28c8b57e-4ff2-5a6a-a6b9-79935c610da8
-DTSTAMP:20261212T123710Z
-LAST-MODIFIED:20261212T123710Z
-SEQUENCE:2
+DTSTAMP:20261219T070005Z
+LAST-MODIFIED:20261219T070005Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Mozilla Fellowship 2027: full application\, invitation only — dea
@@ -1108,14 +1106,15 @@ DESCRIPTION:Deadline: 2027-03-13T08:59:00+01:00 (confirmed). 12 March 2027
   at 23:59 Pacific (UTC-8)\, equivalent to 13 March at 08:59 CET in Stockho
  lm..\nWho: Only shortlisted LOI applicants invited on 16 February 2027 may
   submit. This deadline does not reopen the initial application stage.\nWhe
- re: International\; invited applicants only\nNext: Submit the mandatory De
- cember LOI first. Check for an invitation on 16 February before preparing
-  the full submission.\nVerified: 2026-12-12. Check the official call befor
- e relying on this record.\nhttps://www.mozillafoundation.org/en/what-we-do
- /grantmaking/fellowship/2027-call-for-applications/\nhttps://www.mozillafo
- undation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applicatio
- ns/faqs/\nhttps://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_F
- ellowship_RFP-3.pdf
+ re: International\; invited applicants only\nNext: Only applicants who sub
+ mitted the mandatory December LOI and receive an invitation may proceed. C
+ heck for an invitation on 16 February\; this full-stage deadline is not a
+  new entry route.\nVerified: 2026-12-19. Check the official call before re
+ lying on this record.\nhttps://www.mozillafoundation.org/en/what-we-do/gra
+ ntmaking/fellowship/2027-call-for-applications/\nhttps://www.mozillafounda
+ tion.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/f
+ aqs/\nhttps://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fello
+ wship_RFP-3.pdf
 URL:https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/
  2027-call-for-applications/
 DTSTART:20270313T075900Z
@@ -1147,9 +1146,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:f18518c9-1f64-5fa2-ba20-76ead94afc66
-DTSTAMP:20261212T123710Z
-LAST-MODIFIED:20261212T123710Z
-SEQUENCE:2
+DTSTAMP:20261219T070005Z
+LAST-MODIFIED:20261219T070005Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Mozilla Fellowship 2027: full application\, invitation only — ope
@@ -1158,14 +1157,15 @@ DESCRIPTION:Deadline: 2027-03-13T08:59:00+01:00 (confirmed). 12 March 2027
   at 23:59 Pacific (UTC-8)\, equivalent to 13 March at 08:59 CET in Stockho
  lm..\nWho: Only shortlisted LOI applicants invited on 16 February 2027 may
   submit. This deadline does not reopen the initial application stage.\nWhe
- re: International\; invited applicants only\nNext: Submit the mandatory De
- cember LOI first. Check for an invitation on 16 February before preparing
-  the full submission.\nVerified: 2026-12-12. Check the official call befor
- e relying on this record.\nhttps://www.mozillafoundation.org/en/what-we-do
- /grantmaking/fellowship/2027-call-for-applications/\nhttps://www.mozillafo
- undation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applicatio
- ns/faqs/\nhttps://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_F
- ellowship_RFP-3.pdf
+ re: International\; invited applicants only\nNext: Only applicants who sub
+ mitted the mandatory December LOI and receive an invitation may proceed. C
+ heck for an invitation on 16 February\; this full-stage deadline is not a
+  new entry route.\nVerified: 2026-12-19. Check the official call before re
+ lying on this record.\nhttps://www.mozillafoundation.org/en/what-we-do/gra
+ ntmaking/fellowship/2027-call-for-applications/\nhttps://www.mozillafounda
+ tion.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/f
+ aqs/\nhttps://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fello
+ wship_RFP-3.pdf
 URL:https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/
  2027-call-for-applications/
 DTSTART;VALUE=DATE:20270216
@@ -2305,9 +2305,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:f05d2cb8-b07e-5d9d-97ce-5ecde932a0cf
-DTSTAMP:20261214T070400Z
-LAST-MODIFIED:20261214T070400Z
-SEQUENCE:1
+DTSTAMP:20261219T070005Z
+LAST-MODIFIED:20261219T070005Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health NanoDiagNCD — pre-proposal — deadline
@@ -2319,7 +2319,7 @@ DESCRIPTION:Deadline: 2027-01-19T12:00:00+01:00 (confirmed). 12:00 CET expl
  m the funder list\nNext: For nano-enabled sensing researchers. Check Annex
   I for every partner and any national submission gates. Sweden has no list
  ed funder\; self-funded participation requires the collaborator rules.\nVe
- rified: 2026-12-14. Check the official call before relying on this record.
+ rified: 2026-12-19. Check the official call before relying on this record.
  \nhttps://era4health.eu/calls/NanoDiagNCD2027.php\nhttps://era4health.eu/c
  alls/docs/ERA4Health_CallText_JTC10.pdf\nhttps://era4health.eu/calls/docs/
  ERA4Health_JTC10_guidelines-applicants.pdf
@@ -2353,9 +2353,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:b47a6c82-e2ff-572d-ba6a-6d8e09d59fec
-DTSTAMP:20261214T070400Z
-LAST-MODIFIED:20261214T070400Z
-SEQUENCE:1
+DTSTAMP:20261219T070005Z
+LAST-MODIFIED:20261219T070005Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health NanoDiagNCD — pre-proposal — opens
@@ -2367,7 +2367,7 @@ DESCRIPTION:Deadline: 2027-01-19T12:00:00+01:00 (confirmed). 12:00 CET expl
  m the funder list\nNext: For nano-enabled sensing researchers. Check Annex
   I for every partner and any national submission gates. Sweden has no list
  ed funder\; self-funded participation requires the collaborator rules.\nVe
- rified: 2026-12-14. Check the official call before relying on this record.
+ rified: 2026-12-19. Check the official call before relying on this record.
  \nhttps://era4health.eu/calls/NanoDiagNCD2027.php\nhttps://era4health.eu/c
  alls/docs/ERA4Health_CallText_JTC10.pdf\nhttps://era4health.eu/calls/docs/
  ERA4Health_JTC10_guidelines-applicants.pdf

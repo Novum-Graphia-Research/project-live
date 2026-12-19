@@ -475,9 +475,9 @@
       ],
       "next_action": "Plan against the earlier work-programme date, but resolve the discrepancy with the live portal or national contact point before relying on it. See horizon-health-ncd-2027-date-conflict.",
       "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T07:03:05Z",
-      "revision": 2,
-      "change": "Corrected confirmed status to preliminary after reconciling PR #40's unresolved date conflict. HaDEA was re-read; the failed portal check is not marked verified."
+      "updated_at": "2026-12-19T07:00:05Z",
+      "revision": 3,
+      "change": "60-day preliminary planning reminder on 19 December. HaDEA and work programme re-read; live topic portal still unreadable. Previous verification date retained because the submission-date conflict remains unresolved."
     },
     {
       "id": "horizon-health-ncd-2027-stage2",
@@ -536,11 +536,11 @@
         "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
         "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf"
       ],
-      "next_action": "Assess independent-track fit and public benefit; read full eligibility and participation requirements. This LOI is the main selection gate. AI may support thinking, clarity and translation, but must not generate full answers or replace personal input.",
-      "last_verified": "2026-12-16",
-      "updated_at": "2026-12-16T07:05:49Z",
-      "revision": 2,
-      "change": "Official sources re-read on 16 December before the source review became due. Recorded deadline and eligibility unchanged; see the dated review for scope and limits."
+      "next_action": "LOI cutoff has passed. The FAQ rejects late submissions and extensions. Submitted applicants should retain confirmation and await the selection process; the March full stage is invitation-only.",
+      "last_verified": "2026-12-19",
+      "updated_at": "2026-12-19T07:00:05Z",
+      "revision": 3,
+      "change": "Call, FAQ and RFP re-read on 19 December. The 18 December 08:59 CET LOI cutoff has passed; no extension announced. Historical deadline retained."
     },
     {
       "id": "mozilla-fellowship-2027-full",
@@ -558,11 +558,11 @@
         "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
         "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf"
       ],
-      "next_action": "Submit the mandatory December LOI first. Check for an invitation on 16 February before preparing the full submission.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T12:37:10Z",
-      "revision": 2,
-      "change": "Confirmed the exact invitation-only cutoff against the call and RFP. Pacific daylight saving begins two days after the deadline."
+      "next_action": "Only applicants who submitted the mandatory December LOI and receive an invitation may proceed. Check for an invitation on 16 February; this full-stage deadline is not a new entry route.",
+      "last_verified": "2026-12-19",
+      "updated_at": "2026-12-19T07:00:05Z",
+      "revision": 3,
+      "change": "Sources re-read after the mandatory LOI cutoff passed; invitation-only dependency clarified. Full-stage deadline unchanged."
     },
     {
       "id": "vinnova-cyber-ai-resilience-2027",
@@ -1129,10 +1129,10 @@
         "https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf"
       ],
       "next_action": "For nano-enabled sensing researchers. Check Annex I for every partner and any national submission gates. Sweden has no listed funder; self-funded participation requires the collaborator rules.",
-      "last_verified": "2026-12-14",
-      "updated_at": "2026-12-14T07:04:00Z",
-      "revision": 1,
-      "change": "Added following official-source review on 14 December. This call opened earlier."
+      "last_verified": "2026-12-19",
+      "updated_at": "2026-12-19T07:00:05Z",
+      "revision": 2,
+      "change": "Landing page, call text and applicant guidelines re-read on 19 December before the source review became due. Recorded dates and scope unchanged; each national annex still requires applicant-specific checking."
     },
     {
       "id": "era4health-nanodiagncd-2027-full",
