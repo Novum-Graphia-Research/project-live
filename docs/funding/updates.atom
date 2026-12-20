@@ -2,12 +2,88 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
   <title>Project LIVE funding updates</title>
-  <updated>2026-12-19T07:00:05Z</updated>
+  <updated>2026-12-20T07:03:37Z</updated>
   <link href="https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom" rel="self" />
   <link href="https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding" />
   <author>
     <name>Project LIVE contributors</name>
   </author>
+  <entry>
+    <id>urn:uuid:0003700d-5aac-5ce8-a0e7-821008f9a41f</id>
+    <title>NLnet Restack / CodeSupply January 2027 call</title>
+    <updated>2026-12-20T07:03:37Z</updated>
+    <link href="https://nlnet.nl/propose/" />
+    <content type="text">14-day reminder on 20 December. Official registered sources re-read; deadline unchanged. This source renewal does not establish applicant eligibility.
+
+Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated by funder.
+Who: Open internet infrastructure (Restack) or software supply-chain technology (CodeSupply); assess actual fund scope and European dimension. GenAI policy 2.0 normally prohibits generated proposals and funded artefacts, including code; read-only review is permitted, with an accessibility exception. Restack separately excludes GenAI projects unless they exceed one million active human users and directly concern the stack; non-GenAI automation can be in scope.
+Where: Fund-specific; EU-supported funds require a European dimension
+Next: Check working-method compatibility before writing. Pre-existing AI-generated code is not automatically disqualifying but must be disclosed; do not manufacture a dependency boundary to evade the policy.
+Verified: 2026-12-20. Check the official call before relying on this record.
+https://nlnet.nl/propose/
+https://nlnet.nl/restack/
+https://nlnet.nl/codesupply/
+https://nlnet.nl/foundation/policies/generativeAI/2.0/
+https://nlnet.nl/foundation/policies/generativeAI/faq/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:22a6e4bc-64a3-50ba-ba3d-14bad2f45a74</id>
+    <title>Vinnova efficient development of cyber-physical systems</title>
+    <updated>2026-12-20T07:03:37Z</updated>
+    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/" />
+    <content type="text">30-day reminder on 20 December. Official registered sources re-read; deadline unchanged. This source renewal does not establish applicant eligibility.
+
+Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish call time, interpreted as Europe/Stockholm (CET).
+Who: At least two industrial companies. Industry-driven AI methods/tools across product development, requirements, verification and regulatory compliance; research bodies may also join. Duration 12–24 months. Support covers at most 50% of total eligible project costs.
+Where: Sweden; funded parties must meet Swedish entity/establishment rules
+Next: Confirm a shared industrial problem, participating companies, eligible costs and application/CV annexes before preparing a proposal.
+Verified: 2026-12-20. Check the official call before relying on this record.
+https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:f1c9a1b0-5c3a-59be-bf42-cfcaab07963c</id>
+    <title>Vinnova: cybersecurity, AI and resilience</title>
+    <updated>2026-12-20T07:03:37Z</updated>
+    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens" />
+    <content type="text">30-day reminder on 20 December. Official registered sources re-read; deadline unchanged. This source renewal does not establish applicant eligibility.
+
+Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET)..
+Who: At least two legal entities, including a Swedish company. Companies in the same group count as one party. Industry needs and use are required; the call includes trustworthy and secure industrial AI. Projects run 12-24 months, with support up to 50% of eligible project costs.
+Where: Swedish industry; funded partners require Swedish establishment
+Next: Check actual industrial need, independent partners and financing capacity before preparing an application. A general resilience theme alone does not establish fit.
+Verified: 2026-12-20. Check the official call before relying on this record.
+https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:9b1d07a2-88f7-505c-b676-de1a1d223b5b</id>
+    <title>ERA4Health NanoDiagNCD — pre-proposal</title>
+    <updated>2026-12-20T07:03:37Z</updated>
+    <link href="https://era4health.eu/calls/NanoDiagNCD2027.php" />
+    <content type="text">30-day reminder on 20 December. Official registered sources re-read; deadline unchanged. This source renewal does not establish applicant eligibility. Clarified the existing requirement for funded partners from at least two applicant categories; this is not a newly introduced funder condition.
+
+Deadline: 2027-01-19T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated..
+Who: Nanotechnology must be central to NCD diagnostics or theranostics. At least three funded partners in three participating countries, including two EU or associated countries, and funded partners from at least two of academia, clinical/public health and enterprises. National rules determine eligible entities.
+Where: Participating countries; Sweden is absent from the funder list
+Next: For nano-enabled sensing researchers. Check Annex I for every partner and any national submission gates. Sweden has no listed funder; self-funded participation requires the collaborator rules.
+Verified: 2026-12-20. Check the official call before relying on this record.
+https://era4health.eu/calls/NanoDiagNCD2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:ee8b4ee1-2aee-5eef-9ece-5cb0b88c1ed6</id>
+    <title>Vinnova: 5G and automation for industrial operations</title>
+    <updated>2026-12-20T07:03:37Z</updated>
+    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/5g-och-automatisering-for-operativ-industrinytta" />
+    <content type="text">Newly recorded from the official call, already open and now 30 days from its cutoff; not a new opening.
+
+Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish call time, interpreted as Europe/Stockholm (CET)..
+Who: At least two legal entities, including a Swedish limited company and an industrial adopter. Swedish coordinator; 5G SA must enable the solution. Projects run 12–36 months, with at most 50% project funding. Individuals and sole traders cannot participate.
+Where: Sweden; funded foreign parties require Swedish establishment
+Next: For industrial sensing/automation followers: verify adopter, 5G SA relevance, financial/employer prerequisites and annexes. Single full application; no LOI listed. Work must not start before submission; permitted start is 19 March–19 April 2027.
+Verified: 2026-12-20. Check the official call before relying on this record.
+https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/5g-och-automatisering-for-operativ-industrinytta</content>
+  </entry>
   <entry>
     <id>urn:uuid:8f31f9d6-0990-5150-9e5e-140ebfef0f9d</id>
     <title>Horizon Health NCD interventions — stage 1</title>
@@ -54,22 +130,6 @@ Verified: 2026-12-19. Check the official call before relying on this record.
 https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/
 https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/
 https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:0ab13469-8e9c-5d33-ac92-9f23ea6a51fd</id>
-    <title>ERA4Health NanoDiagNCD — pre-proposal</title>
-    <updated>2026-12-19T07:00:05Z</updated>
-    <link href="https://era4health.eu/calls/NanoDiagNCD2027.php" />
-    <content type="text">Landing page, call text and applicant guidelines re-read on 19 December before the source review became due. Recorded dates and scope unchanged; each national annex still requires applicant-specific checking.
-
-Deadline: 2027-01-19T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated..
-Who: Nanotechnology must be central to NCD diagnostics or theranostics. At least three funded partners in three participating countries, including two EU or associated countries. National rules determine eligible entities.
-Where: Participating countries; Sweden is absent from the funder list
-Next: For nano-enabled sensing researchers. Check Annex I for every partner and any national submission gates. Sweden has no listed funder; self-funded participation requires the collaborator rules.
-Verified: 2026-12-19. Check the official call before relying on this record.
-https://era4health.eu/calls/NanoDiagNCD2027.php
-https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf
-https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf</content>
   </entry>
   <entry>
     <id>urn:uuid:6ac1bba2-d4d9-5218-b871-4478b543b5ae</id>
@@ -155,24 +215,6 @@ https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-int
 https://www.vr.se/soka-finansiering/krav-och-villkor/internationellt-samarbete.html</content>
   </entry>
   <entry>
-    <id>urn:uuid:31bccf5e-6a27-564c-b65d-800a9d9fe01b</id>
-    <title>NLnet Restack / CodeSupply January 2027 call</title>
-    <updated>2026-12-17T07:03:43Z</updated>
-    <link href="https://nlnet.nl/propose/" />
-    <content type="text">Official registered sources re-read on 17 December 2026; recorded dates and conditions unchanged. This source renewal does not establish applicant eligibility.
-
-Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated by funder.
-Who: Open internet infrastructure (Restack) or software supply-chain technology (CodeSupply); assess actual fund scope and European dimension. GenAI policy 2.0 normally prohibits generated proposals and funded artefacts, including code; read-only review is permitted, with an accessibility exception. Restack separately excludes GenAI projects unless they exceed one million active human users and directly concern the stack; non-GenAI automation can be in scope.
-Where: Fund-specific; EU-supported funds require a European dimension
-Next: Check working-method compatibility before writing. Pre-existing AI-generated code is not automatically disqualifying but must be disclosed; do not manufacture a dependency boundary to evade the policy.
-Verified: 2026-12-17. Check the official call before relying on this record.
-https://nlnet.nl/propose/
-https://nlnet.nl/restack/
-https://nlnet.nl/codesupply/
-https://nlnet.nl/foundation/policies/generativeAI/2.0/
-https://nlnet.nl/foundation/policies/generativeAI/faq/</content>
-  </entry>
-  <entry>
     <id>urn:uuid:be1fe3e6-94a6-51c8-a353-fa2455e9358c</id>
     <title>Vinnova Innovativa Startups 2026</title>
     <updated>2026-12-17T07:03:43Z</updated>
@@ -247,20 +289,6 @@ https://www.vinnova.se/eurostars/
 https://myeurekaproject.org/competition/31/overview</content>
   </entry>
   <entry>
-    <id>urn:uuid:5c150718-c1c0-5916-a4be-d24624f8f379</id>
-    <title>Vinnova efficient development of cyber-physical systems</title>
-    <updated>2026-12-17T07:03:43Z</updated>
-    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/" />
-    <content type="text">Official registered sources re-read on 17 December 2026; recorded dates and conditions unchanged. This source renewal does not establish applicant eligibility.
-
-Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish call time, interpreted as Europe/Stockholm (CET).
-Who: At least two industrial companies. Industry-driven AI methods/tools across product development, requirements, verification and regulatory compliance; research bodies may also join. Duration 12–24 months. Support covers at most 50% of total eligible project costs.
-Where: Sweden; funded parties must meet Swedish entity/establishment rules
-Next: Confirm a shared industrial problem, participating companies, eligible costs and application/CV annexes before preparing a proposal.
-Verified: 2026-12-17. Check the official call before relying on this record.
-https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/</content>
-  </entry>
-  <entry>
     <id>urn:uuid:0959776f-b3ba-5192-ba97-efab8ba71303</id>
     <title>Swedish Research Council exploratory grant for groundbreaking research 2027</title>
     <updated>2026-12-17T07:03:43Z</updated>
@@ -273,20 +301,6 @@ Where: Swedish Research Council programme; eligible host countries and applicant
 Next: Follow the 17 March opening for applicant and host rules, submission stages and exact cutoff. Assess fit for a short test of a potentially groundbreaking research idea; later support is not assured.
 Verified: 2026-12-17. Check the official call before relying on this record.
 https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-explorativt-bidrag-inom-banbrytande-forskning-2027.html</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:42570f01-acee-56e6-af02-222298af7682</id>
-    <title>Vinnova: cybersecurity, AI and resilience</title>
-    <updated>2026-12-16T07:05:49Z</updated>
-    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens" />
-    <content type="text">Official sources re-read on 16 December before the source review became due. Recorded deadline and eligibility unchanged; see the dated review for scope and limits.
-
-Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET)..
-Who: At least two legal entities, including a Swedish company. Companies in the same group count as one party. Industry needs and use are required; the call includes trustworthy and secure industrial AI. Projects run 12-24 months, with support up to 50% of eligible project costs.
-Where: Swedish industry; funded partners require Swedish establishment
-Next: Check actual industrial need, independent partners and financing capacity before preparing an application. A general resilience theme alone does not establish fit.
-Verified: 2026-12-16. Check the official call before relying on this record.
-https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens</content>
   </entry>
   <entry>
     <id>urn:uuid:02fb82fa-cfef-5be6-86b0-c3ddc25e4129</id>
