@@ -2,12 +2,106 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
   <title>Project LIVE funding updates</title>
-  <updated>2026-12-20T07:03:37Z</updated>
+  <updated>2026-12-21T07:01:35Z</updated>
   <link href="https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom" rel="self" />
   <link href="https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding" />
   <author>
     <name>Project LIVE contributors</name>
   </author>
+  <entry>
+    <id>urn:uuid:73b9695c-9a64-5dd8-9fce-2a522cc40bda</id>
+    <title>Breakthrough T1D Common Mechanisms: proposal</title>
+    <updated>2026-12-21T07:01:35Z</updated>
+    <link href="https://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsRFAFY27.pdf" />
+    <content type="text">Official sources re-read on 21 December before the source review became due. Deadline and prerequisites unchanged; see the dated review for checked sources and limits.
+
+Deadline: 2027-01-07T17:00:00-05:00 (confirmed). 17:00 US Eastern Standard Time = 23:00 Europe/Stockholm..
+Who: Qualified investigators with a relevant doctorate/equivalent and faculty/equivalent role. Academic and for-profit applicants can participate. Mechanistic research must address T1D, multiple sclerosis and lupus; clinical trials excluded.
+Where: International; no citizenship restriction
+Next: Community opportunity for autoimmune-mechanism researchers. Check RMS360 proposal requirements and industry documentation; not a general diabetes-device grant.
+Verified: 2026-12-21. Check the official call before relying on this record.
+https://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsRFAFY27.pdf
+https://www.breakthrought1d.org/explore-research/funding-opportunities/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:34ce80ba-d6ab-56b3-abdd-c40012687e29</id>
+    <title>EIC Accelerator full-proposal batch 2027-01-20</title>
+    <updated>2026-12-21T07:01:35Z</updated>
+    <link href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en" />
+    <content type="text">Official sources re-read on 21 December before the source review became due. Deadline and prerequisites unchanged; see the dated review for checked sources and limits.
+
+Deadline: 2027-01-20T17:00:00+01:00 (confirmed). 17:00 Brussels local time..
+Who: Eligible company with short-proposal GO or approved Fast Track/Plug-In route; see the short-proposal record.
+Where: EU and eligible associated-country applicants
+Next: Confirm admission to the full stage and current portal requirements before choosing this batch.
+Verified: 2026-12-21. Check the official call before relying on this record.
+https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:6fe6007d-c689-572d-af5e-0049a15025ff</id>
+    <title>Vinnova international application planning 2027</title>
+    <updated>2026-12-21T07:01:35Z</updated>
+    <link href="https://www.vinnova.se/e/utlysning-2026-00442/planeringsbidrag-infor-internationell-2026-04381/" />
+    <content type="text">Re-read Swedish call page on 21 December: adds verified destination programmes and explicit Eureka/Eurostars exclusion to the register. January opening remains month-only; no closing date inferred.
+
+Deadline: unknown (unknown). Opening planned for January 2027. Exact opening, closing date and cutoff time unpublished..
+Who: Swedish SMEs, academia, research institutes, public sector and civil society preparing an international research and innovation application. Covers Horizon Europe including EIC and European Partnerships, LIFE, Digital Europe, the EU Innovation Fund and RFCS. Under Horizon Pillar I, only MSCA Doctoral Networks/COFUND and ERC Synergy. The destination call must be published or in a published work programme. Eureka/Eurostars and other unlisted programmes are excluded. Planning may last up to 12 months; full conditions await opening.
+Where: Sweden
+Next: Match the intended application to a covered programme and published call/work programme. Do not rely on this support for Eurostars/Eureka preparation. Check exact dates and full conditions when the January call opens.
+Verified: 2026-12-21. Check the official call before relying on this record.
+https://www.vinnova.se/e/utlysning-2026-00442/planeringsbidrag-infor-internationell-2026-04381/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:977079da-0317-5b2a-b6fa-0792c518746c</id>
+    <title>THCS workforce transformation 2027 — pre-proposal</title>
+    <updated>2026-12-21T07:01:35Z</updated>
+    <link href="https://www.thcspartnership.eu/funding/jtc-2027.kl" />
+    <content type="text">Call text v1.5, guidance and Forte page re-read on 21 December. Clarifies existing stakeholder and primary-output requirements; no new funder amendment or deadline change. Swedish registration dates remain unknown.
+
+Deadline: 2027-01-21T14:00:00+01:00 (confirmed). THCS call explicitly states 14:00 CET..
+Who: Implementation research on health and care workforce transformation. Requires 3-9 independent funded partners, at least three participating countries and two EU/associated countries; maximum two funded partners per country. National annexes govern funding. Swedish leads need a doctorate and an approved research host; Forte funds non-economic activity. Stakeholder participation must include co-design, testing and validation. Digital tools may contribute but cannot be the primary output.
+Where: Participating funder countries, including Sweden; country-specific eligibility applies
+Next: Confirm an implementation question about workforce capability and each partner's national eligibility. Technology must support workforce transformation. Submit through the coordinator to THCS; Swedish Prisma registration is not required at this stage.
+Verified: 2026-12-21. Check the official call before relying on this record.
+https://www.thcspartnership.eu/funding/jtc-2027.kl
+https://www.thcspartnership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf
+https://www.thcspartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf
+https://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:73a27b1b-e9d4-533d-81ce-62ae9b8bf0d4</id>
+    <title>THCS workforce transformation 2027 — invited full proposal</title>
+    <updated>2026-12-21T07:01:35Z</updated>
+    <link href="https://www.thcspartnership.eu/funding/jtc-2027.kl" />
+    <content type="text">Call text v1.5, guidance and Forte page re-read on 21 December. Clarifies existing stakeholder and primary-output requirements; no new funder amendment or deadline change. Swedish registration dates remain unknown.
+
+Deadline: 2027-06-24T14:00:00+02:00 (confirmed). THCS call explicitly states 14:00 CEST..
+Who: Implementation research on health and care workforce transformation. Requires 3-9 independent funded partners, at least three participating countries and two EU/associated countries; maximum two funded partners per country. National annexes govern funding. Swedish leads need a doctorate and an approved research host; Forte funds non-economic activity. Stakeholder participation must include co-design, testing and validation. Digital tools may contribute but cannot be the primary output.
+Where: Participating funder countries, including Sweden; country-specific eligibility applies
+Next: Only invited pre-proposals advance. Follow invitation instructions and each national annex; Swedish applicants also need the separate Forte Prisma registration whose dates remain unknown.
+Verified: 2026-12-21. Check the official call before relying on this record.
+https://www.thcspartnership.eu/funding/jtc-2027.kl
+https://www.thcspartnership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf
+https://www.thcspartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf
+https://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:a3531f5b-c812-5f5b-b497-2e016324832b</id>
+    <title>THCS workforce transformation 2027 — Swedish Prisma registration watch</title>
+    <updated>2026-12-21T07:01:35Z</updated>
+    <link href="https://www.thcspartnership.eu/funding/jtc-2027.kl" />
+    <content type="text">Call text v1.5, guidance and Forte page re-read on 21 December. Clarifies existing stakeholder and primary-output requirements; no new funder amendment or deadline change. Swedish registration dates remain unknown.
+
+Deadline: unknown (unknown). Forte has not yet published opening or closing dates for the Swedish registration..
+Who: Implementation research on health and care workforce transformation. Requires 3-9 independent funded partners, at least three participating countries and two EU/associated countries; maximum two funded partners per country. National annexes govern funding. Swedish leads need a doctorate and an approved research host; Forte funds non-economic activity. Stakeholder participation must include co-design, testing and validation. Digital tools may contribute but cannot be the primary output.
+Where: Participating funder countries, including Sweden; country-specific eligibility applies
+Next: Swedish applicants invited to the full stage must register with Forte in Prisma. Ensure an approved administering organisation and account, and watch Forte for the separate dates. Do not assume the international cutoff also governs Prisma.
+Verified: 2026-12-21. Check the official call before relying on this record.
+https://www.thcspartnership.eu/funding/jtc-2027.kl
+https://www.thcspartnership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf
+https://www.thcspartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf
+https://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs</content>
+  </entry>
   <entry>
     <id>urn:uuid:0003700d-5aac-5ce8-a0e7-821008f9a41f</id>
     <title>NLnet Restack / CodeSupply January 2027 call</title>
@@ -303,35 +397,6 @@ Verified: 2026-12-17. Check the official call before relying on this record.
 https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-explorativt-bidrag-inom-banbrytande-forskning-2027.html</content>
   </entry>
   <entry>
-    <id>urn:uuid:02fb82fa-cfef-5be6-86b0-c3ddc25e4129</id>
-    <title>Breakthrough T1D Common Mechanisms: proposal</title>
-    <updated>2026-12-16T07:05:49Z</updated>
-    <link href="https://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsRFAFY27.pdf" />
-    <content type="text">Official sources re-read on 16 December before the source review became due. Recorded deadline and eligibility unchanged; see the dated review for scope and limits.
-
-Deadline: 2027-01-07T17:00:00-05:00 (confirmed). 17:00 US Eastern Standard Time = 23:00 Europe/Stockholm..
-Who: Qualified investigators with a relevant doctorate/equivalent and faculty/equivalent role. Academic and for-profit applicants can participate. Mechanistic research must address T1D, multiple sclerosis and lupus; clinical trials excluded.
-Where: International; no citizenship restriction
-Next: Community opportunity for autoimmune-mechanism researchers. Check RMS360 proposal requirements and industry documentation; not a general diabetes-device grant.
-Verified: 2026-12-16. Check the official call before relying on this record.
-https://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsRFAFY27.pdf
-https://www.breakthrought1d.org/explore-research/funding-opportunities/</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:53b3f460-5732-5840-bad0-01bf31cc0bae</id>
-    <title>EIC Accelerator full-proposal batch 2027-01-20</title>
-    <updated>2026-12-16T07:05:49Z</updated>
-    <link href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en" />
-    <content type="text">Official sources re-read on 16 December before the source review became due. Recorded deadline and eligibility unchanged; see the dated review for scope and limits.
-
-Deadline: 2027-01-20T17:00:00+01:00 (confirmed). 17:00 Brussels local time..
-Who: Eligible company with short-proposal GO or approved Fast Track/Plug-In route; see the short-proposal record.
-Where: EU and eligible associated-country applicants
-Next: Confirm admission to the full stage and current portal requirements before choosing this batch.
-Verified: 2026-12-16. Check the official call before relying on this record.
-https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en</content>
-  </entry>
-  <entry>
     <id>urn:uuid:988c09ed-5435-5f0c-ae70-9d44f597af5e</id>
     <title>NLnet GeoCommons — first call</title>
     <updated>2026-12-16T07:05:49Z</updated>
@@ -348,71 +413,6 @@ https://nlnet.nl/geocommons/eligibility/
 https://nlnet.nl/geocommons/guideforapplicants/
 https://nlnet.nl/geocommons/faq/
 https://nlnet.nl/foundation/policies/generativeAI/2.0/</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:e967c6f5-869f-5fba-8f15-13785a2d729d</id>
-    <title>THCS workforce transformation 2027 — pre-proposal</title>
-    <updated>2026-12-16T07:05:49Z</updated>
-    <link href="https://www.thcspartnership.eu/funding/jtc-2027.kl" />
-    <content type="text">Newly recorded international first gate. Call version 1.5 dated 15 December was read; its latest amendment concerns contact details, not these deadlines.
-
-Deadline: 2027-01-21T14:00:00+01:00 (confirmed). THCS call explicitly states 14:00 CET..
-Who: Implementation research on health and care workforce transformation. Requires 3-9 independent funded partners, at least three participating countries and two EU/associated countries; maximum two funded partners per country. National annexes govern funding. Swedish leads need a doctorate and an approved research host; Forte funds non-economic activity. End-user consultation is required.
-Where: Participating funder countries, including Sweden; country-specific eligibility applies
-Next: Confirm an implementation question about workforce capability and each partner's national eligibility. Technology must support workforce transformation. Submit through the coordinator to THCS; Swedish Prisma registration is not required at this stage.
-Verified: 2026-12-16. Check the official call before relying on this record.
-https://www.thcspartnership.eu/funding/jtc-2027.kl
-https://www.thcspartnership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf
-https://www.thcspartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf
-https://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:5dc2fee7-393f-5b1c-8710-5c656530ce69</id>
-    <title>THCS workforce transformation 2027 — invited full proposal</title>
-    <updated>2026-12-16T07:05:49Z</updated>
-    <link href="https://www.thcspartnership.eu/funding/jtc-2027.kl" />
-    <content type="text">Newly recorded invitation-only full stage; does not provide direct entry after the January pre-proposal deadline.
-
-Deadline: 2027-06-24T14:00:00+02:00 (confirmed). THCS call explicitly states 14:00 CEST..
-Who: Implementation research on health and care workforce transformation. Requires 3-9 independent funded partners, at least three participating countries and two EU/associated countries; maximum two funded partners per country. National annexes govern funding. Swedish leads need a doctorate and an approved research host; Forte funds non-economic activity. End-user consultation is required.
-Where: Participating funder countries, including Sweden; country-specific eligibility applies
-Next: Only invited pre-proposals advance. Follow invitation instructions and each national annex; Swedish applicants also need the separate Forte Prisma registration whose dates remain unknown.
-Verified: 2026-12-16. Check the official call before relying on this record.
-https://www.thcspartnership.eu/funding/jtc-2027.kl
-https://www.thcspartnership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf
-https://www.thcspartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf
-https://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:b32a5ac5-9fcb-5785-9383-b60b374620ec</id>
-    <title>THCS workforce transformation 2027 — Swedish Prisma registration watch</title>
-    <updated>2026-12-16T07:05:49Z</updated>
-    <link href="https://www.thcspartnership.eu/funding/jtc-2027.kl" />
-    <content type="text">Newly recorded mandatory national full-stage step with dates explicitly unknown on the Forte page.
-
-Deadline: unknown (unknown). Forte has not yet published opening or closing dates for the Swedish registration..
-Who: Implementation research on health and care workforce transformation. Requires 3-9 independent funded partners, at least three participating countries and two EU/associated countries; maximum two funded partners per country. National annexes govern funding. Swedish leads need a doctorate and an approved research host; Forte funds non-economic activity. End-user consultation is required.
-Where: Participating funder countries, including Sweden; country-specific eligibility applies
-Next: Swedish applicants invited to the full stage must register with Forte in Prisma. Ensure an approved administering organisation and account, and watch Forte for the separate dates. Do not assume the international cutoff also governs Prisma.
-Verified: 2026-12-16. Check the official call before relying on this record.
-https://www.thcspartnership.eu/funding/jtc-2027.kl
-https://www.thcspartnership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf
-https://www.thcspartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf
-https://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:07fa0a30-a292-50e1-858f-a6841dc52e31</id>
-    <title>Vinnova international application planning 2027</title>
-    <updated>2026-12-15T07:01:14Z</updated>
-    <link href="https://www.vinnova.se/e/utlysning-2026-00442/planeringsbidrag-infor-internationell-2026-04381/" />
-    <content type="text">Newly recorded planned support. Eligible destination calls will be listed at opening. No January day or deadline inferred.
-
-Deadline: unknown (unknown). Opening planned for January 2027. Exact opening, closing date and cutoff time unpublished..
-Who: Swedish SMEs, academia, research institutes, public sector and civil society preparing an international research and innovation application. Final conditions await opening.
-Where: Sweden
-Next: Identify a suitable international call. At opening, confirm that it is covered and check final applicant and planning-cost conditions before proceeding.
-Verified: 2026-12-15. Check the official call before relying on this record.
-https://www.vinnova.se/e/utlysning-2026-00442/planeringsbidrag-infor-internationell-2026-04381/</content>
   </entry>
   <entry>
     <id>urn:uuid:48fc647e-12df-5b96-aa04-118eada4c43a</id>

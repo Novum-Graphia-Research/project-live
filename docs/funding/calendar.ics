@@ -1247,9 +1247,9 @@ DTEND;VALUE=DATE:20261014
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:3ef199e9-a8ee-585b-94d1-b1baae988dee
-DTSTAMP:20261216T070549Z
-LAST-MODIFIED:20261216T070549Z
-SEQUENCE:2
+DTSTAMP:20261221T070135Z
+LAST-MODIFIED:20261221T070135Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Breakthrough T1D Common Mechanisms: proposal — deadline
@@ -1261,7 +1261,7 @@ DESCRIPTION:Deadline: 2027-01-07T17:00:00-05:00 (confirmed). 17:00 US Easte
  : International\; no citizenship restriction\nNext: Community opportunity
   for autoimmune-mechanism researchers. Check RMS360 proposal requirements
   and industry documentation\; not a general diabetes-device grant.\nVerifi
- ed: 2026-12-16. Check the official call before relying on this record.\nht
+ ed: 2026-12-21. Check the official call before relying on this record.\nht
  tps://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsR
  FAFY27.pdf\nhttps://www.breakthrought1d.org/explore-research/funding-oppor
  tunities/
@@ -1483,9 +1483,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:84a4c652-a52d-56e1-af24-69abb061f1b9
-DTSTAMP:20261216T070549Z
-LAST-MODIFIED:20261216T070549Z
-SEQUENCE:2
+DTSTAMP:20261221T070135Z
+LAST-MODIFIED:20261221T070135Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EIC Accelerator full-proposal batch 2027-01-20 — deadline
@@ -1494,7 +1494,7 @@ DESCRIPTION:Deadline: 2027-01-20T17:00:00+01:00 (confirmed). 17:00 Brussels
  st Track/Plug-In route\; see the short-proposal record.\nWhere: EU and eli
  gible associated-country applicants\nNext: Confirm admission to the full s
  tage and current portal requirements before choosing this batch.\nVerified
- : 2026-12-16. Check the official call before relying on this record.\nhttp
+ : 2026-12-21. Check the official call before relying on this record.\nhttp
  s://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
 URL:https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
 DTSTART:20270120T160000Z
@@ -2508,9 +2508,9 @@ DTEND;VALUE=DATE:20270104
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:4bcfe6b2-41a8-56e9-94b8-8381c700125d
-DTSTAMP:20261216T070549Z
-LAST-MODIFIED:20261216T070549Z
-SEQUENCE:1
+DTSTAMP:20261221T070135Z
+LAST-MODIFIED:20261221T070135Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:THCS workforce transformation 2027 — pre-proposal — deadline
@@ -2520,17 +2520,19 @@ DESCRIPTION:Deadline: 2027-01-21T14:00:00+01:00 (confirmed). THCS call expl
  east three participating countries and two EU/associated countries\; maxim
  um two funded partners per country. National annexes govern funding. Swedi
  sh leads need a doctorate and an approved research host\; Forte funds non-
- economic activity. End-user consultation is required.\nWhere: Participatin
- g funder countries\, including Sweden\; country-specific eligibility appli
- es\nNext: Confirm an implementation question about workforce capability an
- d each partner's national eligibility. Technology must support workforce t
- ransformation. Submit through the coordinator to THCS\; Swedish Prisma reg
- istration is not required at this stage.\nVerified: 2026-12-16. Check the
-  official call before relying on this record.\nhttps://www.thcspartnership
- .eu/funding/jtc-2027.kl\nhttps://www.thcspartnership.eu/kdocs/2256752/thcs
- -jtc-2027-call-text-v1-5.pdf\nhttps://www.thcspartnership.eu/kdocs/2254754
- /thcs-jtc-2027-guidelines-applicants-v1.0.pdf\nhttps://forte.se/sok-finans
- iering/utlysningar/framtidens-vardsystem-2027-thcs
+ economic activity. Stakeholder participation must include co-design\, test
+ ing and validation. Digital tools may contribute but cannot be the primary
+  output.\nWhere: Participating funder countries\, including Sweden\; count
+ ry-specific eligibility applies\nNext: Confirm an implementation question
+  about workforce capability and each partner's national eligibility. Techn
+ ology must support workforce transformation. Submit through the coordinato
+ r to THCS\; Swedish Prisma registration is not required at this stage.\nVe
+ rified: 2026-12-21. Check the official call before relying on this record.
+ \nhttps://www.thcspartnership.eu/funding/jtc-2027.kl\nhttps://www.thcspart
+ nership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf\nhttps://www.thc
+ spartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf
+ \nhttps://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027
+ -thcs
 URL:https://www.thcspartnership.eu/funding/jtc-2027.kl
 DTSTART:20270121T130000Z
 BEGIN:VALARM
@@ -2561,9 +2563,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:93f8537c-4ec5-525c-a62c-986d4207b6f2
-DTSTAMP:20261216T070549Z
-LAST-MODIFIED:20261216T070549Z
-SEQUENCE:1
+DTSTAMP:20261221T070135Z
+LAST-MODIFIED:20261221T070135Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:THCS workforce transformation 2027 — pre-proposal — opens
@@ -2573,26 +2575,28 @@ DESCRIPTION:Deadline: 2027-01-21T14:00:00+01:00 (confirmed). THCS call expl
  east three participating countries and two EU/associated countries\; maxim
  um two funded partners per country. National annexes govern funding. Swedi
  sh leads need a doctorate and an approved research host\; Forte funds non-
- economic activity. End-user consultation is required.\nWhere: Participatin
- g funder countries\, including Sweden\; country-specific eligibility appli
- es\nNext: Confirm an implementation question about workforce capability an
- d each partner's national eligibility. Technology must support workforce t
- ransformation. Submit through the coordinator to THCS\; Swedish Prisma reg
- istration is not required at this stage.\nVerified: 2026-12-16. Check the
-  official call before relying on this record.\nhttps://www.thcspartnership
- .eu/funding/jtc-2027.kl\nhttps://www.thcspartnership.eu/kdocs/2256752/thcs
- -jtc-2027-call-text-v1-5.pdf\nhttps://www.thcspartnership.eu/kdocs/2254754
- /thcs-jtc-2027-guidelines-applicants-v1.0.pdf\nhttps://forte.se/sok-finans
- iering/utlysningar/framtidens-vardsystem-2027-thcs
+ economic activity. Stakeholder participation must include co-design\, test
+ ing and validation. Digital tools may contribute but cannot be the primary
+  output.\nWhere: Participating funder countries\, including Sweden\; count
+ ry-specific eligibility applies\nNext: Confirm an implementation question
+  about workforce capability and each partner's national eligibility. Techn
+ ology must support workforce transformation. Submit through the coordinato
+ r to THCS\; Swedish Prisma registration is not required at this stage.\nVe
+ rified: 2026-12-21. Check the official call before relying on this record.
+ \nhttps://www.thcspartnership.eu/funding/jtc-2027.kl\nhttps://www.thcspart
+ nership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf\nhttps://www.thc
+ spartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf
+ \nhttps://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027
+ -thcs
 URL:https://www.thcspartnership.eu/funding/jtc-2027.kl
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:f56fa4c2-25be-540a-80c7-104152d64d46
-DTSTAMP:20261216T070549Z
-LAST-MODIFIED:20261216T070549Z
-SEQUENCE:1
+DTSTAMP:20261221T070135Z
+LAST-MODIFIED:20261221T070135Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:THCS workforce transformation 2027 — invited full proposal — de
@@ -2603,16 +2607,18 @@ DESCRIPTION:Deadline: 2027-06-24T14:00:00+02:00 (confirmed). THCS call expl
   least three participating countries and two EU/associated countries\; max
  imum two funded partners per country. National annexes govern funding. Swe
  dish leads need a doctorate and an approved research host\; Forte funds no
- n-economic activity. End-user consultation is required.\nWhere: Participat
- ing funder countries\, including Sweden\; country-specific eligibility app
- lies\nNext: Only invited pre-proposals advance. Follow invitation instruct
- ions and each national annex\; Swedish applicants also need the separate F
- orte Prisma registration whose dates remain unknown.\nVerified: 2026-12-16
- . Check the official call before relying on this record.\nhttps://www.thcs
- partnership.eu/funding/jtc-2027.kl\nhttps://www.thcspartnership.eu/kdocs/2
- 256752/thcs-jtc-2027-call-text-v1-5.pdf\nhttps://www.thcspartnership.eu/kd
- ocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf\nhttps://forte.se
- /sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs
+ n-economic activity. Stakeholder participation must include co-design\, te
+ sting and validation. Digital tools may contribute but cannot be the prima
+ ry output.\nWhere: Participating funder countries\, including Sweden\; cou
+ ntry-specific eligibility applies\nNext: Only invited pre-proposals advanc
+ e. Follow invitation instructions and each national annex\; Swedish applic
+ ants also need the separate Forte Prisma registration whose dates remain u
+ nknown.\nVerified: 2026-12-21. Check the official call before relying on t
+ his record.\nhttps://www.thcspartnership.eu/funding/jtc-2027.kl\nhttps://w
+ ww.thcspartnership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf\nhttp
+ s://www.thcspartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applican
+ ts-v1.0.pdf\nhttps://forte.se/sok-finansiering/utlysningar/framtidens-vard
+ system-2027-thcs
 URL:https://www.thcspartnership.eu/funding/jtc-2027.kl
 DTSTART:20270624T120000Z
 BEGIN:VALARM

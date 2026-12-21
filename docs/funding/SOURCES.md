@@ -1,6 +1,6 @@
 # Funding sources and coverage
 
-**Latest source review: 20 December 2026.** The register carries the verification
+**Latest source review: 21 December 2026.** The register carries the verification
 date for each lead. These are discovery sources, not blanket eligibility claims.
 Use official call pages to add deadlines. Never copy a commercial aggregator's
 date without verifying it with the funder.
@@ -65,6 +65,14 @@ The 11 December review screened these leads; they were not rechecked in this pas
   displayed a closed 2023 competition. No new call was verified in that review.
 
 ## Source-review record
+
+The [21 December review](reviews/2026-12-21.md) records EIC Accelerator's
+30-day reminder and expands the verified Vinnova planning-call conditions:
+Horizon Europe/EIC and specified EU programmes are covered, Eureka/Eurostars
+are excluded. THCS's existing stakeholder and primary-output requirements are
+clarified. Six records receive source renewals. Horizon's portal remains
+unreadable and the HaDEA page also failed today; its old verification stamp
+is retained. Draft PR #42 awaits approval before main's feeds receive the changes.
 
 The [20 December review](reviews/2026-12-20.md) records NLnet's 14-day and
 the two industrial Vinnova calls' and NanoDiagNCD's 30-day reminders. It adds
