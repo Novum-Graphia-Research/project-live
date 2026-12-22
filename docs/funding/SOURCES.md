@@ -1,6 +1,6 @@
 # Funding sources and coverage
 
-**Latest source review: 21 December 2026.** The register carries the verification
+**Latest source review: 22 December 2026.** The register carries the verification
 date for each lead. These are discovery sources, not blanket eligibility claims.
 Use official call pages to add deadlines. Never copy a commercial aggregator's
 date without verifying it with the funder.
@@ -65,6 +65,13 @@ The 11 December review screened these leads; they were not rechecked in this pas
   displayed a closed 2023 competition. No new call was verified in that review.
 
 ## Source-review record
+
+The [22 December review](reviews/2026-12-22.md) records two 30-day reminders:
+THCS pre-proposals and the Swedish IICS4all parallel gate. It adds a regional
+Ostergotland digitalisation/AI check with a date-only cutoff and renews four
+due source checks. HaDEA is readable again but the live Horizon portal is not;
+the date conflict remains unresolved. The Forte project-call page also failed.
+Draft PR #42 awaits approval; main's feeds remain unchanged.
 
 The [21 December review](reviews/2026-12-21.md) records EIC Accelerator's
 30-day reminder and expands the verified Vinnova planning-call conditions:

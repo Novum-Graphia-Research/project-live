@@ -42,10 +42,10 @@
         "https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/"
       ],
       "next_action": "Community opportunity: check company age and every eligibility condition before investing application work.",
-      "last_verified": "2026-12-17",
-      "updated_at": "2026-12-17T07:03:43Z",
-      "revision": 3,
-      "change": "Official registered sources re-read on 17 December 2026; recorded dates and conditions unchanged. This source renewal does not establish applicant eligibility."
+      "last_verified": "2026-12-22",
+      "updated_at": "2026-12-22T07:00:34Z",
+      "revision": 4,
+      "change": "Official registered sources re-read on 22 December before the source review became due. Recorded dates and prerequisites unchanged; see the dated review. No applicant eligibility is asserted."
     },
     {
       "id": "efsd-novo-2027",
@@ -63,10 +63,10 @@
         "https://www.europeandiabetesfoundation.org/help-and-resources/general-regulations/"
       ],
       "next_action": "Verify host status, investigator eligibility and permitted company involvement; do not assume a company-academic consortium is eligible.",
-      "last_verified": "2026-12-17",
-      "updated_at": "2026-12-17T07:03:43Z",
-      "revision": 3,
-      "change": "Official registered sources re-read on 17 December 2026; recorded dates and conditions unchanged. This source renewal does not establish applicant eligibility."
+      "last_verified": "2026-12-22",
+      "updated_at": "2026-12-22T07:00:34Z",
+      "revision": 4,
+      "change": "Official registered sources re-read on 22 December before the source review became due. Recorded dates and prerequisites unchanged; see the dated review. No applicant eligibility is asserted."
     },
     {
       "id": "vinnova-life-science-2027",
@@ -83,10 +83,10 @@
         "https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtidens-innovativa-losningar-inom-2026-01895"
       ],
       "next_action": "Check the consortium and each SME against the call. If no annual report has been filed, verify the required certificate from an auditor or authorized accounting consultant.",
-      "last_verified": "2026-12-17",
-      "updated_at": "2026-12-17T07:03:43Z",
-      "revision": 4,
-      "change": "Official registered sources re-read on 17 December 2026; recorded dates and conditions unchanged. This source renewal does not establish applicant eligibility."
+      "last_verified": "2026-12-22",
+      "updated_at": "2026-12-22T07:00:34Z",
+      "revision": 5,
+      "change": "Official registered sources re-read on 22 December before the source review became due. Recorded dates and prerequisites unchanged; see the dated review. No applicant eligibility is asserted."
     },
     {
       "id": "efsd-lilly-2027",
@@ -104,10 +104,10 @@
         "https://www.europeandiabetesfoundation.org/help-and-resources/general-regulations/"
       ],
       "next_action": "Check the named applicant's career eligibility and institutional conditions. This is not a general company grant.",
-      "last_verified": "2026-12-17",
-      "updated_at": "2026-12-17T07:03:43Z",
-      "revision": 3,
-      "change": "Official registered sources re-read on 17 December 2026; recorded dates and conditions unchanged. This source renewal does not establish applicant eligibility."
+      "last_verified": "2026-12-22",
+      "updated_at": "2026-12-22T07:00:34Z",
+      "revision": 4,
+      "change": "Official registered sources re-read on 22 December before the source review became due. Recorded dates and prerequisites unchanged; see the dated review. No applicant eligibility is asserted."
     },
     {
       "id": "forte-project-2027",
@@ -1308,6 +1308,26 @@
       "updated_at": "2026-12-20T07:03:37Z",
       "revision": 1,
       "change": "Newly recorded from the official call, already open and now 30 days from its cutoff; not a new opening."
+    },
+    {
+      "id": "almi-ostergotland-digital-ai-2027",
+      "title": "Ostergotland digitalisation and AI development checks 2027",
+      "track": "Regional SME adoption",
+      "geography": "Sweden: operations in Ostergotland county required",
+      "eligibility": "EU-defined SMEs with at least two employees, turnover above SEK 1 million and sound finances. Supports external services for digitalisation/AI adoption. Excludes ongoing application/web development and new digital products where developing such products is the company business model. Own time or work cannot meet the required co-financing.",
+      "deadline": "2027-01-29",
+      "deadline_status": "confirmed",
+      "time_basis": "Date confirmed in the official timeline; cutoff clock and timezone unspecified. Adviser availability until 16:00 is not a submission cutoff.",
+      "opens_on": "2027-01-04",
+      "withdrawn": false,
+      "sources": [
+        "https://www.almi.se/globalassets/regioner/ostergotland/bilder-ostergotland/nyheter-ostergotland/infoblad-utvcheck-dig-2027_intresseanmalan.pdf"
+      ],
+      "next_action": "For eligible regional followers adopting digital tools: contact Almi for interest registration, full general conditions and exact submission cutoff. Check signatory, KYC and de minimis requirements before applying; do not assume eligibility for software-product R&D.",
+      "last_verified": "2026-12-22",
+      "updated_at": "2026-12-22T07:00:34Z",
+      "revision": 1,
+      "change": "Newly recorded upcoming regional support, verified from the two-page official information sheet and visual timeline. Exact cutoff time remains unknown; not a currently open call."
     }
   ]
 }

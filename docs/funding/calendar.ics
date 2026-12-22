@@ -85,9 +85,9 @@ DTEND;VALUE=DATE:20261104
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:767f0a64-e0d3-5878-96f6-1419ed07b5c5
-DTSTAMP:20261217T070343Z
-LAST-MODIFIED:20261217T070343Z
-SEQUENCE:3
+DTSTAMP:20261222T070034Z
+LAST-MODIFIED:20261222T070034Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova Innovativa Startups 2026 — deadline
@@ -97,7 +97,7 @@ DESCRIPTION:Deadline: 2027-01-12T14:00:00+01:00 (confirmed). 14:00 on Swedi
  urnover/balance-sheet and distribution limits. Check all conditions at dec
  ision date.\nWhere: Sweden\nNext: Community opportunity: check company age
   and every eligibility condition before investing application work.\nVerif
- ied: 2026-12-17. Check the official call before relying on this record.\nh
+ ied: 2026-12-22. Check the official call before relying on this record.\nh
  ttps://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
 URL:https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
 DTSTART:20270112T130000Z
@@ -129,9 +129,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:aaf09d13-ad71-5a52-9410-bb7d0d04c320
-DTSTAMP:20261217T070343Z
-LAST-MODIFIED:20261217T070343Z
-SEQUENCE:3
+DTSTAMP:20261222T070034Z
+LAST-MODIFIED:20261222T070034Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova Innovativa Startups 2026 — opens
@@ -141,7 +141,7 @@ DESCRIPTION:Deadline: 2027-01-12T14:00:00+01:00 (confirmed). 14:00 on Swedi
  urnover/balance-sheet and distribution limits. Check all conditions at dec
  ision date.\nWhere: Sweden\nNext: Community opportunity: check company age
   and every eligibility condition before investing application work.\nVerif
- ied: 2026-12-17. Check the official call before relying on this record.\nh
+ ied: 2026-12-22. Check the official call before relying on this record.\nh
  ttps://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
 URL:https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
 DTSTART;VALUE=DATE:20261012
@@ -149,9 +149,9 @@ DTEND;VALUE=DATE:20261013
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:614c5b71-e8a5-5c12-87ee-a786f78a0bac
-DTSTAMP:20261217T070343Z
-LAST-MODIFIED:20261217T070343Z
-SEQUENCE:3
+DTSTAMP:20261222T070034Z
+LAST-MODIFIED:20261222T070034Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EFSD / Novo diabetes research in Europe — deadline
@@ -161,7 +161,7 @@ DESCRIPTION:Deadline: 2027-02-01T12:00:00+01:00 (confirmed). 12:00 CET expl
  rogramme specifies otherwise.\nWhere: Europe and associated countries unde
  r EFSD rules\nNext: Verify host status\, investigator eligibility and perm
  itted company involvement\; do not assume a company-academic consortium is
-  eligible.\nVerified: 2026-12-17. Check the official call before relying o
+  eligible.\nVerified: 2026-12-22. Check the official call before relying o
  n this record.\nhttps://www.europeandiabetesfoundation.org/programmes/prog
  ramme-calls/efsd-and-novo-nordisk-as-programme-for-diabetes-research-in-eu
  rope-call/\nhttps://www.europeandiabetesfoundation.org/help-and-resources/
@@ -197,9 +197,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:688079d1-a84a-5f1c-aa13-9d7f25cf313e
-DTSTAMP:20261217T070343Z
-LAST-MODIFIED:20261217T070343Z
-SEQUENCE:4
+DTSTAMP:20261222T070034Z
+LAST-MODIFIED:20261222T070034Z
+SEQUENCE:5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova future innovative life science solutions — deadline
@@ -211,7 +211,7 @@ DESCRIPTION:Deadline: 2027-02-09T14:00:00+01:00 (confirmed). 14:00 on Swedi
  weden\; check establishment rules for funded parties\nNext: Check the cons
  ortium and each SME against the call. If no annual report has been filed\,
   verify the required certificate from an auditor or authorized accounting
-  consultant.\nVerified: 2026-12-17. Check the official call before relying
+  consultant.\nVerified: 2026-12-22. Check the official call before relying
   on this record.\nhttps://www.vinnova.se/e/utlysning-for-initiering-av-202
  6-01816/framtidens-innovativa-losningar-inom-2026-01895
 URL:https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtid
@@ -245,9 +245,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:f10b839c-60c5-5bd2-b52b-0bb8baaff815
-DTSTAMP:20261217T070343Z
-LAST-MODIFIED:20261217T070343Z
-SEQUENCE:4
+DTSTAMP:20261222T070034Z
+LAST-MODIFIED:20261222T070034Z
+SEQUENCE:5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova future innovative life science solutions — opens
@@ -259,7 +259,7 @@ DESCRIPTION:Deadline: 2027-02-09T14:00:00+01:00 (confirmed). 14:00 on Swedi
  weden\; check establishment rules for funded parties\nNext: Check the cons
  ortium and each SME against the call. If no annual report has been filed\,
   verify the required certificate from an auditor or authorized accounting
-  consultant.\nVerified: 2026-12-17. Check the official call before relying
+  consultant.\nVerified: 2026-12-22. Check the official call before relying
   on this record.\nhttps://www.vinnova.se/e/utlysning-for-initiering-av-202
  6-01816/framtidens-innovativa-losningar-inom-2026-01895
 URL:https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtid
@@ -269,9 +269,9 @@ DTEND;VALUE=DATE:20261002
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:c6b21a00-a919-50fa-a4d6-fea2d36492d8
-DTSTAMP:20261217T070343Z
-LAST-MODIFIED:20261217T070343Z
-SEQUENCE:3
+DTSTAMP:20261222T070034Z
+LAST-MODIFIED:20261222T070034Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EFSD / Lilly Young Investigator Research Award — deadline
@@ -281,7 +281,7 @@ DESCRIPTION:Deadline: 2027-02-15T12:00:00+01:00 (confirmed). 12:00 CET on t
  s and existing EFSD awards.\nWhere: Europe and associated countries under
   EFSD rules\nNext: Check the named applicant's career eligibility and inst
  itutional conditions. This is not a general company grant.\nVerified: 2026
- -12-17. Check the official call before relying on this record.\nhttps://ww
+ -12-22. Check the official call before relying on this record.\nhttps://ww
  w.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-lilly
  -young-investigator-research-award-programme/\nhttps://www.europeandiabete
  sfoundation.org/help-and-resources/general-regulations/
@@ -2799,5 +2799,88 @@ URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
  1/5g-och-automatisering-for-operativ-industrinytta
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:fd8f287f-748b-57ed-8b45-70485e356c92
+DTSTAMP:20261222T070034Z
+LAST-MODIFIED:20261222T070034Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:TIME UNVERIFIED: Ostergotland digitalisation and AI development che
+ cks 2027 — deadline
+DESCRIPTION:Deadline: 2027-01-29 (confirmed). Date confirmed in the officia
+ l timeline\; cutoff clock and timezone unspecified. Adviser availability u
+ ntil 16:00 is not a submission cutoff..\nWho: EU-defined SMEs with at leas
+ t two employees\, turnover above SEK 1 million and sound finances. Support
+ s external services for digitalisation/AI adoption. Excludes ongoing appli
+ cation/web development and new digital products where developing such prod
+ ucts is the company business model. Own time or work cannot meet the requi
+ red co-financing.\nWhere: Sweden: operations in Ostergotland county requir
+ ed\nNext: For eligible regional followers adopting digital tools: contact
+  Almi for interest registration\, full general conditions and exact submis
+ sion cutoff. Check signatory\, KYC and de minimis requirements before appl
+ ying\; do not assume eligibility for software-product R&D.\nVerified: 2026
+ -12-22. Check the official call before relying on this record.\nhttps://ww
+ w.almi.se/globalassets/regioner/ostergotland/bilder-ostergotland/nyheter-o
+ stergotland/infoblad-utvcheck-dig-2027_intresseanmalan.pdf
+URL:https://www.almi.se/globalassets/regioner/ostergotland/bilder-ostergotl
+ and/nyheter-ostergotland/infoblad-utvcheck-dig-2027_intresseanmalan.pdf
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:4675ac68-a281-5a7e-929e-f8537887e3e6
+DTSTAMP:20261222T070034Z
+LAST-MODIFIED:20261222T070034Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Ostergotland digitalisation and AI development checks 2027 — open
+ s
+DESCRIPTION:Deadline: 2027-01-29 (confirmed). Date confirmed in the officia
+ l timeline\; cutoff clock and timezone unspecified. Adviser availability u
+ ntil 16:00 is not a submission cutoff..\nWho: EU-defined SMEs with at leas
+ t two employees\, turnover above SEK 1 million and sound finances. Support
+ s external services for digitalisation/AI adoption. Excludes ongoing appli
+ cation/web development and new digital products where developing such prod
+ ucts is the company business model. Own time or work cannot meet the requi
+ red co-financing.\nWhere: Sweden: operations in Ostergotland county requir
+ ed\nNext: For eligible regional followers adopting digital tools: contact
+  Almi for interest registration\, full general conditions and exact submis
+ sion cutoff. Check signatory\, KYC and de minimis requirements before appl
+ ying\; do not assume eligibility for software-product R&D.\nVerified: 2026
+ -12-22. Check the official call before relying on this record.\nhttps://ww
+ w.almi.se/globalassets/regioner/ostergotland/bilder-ostergotland/nyheter-o
+ stergotland/infoblad-utvcheck-dig-2027_intresseanmalan.pdf
+URL:https://www.almi.se/globalassets/regioner/ostergotland/bilder-ostergotl
+ and/nyheter-ostergotland/infoblad-utvcheck-dig-2027_intresseanmalan.pdf
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
 END:VEVENT
 END:VCALENDAR
