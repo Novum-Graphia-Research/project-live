@@ -37,6 +37,15 @@ These are exploratory records, with differing levels of source access and review
 They are leads for critical assessment, not an audited systematic review. Formal
 examples illustrate assumptions; they do not establish clinical mechanisms.
 
+## A question that travelled
+
+[Continuity of choice](CONTINUITY_OF_CHOICE.md) asks what happens when
+the technology stays the same and a person wants a different life.
+This proposed branch explores delegation, surprise and the possibility
+of changing one's mind. It includes a [short story in Swedish](CONTINUITY_OF_CHOICE.sv.md),
+eight conjectures, reading trails and two synthetic counterexamples.
+It is an invitation to explore, with no change to the engineering programme.
+
 ## Work to date and next steps
 
 We have formulated research questions and competing hypotheses, investigated
