@@ -1,6 +1,6 @@
 # Funding sources and coverage
 
-**Latest source review: 22 December 2026.** The register carries the verification
+**Latest source review: 23 December 2026.** The register carries the verification
 date for each lead. These are discovery sources, not blanket eligibility claims.
 Use official call pages to add deadlines. Never copy a commercial aggregator's
 date without verifying it with the funder.
@@ -54,7 +54,8 @@ artefacts, not just application wording. Read-only assistance and non-GenAI
 automation are treated differently; significant existing generated code must be
 disclosed. A past fund title or development workflow is not evidence of present fit.
 
-The 11 December review screened these leads; they were not rechecked in this pass:
+The 11 December review screened these leads. Arvsfonden and PTS were not
+rechecked in this pass; Sovereign Tech Fund was rechecked on 23 December:
 
 - [Allmanna arvsfonden explicitly excludes research projects](https://www.arvsfonden.se/ansoka/projektstod/krav-for-projektstod/avslagsskal-for-projektstod-och-effektstod).
   A distinct participatory development project would need its own eligible owner,
@@ -65,6 +66,12 @@ The 11 December review screened these leads; they were not rechecked in this pas
   displayed a closed 2023 competition. No new call was verified in that review.
 
 ## Source-review record
+
+The [23 December review](reviews/2026-12-23.md) renews 15 due source checks
+and adds the ShiftSweden transition-lab call. No registered reminder threshold
+passes today. Forte's project-call page is readable again. Both live Horizon
+topic portals remain unreadable; their previous stamps and preliminary dates
+are retained. Draft PR #42 awaits approval; main's feeds remain unchanged.
 
 The [22 December review](reviews/2026-12-22.md) records two 30-day reminders:
 THCS pre-proposals and the Swedish IICS4all parallel gate. It adds a regional

@@ -647,9 +647,9 @@ DTEND;VALUE=DATE:20261014
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:10e55fe4-1f4e-5a5c-8955-335552e797ff
-DTSTAMP:20261218T070140Z
-LAST-MODIFIED:20261218T070140Z
-SEQUENCE:3
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Breakthrough T1D FY27 Innovative Awards — full proposal — deadl
@@ -662,7 +662,7 @@ DESCRIPTION:Deadline: 2027-01-27T17:00:00-05:00 (confirmed). 17:00 Eastern
  eration alone are excluded.\nWhere: US and foreign non-profit/public organ
  izations\nNext: Submit the full proposal directly in RMS360. The RFA lists
   no separate LOI. Check host eligibility\, templates and extra documentati
- on for human-subject research.\nVerified: 2026-12-18. Check the official c
+ on for human-subject research.\nVerified: 2026-12-23. Check the official c
  all before relying on this record.\nhttps://www.breakthrought1d.org/wp-con
  tent/uploads/2026/12/FY27InnovativeRFA.pdf
 URL:https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27Innovati
@@ -1296,9 +1296,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:81328086-a705-5967-a64f-a60a310891d6
-DTSTAMP:20261211T070000Z
-LAST-MODIFIED:20261211T070000Z
-SEQUENCE:1
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Breakthrough T1D Improving Lives: mandatory LOI — deadline
@@ -1309,7 +1309,7 @@ DESCRIPTION:Deadline: 2027-05-06T17:00:00-04:00 (confirmed). 17:00 US Easte
  ing Lives.\nWhere: International eligible research hosts\nNext: Assess str
  ategy fit and host eligibility. LOI approval is required before an invited
   full proposal\; later submission date is not yet verified.\nVerified: 202
- 6-12-11. Check the official call before relying on this record.\nhttps://w
+ 6-12-23. Check the official call before relying on this record.\nhttps://w
  ww.breakthrought1d.org/explore-research/funding-opportunities/\nhttps://ww
  w.breakthrought1d.org/wp-content/uploads/2026/04/GrantHandbook2026.pdf
 URL:https://www.breakthrought1d.org/explore-research/funding-opportunities/
@@ -1342,9 +1342,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:f24a75ea-e930-526f-9e5a-b50db12c2abb
-DTSTAMP:20261211T070000Z
-LAST-MODIFIED:20261211T070000Z
-SEQUENCE:1
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EFSD / Novo Nordisk Foundation Future Leaders — deadline
@@ -1354,7 +1354,7 @@ DESCRIPTION:Deadline: 2027-03-01T12:00:00+01:00 (confirmed). 12:00 midday C
  \; academic career intent and one-award restriction apply.\nWhere: Europe
   and EFSD associated countries\nNext: Check degree-window calculation\, in
  stitutional support and existing EFSD awards before preparing a submission
- .\nVerified: 2026-12-11. Check the official call before relying on this re
+ .\nVerified: 2026-12-23. Check the official call before relying on this re
  cord.\nhttps://www.europeandiabetesfoundation.org/programmes/programme-cal
  ls/efsd-and-novo-nordisk-foundation-future-leaders-award-programme/
 URL:https://www.europeandiabetesfoundation.org/programmes/programme-calls/e
@@ -1388,9 +1388,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:f911913a-72a1-5904-a2dc-554c34036b82
-DTSTAMP:20261211T070000Z
-LAST-MODIFIED:20261211T070000Z
-SEQUENCE:1
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:TIME UNVERIFIED: EASD Rising Star / EFSD Fellowship — deadline
@@ -1400,7 +1400,7 @@ DESCRIPTION:Deadline: 2027-03-15 (confirmed). Date confirmed\; cutoff clock
  D/MSc/MD at the specified reference date\, with extensions\; one-award res
  triction applies.\nWhere: Europe and EFSD associated countries\nNext: Veri
  fy membership\, degree window and institutional documents\; obtain the exa
- ct portal closing time. Do not assume midnight.\nVerified: 2026-12-11. Che
+ ct portal closing time. Do not assume midnight.\nVerified: 2026-12-23. Che
  ck the official call before relying on this record.\nhttps://www.europeand
  iabetesfoundation.org/programmes/programme-calls/easd-rising-star-symposiu
  m-and-efsd-rising-star-fellowship-programme/
@@ -1436,9 +1436,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:706ebac0-a260-527a-9b84-536e14625471
-DTSTAMP:20261211T070000Z
-LAST-MODIFIED:20261211T070000Z
-SEQUENCE:1
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EIC Transition 2027 — deadline
@@ -1449,7 +1449,7 @@ DESCRIPTION:Deadline: 2027-09-14T17:00:00+02:00 (confirmed). 17:00 Brussels
  e associated countries\nNext: Verify eligible prior project\, result right
  s and TRL first. The page still links a 2026 eligible-project list\; check
   the 2027 list and required letter of intent before applying.\nVerified: 2
- 026-12-11. Check the official call before relying on this record.\nhttps:/
+ 026-12-23. Check the official call before relying on this record.\nhttps:/
  /eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en\nhttps://eic
  .ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?fi
  lename=EIC-2027-Work-Programme.pdf
@@ -1526,9 +1526,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:0c2e7f38-0df9-5285-b696-967db43980b1
-DTSTAMP:20261211T070000Z
-LAST-MODIFIED:20261211T070000Z
-SEQUENCE:1
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EIC Accelerator full-proposal batch 2027-03-17 — deadline
@@ -1537,7 +1537,7 @@ DESCRIPTION:Deadline: 2027-03-17T17:00:00+01:00 (confirmed). 17:00 Brussels
  st Track/Plug-In route\; see the short-proposal record.\nWhere: EU and eli
  gible associated-country applicants\nNext: Confirm admission to the full s
  tage and current portal requirements before choosing this batch.\nVerified
- : 2026-12-11. Check the official call before relying on this record.\nhttp
+ : 2026-12-23. Check the official call before relying on this record.\nhttp
  s://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
 URL:https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
 DTSTART:20270317T160000Z
@@ -1569,9 +1569,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:cc79ad6f-65ab-50cc-9c9e-aa0a73c5d6a7
-DTSTAMP:20261211T070000Z
-LAST-MODIFIED:20261211T070000Z
-SEQUENCE:1
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EIC Accelerator full-proposal batch 2027-09-01 — deadline
@@ -1580,7 +1580,7 @@ DESCRIPTION:Deadline: 2027-09-01T17:00:00+02:00 (confirmed). 17:00 Brussels
  st Track/Plug-In route\; see the short-proposal record.\nWhere: EU and eli
  gible associated-country applicants\nNext: Confirm admission to the full s
  tage and current portal requirements before choosing this batch.\nVerified
- : 2026-12-11. Check the official call before relying on this record.\nhttp
+ : 2026-12-23. Check the official call before relying on this record.\nhttp
  s://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
 URL:https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
 DTSTART:20270901T150000Z
@@ -1612,9 +1612,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:ef09091f-fb35-5669-a7ee-85af5a2b0a88
-DTSTAMP:20261211T070000Z
-LAST-MODIFIED:20261211T070000Z
-SEQUENCE:1
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EIC Accelerator full-proposal batch 2027-11-04 — deadline
@@ -1623,7 +1623,7 @@ DESCRIPTION:Deadline: 2027-11-04T17:00:00+01:00 (confirmed). 17:00 Brussels
  st Track/Plug-In route\; see the short-proposal record.\nWhere: EU and eli
  gible associated-country applicants\nNext: Confirm admission to the full s
  tage and current portal requirements before choosing this batch.\nVerified
- : 2026-12-11. Check the official call before relying on this record.\nhttp
+ : 2026-12-23. Check the official call before relying on this record.\nhttp
  s://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
 URL:https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
 DTSTART:20271104T160000Z
@@ -1733,9 +1733,9 @@ DTEND;VALUE=DATE:20270604
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:056eabc4-832e-5374-909f-c88ce84526a3
-DTSTAMP:20261218T070009Z
-LAST-MODIFIED:20261218T070009Z
-SEQUENCE:3
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:TIME UNVERIFIED: Swedish Research Council clinical treatment studie
@@ -1748,7 +1748,7 @@ DESCRIPTION:Deadline: 2027-02-09 (confirmed). Date confirmed by upcoming ca
  7 administering-organization rules await full call\nNext: Prepare institut
  ional and regional support for direct full submission\; recheck full 2027
   eligibility and cutoff clock when the call opens on 5 January.\nVerified:
-  2026-12-18. Check the official call before relying on this record.\nhttps
+  2026-12-23. Check the official call before relying on this record.\nhttps
  ://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-
  studie-inom-behandlingsforskning.html\nhttps://www.vr.se/aktuellt/nyheter/
  nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlings
@@ -1786,9 +1786,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:5c618d38-6a01-5d49-a6d2-7e78e60a9fcf
-DTSTAMP:20261218T070009Z
-LAST-MODIFIED:20261218T070009Z
-SEQUENCE:3
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Swedish Research Council clinical treatment studies 2027 — opens
@@ -1800,7 +1800,7 @@ DESCRIPTION:Deadline: 2027-02-09 (confirmed). Date confirmed by upcoming ca
  7 administering-organization rules await full call\nNext: Prepare institut
  ional and regional support for direct full submission\; recheck full 2027
   eligibility and cutoff clock when the call opens on 5 January.\nVerified:
-  2026-12-18. Check the official call before relying on this record.\nhttps
+  2026-12-23. Check the official call before relying on this record.\nhttps
  ://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-
  studie-inom-behandlingsforskning.html\nhttps://www.vr.se/aktuellt/nyheter/
  nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlings
@@ -1813,9 +1813,9 @@ DTEND;VALUE=DATE:20270106
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:576b7cd7-3581-5212-ab24-e9a7acd67cd4
-DTSTAMP:20261218T070009Z
-LAST-MODIFIED:20261218T070009Z
-SEQUENCE:3
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health IICS4all 2027 — international pre-proposal — deadlin
@@ -1829,7 +1829,7 @@ DESCRIPTION:Deadline: 2027-01-14T12:00:00+01:00 (confirmed). 12:00 CET expl
  m trial scope and every national rule. Swedish applicants must notify the
   VR national contact before consortium submission and also submit Prisma b
  y 21 January. Breakthrough T1D applicants must confirm eligibility before
-  submission.\nVerified: 2026-12-18. Check the official call before relying
+  submission.\nVerified: 2026-12-23. Check the official call before relying
   on this record.\nhttps://era4health.eu/calls/iics4all2027.php\nhttps://er
  a4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf\nhttps://era4health.eu
  /calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf\nhttps://www.vr.se/s
@@ -1865,9 +1865,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:3284d53d-62cb-561b-b512-c8a7b044db0c
-DTSTAMP:20261218T070009Z
-LAST-MODIFIED:20261218T070009Z
-SEQUENCE:3
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health IICS4all 2027 — international pre-proposal — opens
@@ -1880,7 +1880,7 @@ DESCRIPTION:Deadline: 2027-01-14T12:00:00+01:00 (confirmed). 12:00 CET expl
  m trial scope and every national rule. Swedish applicants must notify the
   VR national contact before consortium submission and also submit Prisma b
  y 21 January. Breakthrough T1D applicants must confirm eligibility before
-  submission.\nVerified: 2026-12-18. Check the official call before relying
+  submission.\nVerified: 2026-12-23. Check the official call before relying
   on this record.\nhttps://era4health.eu/calls/iics4all2027.php\nhttps://er
  a4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf\nhttps://era4health.eu
  /calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf\nhttps://www.vr.se/s
@@ -1892,9 +1892,9 @@ DTEND;VALUE=DATE:20261028
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:c1153813-35f4-5e92-8fe9-1bf7b45413c4
-DTSTAMP:20261218T070009Z
-LAST-MODIFIED:20261218T070009Z
-SEQUENCE:2
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health IICS4all 2027 — Swedish parallel pre-proposal — dead
@@ -1907,7 +1907,7 @@ DESCRIPTION:Deadline: 2027-01-21T14:00:00+01:00 (confirmed). 14:00 Swedish
  e international submission by 14 January. Submit matching Prisma applicati
  on by 21 January. Check responsible-internationalisation attestation and h
  ost guidance\, single-consortium and grant-overlap restrictions.\nVerified
- : 2026-12-18. Check the official call before relying on this record.\nhttp
+ : 2026-12-23. Check the official call before relying on this record.\nhttp
  s://era4health.eu/calls/iics4all2027.php\nhttps://era4health.eu/calls/docs
  /ERA4Health_CallText_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health
  _JTC9_guidelines-applicants.pdf\nhttps://www.vr.se/soka-finansiering/utlys
@@ -1944,9 +1944,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:a49e7d62-c766-5fa7-9528-7a72e9f1c4b2
-DTSTAMP:20261218T070009Z
-LAST-MODIFIED:20261218T070009Z
-SEQUENCE:2
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health IICS4all 2027 — Swedish parallel pre-proposal — open
@@ -1959,7 +1959,7 @@ DESCRIPTION:Deadline: 2027-01-21T14:00:00+01:00 (confirmed). 14:00 Swedish
  e international submission by 14 January. Submit matching Prisma applicati
  on by 21 January. Check responsible-internationalisation attestation and h
  ost guidance\, single-consortium and grant-overlap restrictions.\nVerified
- : 2026-12-18. Check the official call before relying on this record.\nhttp
+ : 2026-12-23. Check the official call before relying on this record.\nhttp
  s://era4health.eu/calls/iics4all2027.php\nhttps://era4health.eu/calls/docs
  /ERA4Health_CallText_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health
  _JTC9_guidelines-applicants.pdf\nhttps://www.vr.se/soka-finansiering/utlys
@@ -2882,5 +2882,79 @@ URL:https://www.almi.se/globalassets/regioner/ostergotland/bilder-ostergotl
  and/nyheter-ostergotland/infoblad-utvcheck-dig-2027_intresseanmalan.pdf
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:81b7ed19-3cc0-53a7-b554-de15d93fdf71
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Vinnova ShiftSweden: innovation projects in transition labs — dea
+ dline
+DESCRIPTION:Deadline: 2027-03-08T14:00:00+01:00 (confirmed). 14:00 on Swedi
+ sh call\, interpreted as Europe/Stockholm CET..\nWho: At least two legal e
+ ntities\, including a needs owner\; Swedish coordinator. Digital-tool proj
+ ects must address built environment and mobility. Individuals and sole tra
+ ders excluded\; consultancy/licence costs capped at 20% per organization.\
+ nWhere: Sweden\; funded foreign participants need a Swedish establishment\
+ nNext: Confirm lab fit and needs owner. Direct full application\, no separ
+ ate LOI listed. Check templates\, SME/aid declarations and the separate pu
+ blic project-summary requirement.\nVerified: 2026-12-23. Check the officia
+ l call before relying on this record.\nhttps://www.vinnova.se/e/utlysning-
+ 2024-01497/innovationsprojekt-i-omstallningslabb-2026-04251
+URL:https://www.vinnova.se/e/utlysning-2024-01497/innovationsprojekt-i-omst
+ allningslabb-2026-04251
+DTSTART:20270308T130000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:3748e49a-b2f4-5305-8bf6-8f1890994407
+DTSTAMP:20261223T070242Z
+LAST-MODIFIED:20261223T070242Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Vinnova ShiftSweden: innovation projects in transition labs — ope
+ ns
+DESCRIPTION:Deadline: 2027-03-08T14:00:00+01:00 (confirmed). 14:00 on Swedi
+ sh call\, interpreted as Europe/Stockholm CET..\nWho: At least two legal e
+ ntities\, including a needs owner\; Swedish coordinator. Digital-tool proj
+ ects must address built environment and mobility. Individuals and sole tra
+ ders excluded\; consultancy/licence costs capped at 20% per organization.\
+ nWhere: Sweden\; funded foreign participants need a Swedish establishment\
+ nNext: Confirm lab fit and needs owner. Direct full application\, no separ
+ ate LOI listed. Check templates\, SME/aid declarations and the separate pu
+ blic project-summary requirement.\nVerified: 2026-12-23. Check the officia
+ l call before relying on this record.\nhttps://www.vinnova.se/e/utlysning-
+ 2024-01497/innovationsprojekt-i-omstallningslabb-2026-04251
+URL:https://www.vinnova.se/e/utlysning-2024-01497/innovationsprojekt-i-omst
+ allningslabb-2026-04251
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
 END:VEVENT
 END:VCALENDAR
