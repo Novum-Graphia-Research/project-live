@@ -1,55 +1,70 @@
-# Vem bestämmer när telefonen är tyst?
+# Det blev inget piano. Det blev ett band.
 
-**Project LIVE · Samtalsunderlag på svenska · 23 december 2026**
+*En påhittad historia från Project LIVE. Läs gärna replikerna högt.*
 
-Det här är ett påhittat exempel. Vi vill veta om frågan är värd att undersöka
-tillsammans med personer som lever med demens. Inget försök har genomförts.
+– Hej, det är Vera på Musikboden. Letar du fortfarande efter ett piano?
 
-## En cykelverkstad ringer två gånger
+– Nej, du … Spelar du fortfarande trummor?
 
-Du har valt att låta telefonen tacka nej till alla säljsamtal.
-Det är skönt att slippa avbryta det du håller på med.
+– När grannarna är bortresta. Hur så?
 
-En cykelverkstad ringer för att sälja ett serviceavtal.
-Telefonen är tyst. Precis som du ville.
+– Vad gör du på lördag?
 
-Nästa vecka behöver du laga cykeln. Du ber samma verkstad ringa
-med ett prisförslag. De ringer från samma nummer. Telefonen tolkar
-prisförslaget som ett säljsamtal och är tyst igen.
+## Vi tar det en gång till
 
-**Första gången fick du vara i fred. Andra gången blev du utan ett samtal
-du hade bett om. Hur skulle du vilja ha det?**
+I går bad jag min telefon att tacka nej till alla säljsamtal.
+I dag ringer Vera. Telefonen gör precis som jag har bett den.
 
-## Vad vill du själv ha kvar?
+Det blir tyst.
 
-Du kanske vill släppa fram ett enda samtal från verkstaden.
-Du kanske hellre vill få ett meddelande och själv ringa upp när det passar.
-Någon annan vill svara på allt och bara få hjälp att avsluta samtalet.
+Det lustiga är att Vera inte hade en aning om att vi behövde en trummis.
+Jag hade själv glömt att hon spelade. Det slog mig först när jag hörde
+hennes röst.
 
-Och om du har bett en närstående hjälpa dig med telefonen,
-hur vill du göra den dag ni tycker olika?
+**Hur skulle jag ha kunnat be telefonen göra ett undantag för en idé
+som jag inte hade fått än?**
 
-Tänk om du måste gå igenom varje samtal som telefonen har stoppat
-för att vara säker på att du inte har missat något. Hur mycket lugn
-har du då fått tillbaka?
+## Men vänta lite
 
-## Tre frågor att börja med
+Tänk om jag satt vid pianot och höll på att skriva klart en låt när
+Vera ringde. Vi har redan en trummis. Nu behöver vi en låt till på lördag.
 
-1. Vilket samtal skulle du helst av allt slippa missa?
-2. Hur skulle du vilja upptäcka och rätta till ett misstag? Vem får hjälpa till?
-3. Om telefonen stör dig mindre, vad får du då mer tid eller ro till?
+Den här gången var det kanske tack vare tystnaden som det blev musik.
 
-Det går också bra att säga att exemplet är fel. Vilken situation skulle vi
-börja med i stället?
+Och jag kanske helt enkelt vill vara i fred. Måste jag ha något så
+märkvärdigt som en låt på gång för att få det?
 
-## Varför frågar ett diabetesprojekt om telefoner?
+## Nu får du ändra på historien
 
-[Project LIVE](../../README.md) började med diabetes. Vi undersöker hur
-människor lär sig att leva med teknik och vad som händer när stödet förändras.
-Ibland märker man först när en rutin försvinner hur mycket den betydde.
+Du kan ge telefonen en enda replik. Vad ska den säga till Vera?
 
-Vi vill undersöka om en människa kan bli mer självständig genom att förlita
-sig mer på teknik. Vi kan börja med att fråga hur lätt det är att ändra
-ett tidigare val och få ändringen att fungera i vardagen.
+Eller ge Vera en bättre idé. Hon kanske ska göra något helt annat än
+att ringa. Du får gärna stryka både pianot och telefonen.
 
-[Läs forskningsförslaget och källorna på engelska](CONTINUITY_OF_CHOICE.md).
+Om en vän hjälper dig att ordna det som du vill ha det, vad ska vara
+lätt att ändra den dag ni tycker olika? Vad vill du slippa tänka på
+över huvud taget?
+
+## Hur hamnade ett diabetesprojekt i en musikaffär?
+
+Project LIVE började med diabetes. Föreställ dig två kvällar. Den ena
+går åt till att få allt kring middagen att fungera. Den andra sitter
+du kvar vid bordet med en vän och skissar på en uppfinning som skulle
+göra livet med diabetes lättare.
+
+Du har tänkt på diabetes precis lika länge båda kvällarna.
+Ändå skulle du kanske bara vilja ha den ena kvällen tillbaka.
+
+Vi undrar vad man blir fri att göra när man kan lämna över en del av
+vardagen till någon eller något man litar på. Och vad man behöver
+kunna ta tillbaka.
+
+Vi vill gärna att personer som lever med demens ska kunna ändra på
+själva frågan. Vilken historia skulle vara roligare eller viktigare
+att börja med?
+
+*Det här är ett samtalsunderlag. Inga försök har gjorts. Den som tagit
+initiativet arbetar också kommersiellt med telefonstöd. Använd gärna
+påhittade exempel om du skriver offentligt.*
+
+[Åtta teser att säga emot och läsning på engelska](CONTINUITY_OF_CHOICE.md)

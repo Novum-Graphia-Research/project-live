@@ -1,256 +1,214 @@
-# When the phone stays quiet, whose choice is it?
+# We nearly sold a piano. We started a band instead.
 
-**Project LIVE · Exploratory methods note · 23 December 2026**
+**Continuity of choice · A proposed research branch of Project LIVE · 23 December 2026**
 
-[Short discussion guide in Swedish](CONTINUITY_OF_CHOICE.sv.md) ·
-[Research programme](RESEARCH_PROGRAMME.md) ·
-[Requirements R00 and R04](../requirements/LEDGER.md)
+[På svenska](CONTINUITY_OF_CHOICE.sv.md) · [Research programme](RESEARCH_PROGRAMME.md) ·
+[Why this belongs here](../requirements/LEDGER.md)
 
-A bicycle shop calls to sell a service plan. The person has asked for all
-sales calls to be declined. The phone stays quiet. A week later the person
-asks the same shop to call with a price for a repair. The shop calls from
-the same number. The filter treats the quote as a sales call. The phone
-stays quiet again.
+> "Hello, it's Vera from the music shop. Are you still looking for a piano?"
+>
+> "No. Hang on. Do you still play drums?"
+>
+> "On a good day."
+>
+> "What are you doing on Saturday?"
 
-The first silence protected an afternoon. The second may have cost someone
-the use of their bicycle. A target of more blocked calls rewards both equally.
+Yesterday I asked the phone to spare me every sales call. Give it perfect
+hearing, perfect judgement about sales and impeccable manners. Run the
+scene again.
 
-**Can a person rely more on a system and gain more control over everyday
-life?** One test is whether the support still works when the person wants
-something different. Another is whether they can spend the time it frees
-on something they value.
+The band never forms.
 
-This fictional case invites criticism of a research question. We have run
-no study and used no call records. The worked example uses invented counts.
-Published study sizes are attributed below.
-There is no claim of benefit, diagnostic use or decision-making authority.
+Now give me back my quiet afternoon. I was halfway through writing a song
+when Vera called. In this version the band already exists. What we need
+for Saturday is a song.
 
-## What carries over from diabetes?
+**Which future did the phone protect?** Both stories are invented. The
+strange thing about the first one is that Vera had no invitation in her
+pocket. *I* came up with it while speaking to her. There was nothing in
+the incoming call for a better classifier to find.
 
-The [LIVE programme](RESEARCH_PROGRAMME.md) asks what a person learns to do
-with a particular technology and what survives a change in its cues or
-protection. Consider a familiar display that lets someone recognise when
-they can return to an activity. After an update, more frequent checking
-could reflect a missing cue, a deliberate learning strategy or reduced
-trust. A count of checks cannot distinguish them.
+## The question we want to live with for a while
 
-A phone filter offers a harder version of the measurement problem. If the
-system removes every opportunity to notice an error, a person may have
-nothing to report. Asking them to inspect every decision would recreate the
-work they chose to delegate. **How can we find out whether the arrangement
-serves them without making them supervise it?**
+What becomes possible for a person when they can put a recurring demand
+out of mind? What might quietly become impossible? And can they change
+the arrangement in time to do something about it?
 
-The common object of study is a person, a valued activity and a particular
-arrangement of support. Diabetes outcomes and the consequences of missed
-contact need separate evidence. A missed call cannot diagnose cognitive
-change. Losing a cue or a protection can change what someone can do even
-when their own abilities are unchanged.
+Call this **continuity of choice** for now. I can hand something over,
+get on with my life and still have a workable way to keep, change or end
+the arrangement when it matters to me. I can invite help with any of
+those steps. The most interesting choice may be one I had no reason to
+imagine when I made the original arrangement.
 
-## Three different questions about the same call
+A telephone gives us a small world in which to play with these questions.
+They survive the removal of the telephone. Try them with a familiar bus
+route, a family calendar, a shared glucose display, or a neighbour who
+has always done the talking at the garage. They survive a change of
+diagnosis too. Nobody owes an explanation of their health in order to
+ask for peace and quiet.
 
-| Question | What could answer it? | What could still be wrong? |
-| --- | --- | --- |
-| Did the system follow the standing instruction? | Compare the action with the rule and exceptions available at that moment. | The instruction may have become a poor fit. |
-| Did the outcome suit the person on this occasion? | A separately expressed wish about this contact, including a wish to defer or delegate. | The system may have had no way to know that wish. |
-| Could the person change the next outcome? | Observe an attempted exception, cancellation or correction and the next matched case. | A helper may have had to take over, or a one-off exception may persist. |
+### Why a diabetes project?
 
-Keep a dated account of the original choice, information available at the
-decision, action, subsequent interpretation and repair. A later explanation
-can reveal a mismatch without changing what was knowable earlier. Record
-who chose the rule, who entered it and who can undo it. These can be three
-different people.
+Living with diabetes can make a person unusually attentive to the traffic
+between body, tools, surroundings and thought. Suppose a new arrangement
+makes it possible to accept an invitation to dinner without first running
+through a long mental rehearsal. Suppose it also makes an unplanned change
+of venue depend on the presence of one particular person. How much freedom
+came back? Who can rearrange the evening?
 
-### A limit on what the system can infer
+There is a second possibility. A person might choose to spend the time
+they freed thinking *more* about diabetes, out of curiosity, inventing
+something, helping a friend. Treat every minute on the subject as a loss
+and we would call that a failure. [The third expedition](choice/03_FORGETTING.md)
+starts there.
 
-Imagine two versions of the second call. The number, the phrase “I have a
-price for you” and every input available to the filter are identical.
-In one version the person requested a quote in the shop. In the other
-the offer is unsolicited. Assume the person wants opposite outcomes.
+LIVE asks how capabilities grow in the relationship between a person and
+a system and what survives a change in that relationship. This branch
+turns the question around. **What if the system stays exactly the same
+and the person wants a different life?** Can the arrangement make room
+for that? Can it help the person discover what they might want next?
 
-Any rule that sees only those inputs must make the same choice in both
-versions, or draw from the same distribution of choices. With equally
-weighted versions and only two actions, connect or decline, expected
-agreement is exactly one half. That is a property of the constructed pair.
-It says nothing about how often these cases occur.
+## Eight bets we are prepared to lose
 
-A one-use invitation changes the available information. Offering a message
-instead changes the possible actions. Asking for clarification has a cost.
-Test these separately before attributing improvement to better recognition
-of the caller's words. A caller saying they were invited cannot establish
-the person's wish.
+These are conjectures. Each gets an opponent and a way to surprise us.
+The short names are handles for conversation. Nobody has to accept the
+whole set.
 
-## What existing work changes about the design
+### 1. Dependence can buy independence
 
-This targeted reading draws on telephone use, everyday decisions, assistive
-technology and diabetes. It is selective and makes no priority claim.
+When recurring help is dependable and can be redirected, relying on it
+more may let someone initiate more activities without asking another
+person's permission. Compare a person starting a new outing, conversation
+or plan under two arrangements. Keep reliability and chosen companionship
+in view. If the gain follows an available companion regardless of who can
+redirect the help, the companionship account wins. If needing the helper's
+permission increases, report that cost even when outings increase.
+[Walking and outbound calls](choice/02_DUET.md) give us a place to start.
 
-- [Nygård and Starkhammar, 2003](https://pubmed.ncbi.nlm.nih.gov/12919458/)
-  (abstract). Interviews and observations with ten people with dementia
-  living alone described strategies involving habits, familiar places and
-  help from others. Let people use their own cues. A modern call filter
-  poses different tasks from those observed.
-- [Samsi and Manthorpe, 2013](https://pubmed.ncbi.nlm.nih.gov/23510662/)
-  (abstract). Interviews with twelve pairs over a year described shifts in
-  who made everyday decisions. Ask about each decision separately.
-  [Wilkins et al., 2022](https://pubmed.ncbi.nlm.nih.gov/34498322/)
-  (abstract) found substantial stability in preferences across 48 pairs
-  alongside differences between personal and proxy ratings. Include stable
-  choices and keep both accounts distinct.
-- [Scottish Trading Standards project report](https://www.tnlcommunityfund.org.uk/media/insights/documents/Call-Blocking-Report-FINAL.pdf?focal=none&mtime=20220426150822)
-  (management summary and call blocking technology section). Three councils
-  describe a programme covering 840 households, with caller screening or
-  trusted numbers and a route through a helper. This supplies a practical
-  comparator. The blocking figures cannot tell us which wanted contacts
-  went missing or who could reverse a decision.
-- [Gathercole et al., ATTILA, 2021](https://www.ncbi.nlm.nih.gov/books/NBK568839/)
-  (scientific summary). Among 495 people randomised to broader or limited
-  technology packages, the adjusted comparison found no clear extension of
-  time living outside a care home. Participant and proxy quality-of-life
-  analyses differed. Avoid extrapolating from an isolated task to independent
-  living. This trial evaluated packages of support.
-- [Kovatchev et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12055975/)
-  (trial abstract). A diabetes study combined simulation replay and changes
-  to automated delivery settings. Here we borrow the idea of revisiting a past event
-  with one detail changed. The trial supplies no evidence about telephone
-  support or transfer between these settings.
+### 2. Understanding can open a door that was already there
 
-## Proposed first step with people living with dementia
+If I mistakenly think every private review is shared, a truthful explanation
+alone could make an unused option available to me in practice. Ask whether
+I can anticipate a new case and choose a different course. Compare a map,
+an actual change of access, both and neither. If predictions improve and
+action remains impossible until somebody changes the arrangement, stop
+trying to teach me the map. [Information and practical help](choice/03_FORGETTING.md)
+can have different effects.
 
-Following [Alzheimer Europe's public involvement guidance](https://www.alzheimer-europe.org/research/public-involvement?language_content_entity=en),
-invite people with lived experience to shape the question before deciding
-whether to run a study. Offer paid roles, accessible formats, breaks, chosen
-communication support and a way to contribute without a family member.
-Invite people who prefer ordinary calls or have stopped using a filter.
+### 3. Protection can bring strangers back
 
-Start with “Which call would you most regret missing?” Ask what a good
-day looks like, which work someone would gladly hand over and what they
-would always want to decide themselves. Let contributors replace the bicycle
-story, reject the proposed comparisons and name a harm that should stop the
-work. Return an accessible record of what changed and where opinions differ.
-Involvement in design gives no permission to use a person's story as data.
+For people who already avoid unfamiliar numbers and would like some new
+contacts, a credible way to decline a pitch could increase wanted
+conversations begun or accepted. Contrast reassurance alone, a caller
+who changes their routine and a phone that screens. An easier way to call
+back might do all the work. If only reported confidence changes, retire
+the claim about contact. If somebody wanted quiet and got it, use their
+goal. [Start before the first ring](choice/01_ANSWERING.md).
 
-## A possible offline comparison
+### 4. A refusal has a size
 
-If contributors consider the question useful, begin with paper cards or
-scripted audio in a clearly fictional exercise. Agree accessible ways of
-answering, declining, asking for help and stopping. A person can choose to
-delegate the whole task. Confirm whether that remains their preference
-without requiring an unaided demonstration.
+Some arrangements force me to give up a whole conversation to refuse
+one proposal. Where these purposes travel together, letting the other
+party separate them early should preserve more wanted contact at the
+same level of unwanted exposure. Try ordinary courtesy first. If purposes
+rarely mix, separation comes too late or an extra step loses the contact,
+the prediction may be useless. [The first paper world](choice/04_PAPER_WORLDS.md)
+sets an exact limit under deliberately narrow assumptions.
 
-**Prediction to challenge.** Compared with editing a standing list, a
-one-call exception will make it easier to receive a requested quote and
-then decline a later offer without further editing. The same feature may
-fail if the calls come in the opposite order. Either effect could disappear
-if people already handle this well with messages.
+### 5. A choice can be born inside the thing we remove
 
-**First separate the ability to express a choice from automatic detection.**
-Use the same scripted description of each incoming call across conditions.
-No classifier or caller authentication is being tested.
+A person sometimes invents a new goal in an encounter. Give two fictional
+characters identical information as a message or as a conversation they
+can redirect. Allow either to propose an entirely new activity. Look for
+mutually welcome ideas that neither had written down beforehand. If a
+quiet message prompts as many new ideas and fewer unwanted demands, the
+conversation may have no special advantage. A later story about a lost band
+cannot prove one would have formed. [The duet](choice/02_DUET.md) asks
+who gets the first line.
 
-| Arrangement | What the person can do | What the comparison can reveal |
-| --- | --- | --- |
-| Ordinary handling | Use their preferred routine, including voicemail, ignoring a call or chosen help. | Existing work and useful strategies a new service might displace. |
-| Simple filter | Use a standing list, edit it and route unfamiliar callers to a message. | How far readily available controls get us. |
-| Same filter plus one exception | Invite one return call and then revert to the standing rule. Keep all other controls. | Whether a temporary choice helps enough to justify remembering and maintaining it. |
+### 6. The shape of free time matters
 
-Offer equivalent support and practice in each condition. Rotate order and
-use matched stories with different callers. Keep any standing rule in
-view if the person wants it. Record the help used. For each arrangement,
-include these contrasts.
+With the same total minutes available, a stretch long enough to get started
+may increase the chance that a valued activity begins. Look for starts,
+abandoned starts and tasks that fit small gaps. If a bookmark eliminates
+the difference, restoring context might matter more than protecting a
+long stretch. If scattered moments work better, find out for which tasks.
+[Move two interruptions](choice/04_PAPER_WORLDS.md).
 
-1. **Keep the choice.** Repeat an unwanted offer and an ordinary wanted
-   contact. Include someone who chooses to take a sales call.
-2. **Change the choice.** Hold the number fixed. Request a quote, then
-   present a second, unsolicited offer after the expected callback. Check
-   both delivery of the quote and expiry of the exception. In a separate
-   version the unsolicited offer arrives first. This tests whether “the next
-   call from this number” captures what the person meant. Also try cancelling
-   an invitation before either call.
-3. **Change the support.** Keep the wish fixed. Move one familiar control in
-   the mock interface. Separately, show a version where the exception has
-   disappeared. Include an unchanged repeat. Distinguish finding a control
-   from losing a function.
-4. **Recover.** Use an agreed way to flag a missed call. First allow time for
-   the person to notice it without a researcher prompt. Record prompted
-   and unprompted recovery separately. Can the person reach the fictional
-   shop in time and restore the arrangement? Ask what effort this cost.
-   Offer a later unfamiliar example to separate initial difficulty from
-   recovery. Keep voluntary withdrawal distinct from unsuccessful attempts.
+### 7. A successful handoff can erase its own warning signs
 
-A vignette about a helper wanting stricter limits should allow the person
-to disagree privately. Do not let a past setting, a helper's preference,
-silence or difficulty using an interface settle a conflict. Pause if the
-person objects or the intended choice is unclear. How to resolve contested
-authority in real life remains outside this proposal.
+When a system hides a mistake and the caller stops trying, later logs
+can look better as the relationship deteriorates. In a paper story, hold
+the first miss fixed and vary whether the caller retries. Compare the
+visible record with an independent deck of intended attempts. If another
+ordinary route reliably exposes and repairs the miss before it matters,
+this mechanism loses force. A permanent audit by the person could erase
+the benefit of delegating. [What we can count](CHOICE_METHODS.md) sets
+limits even when every attempt is known.
 
-## What to count and what to leave unknown
+### 8. The next decision is an outcome of this one
 
-For a scripted task the assigned goal tests execution. In a separate
-open-choice task the person supplies the goal. Keep those results separate.
-A researcher may know the desired outcome from a private choice card while
-the simulated filter sees only the inputs available to it. Allow a new
-choice at any point and keep its timing. Use an independent list
-of all scripted attempts, including those for which the phone would show
-nothing. Agree a small random sample of quiet outcomes to revisit after
-the exercise. Label retrospective views separately. Compare against a
-round without advance questions to see whether asking changes the routine.
-Reporting and review time count as work.
+A reversible exception may let someone try something new **because**
+they expect it will be easy to go back. Give a character the same
+opportunity with an automatic return, an editable standing rule or trusted
+help. Ask about trying it before testing whether reversal works. Then swap
+the order of two calls. If the simple arrangement gives equal willingness,
+fewer errors and less upkeep, keep it. If somebody deliberately prefers a
+durable commitment, easy reversal may defeat its purpose.
+[Support, commitment and control](choice/05_FRONTIER.md) complicate this bet.
 
-| Report for each arrangement | Denominator or comparison |
+## The game we have not solved
+
+Two people can hear the piano story and give opposite answers. One wants
+the phone to stay quiet even if it costs them a band. The other wants a
+way for an interesting stranger to get through. Both can change their
+minds before Saturday.
+
+Let a third person play the phone. Give them one sentence to say to the
+caller. Let a fourth play the music shop. They can change the way the shop
+does business. Now take the phone off the table. Which problem remains?
+
+A last move. Somebody says, "Why do I need to be reachable by anybody
+just because once in a lifetime I might meet a drummer?" Keep that
+objection on the page. A commitment to quiet can itself make a new life
+possible. A person is entitled to let opportunities go.
+
+## Where to wander next
+
+| If you are curious about… | Start here |
 | --- | --- |
-| Wanted contact missed by the person's deadline | All known wanted contacts, including those never presented |
-| Unwanted interruption | All known unwanted contacts, including repeat attempts |
-| Change carried through | All requested changes, including attempts that could not start. Check the next call and the one after it. |
-| Unclear outcome | All opportunities. Show unknown wishes, ambiguous actions and unobserved follow-up separately. |
-| Work and freedom | By person and helper, report interruptions, effort, setting changes, repair time and any valued activity enabled or lost. |
+| The person who no longer answers | [1 · Before the first ring](choice/01_ANSWERING.md) |
+| The pleasure of doing something together, including disagreeing | [2 · Who gets to start the duet?](choice/02_DUET.md) |
+| Whether forgetting something can be a success | [3 · The next thought](choice/03_FORGETTING.md) |
+| What the best possible phone still cannot do | [Two small worlds you can run](choice/04_PAPER_WORLDS.md) |
+| Who already thought of this and what we still haven't read | [4 · Neighbours, search notes and ten open trails](choice/05_FRONTIER.md) |
+| The original shop, its two calls and a possible later comparison | [Methods shelf](CHOICE_METHODS.md) |
 
-**Worked example.** Of ten fictional calls, four were known to be wanted.
-Three arrived in time. Of four known unwanted calls, one interrupted the
-person. The remaining two were silently declined without further contact.
-The person's wishes for those two are unknown.
+## Where the family resemblance comes from
 
-Report one missed contact out of four known wanted calls, one
-interruption out of four known unwanted calls and two unknowns out of ten.
-If both unknown calls were wanted, the missed fraction becomes three in
-six. If neither was wanted it stays one in four. These are bounds under
-those assumptions, with no estimate of real-world rates.
+The starting points are [R00 and R04](../requirements/LEDGER.md). We borrow
+the habit of separating what was knowable then from what we learn later
+from [#2](https://github.com/Novum-Graphia-Research/project-live/pull/2),
+and of trying an idea on a small synthetic example from
+[#9](https://github.com/Novum-Graphia-Research/project-live/pull/9).
+The wider excursions and open ends follow
+[#22](https://github.com/Novum-Graphia-Research/project-live/pull/22) and
+[#23](https://github.com/Novum-Graphia-Research/project-live/pull/23).
+[Relational capability](https://github.com/Novum-Graphia-Research/project-live/pull/27)
+and [coupled disturbances](https://github.com/Novum-Graphia-Research/project-live/pull/28)
+inspired the two ways we change the story while holding its totals still.
+Compare [transfer](https://github.com/Novum-Graphia-Research/project-live/pull/43)
+and [whose time returns](https://github.com/Novum-Graphia-Research/project-live/pull/44).
+These links record intellectual debts. Proposals retain their own status.
 
-For the exception comparison, report paired scenarios where the person
-wanted the quote and wished to avoid the offer. Count a pair as fulfilled
-only when both wishes were met. Report each call order separately. Include
-all assigned pairs from the script even when setup failed. Show actual
-goal changes and missing observations separately. Compare paired outcomes
-for the same person, along with any help or checking needed.
-A message counts as timely contact only
-if the person had accepted that route and received it in time.
+**Open invitation.** Bring a fictional counterexample, preferably one
+that makes a favourite idea unnecessary. People living with dementia
+should have the opportunity to replace the entire question. Keep personal
+stories and contact details out of public discussion.
 
-Missing feedback may be concentrated among people least able to inspect
-the filter. Show this uncertainty beside every comparison. Report paired
-changes by individual and order, including worse, unchanged and mixed
-results. Do not pool repeated calls as independent people. An offline
-exercise can show effort and choices in the exercise. Actual time returned
-to everyday life would need separate follow-up.
-
-**What would change our minds?** If the simple filter works as well with
-less effort, prefer it. If fewer interruptions come with missed valued
-contact, unwanted dependence on a helper or repeated checking, report
-the trade-off. If people value delegation without wanting to practise
-refusals, retire unaided refusal as a success criterion for that goal.
-If the exercise itself makes people supervise every call, redesign the
-measurement before comparing filters.
-
-## Limits before any study
-
-Co-designers should decide whether the comparison deserves a feasibility
-study. Before recruitment, specify consent and continuing willingness,
-accessible support, independent ethics and privacy review, safeguarding,
-data minimisation, retention, withdrawal, stopping rules and an analysis
-plan. Stop on distress, dissent or uncertainty about participation. Use
-invented details only. Keep real calls, safety systems, treatment, contacts
-and personal devices untouched. No real-time interception or automated
-decisions are proposed.
-
-**Potential competing interest.** The proposer is involved in commercial
-work on telephone assistance. Seek independent review of comparator selection
-and interpretation. Agree in advance to report unfavourable findings.
-This note makes no change to Project LIVE's engineering scope.
+**Status and interests.** An exploratory proposal with selective reading,
+invented scenes and two reproducible toy examples. No participants,
+clinical conclusions, product evaluation, new access or changes to
+treatment. The proposer works on commercial telephone assistance.
+Independent critique, especially from people with lived experience and
+people who would decline such assistance, is outstanding.
