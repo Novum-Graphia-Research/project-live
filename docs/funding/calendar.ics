@@ -316,9 +316,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:4ad8e675-f8b2-510d-bd2b-bb8cff736f37
-DTSTAMP:20261212T123710Z
-LAST-MODIFIED:20261212T123710Z
-SEQUENCE:3
+DTSTAMP:20261224T070000Z
+LAST-MODIFIED:20261224T070000Z
+SEQUENCE:4
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SUMMARY:PRELIMINARY: Forte project grants 2027 — deadline
@@ -329,7 +329,7 @@ DESCRIPTION:Deadline: 2027-03-02T14:00:00+01:00 (preliminary). 14:00 on Swe
  tering organization at project start. Final conditions await opening.\nWhe
  re: Sweden\; check administering organization conditions\nNext: Confirm th
  e host in Prisma and recheck the final call at opening. Arrange host signa
- ture within seven calendar days after closing.\nVerified: 2026-12-12. Chec
+ ture within seven calendar days after closing.\nVerified: 2026-12-24. Chec
  k the official call before relying on this record.\nhttps://forte.se/sok-f
  inansiering/utlysningar/projektbidrag-2027
 URL:https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027
@@ -362,9 +362,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:1af2cae8-6d82-5cef-af1d-396db43d62af
-DTSTAMP:20261212T123710Z
-LAST-MODIFIED:20261212T123710Z
-SEQUENCE:3
+DTSTAMP:20261224T070000Z
+LAST-MODIFIED:20261224T070000Z
+SEQUENCE:4
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SUMMARY:PRELIMINARY: Forte project grants 2027 — opens
@@ -375,7 +375,7 @@ DESCRIPTION:Deadline: 2027-03-02T14:00:00+01:00 (preliminary). 14:00 on Swe
  tering organization at project start. Final conditions await opening.\nWhe
  re: Sweden\; check administering organization conditions\nNext: Confirm th
  e host in Prisma and recheck the final call at opening. Arrange host signa
- ture within seven calendar days after closing.\nVerified: 2026-12-12. Chec
+ ture within seven calendar days after closing.\nVerified: 2026-12-24. Chec
  k the official call before relying on this record.\nhttps://forte.se/sok-f
  inansiering/utlysningar/projektbidrag-2027
 URL:https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027
@@ -384,9 +384,9 @@ DTEND;VALUE=DATE:20270108
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:cb78d8db-13aa-554b-b986-3bd10be2fd05
-DTSTAMP:20261212T123710Z
-LAST-MODIFIED:20261212T123710Z
-SEQUENCE:1
+DTSTAMP:20261224T070000Z
+LAST-MODIFIED:20261224T070000Z
+SEQUENCE:2
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SUMMARY:PRELIMINARY: TIME UNVERIFIED: Forte project grants 2027 — adminis
@@ -397,7 +397,7 @@ DESCRIPTION:Deadline: 2027-03-09 (preliminary). Preliminary date calculated
  dministering organization must sign the application in Prisma.\nWhere: Swe
  den\; check administering organization conditions\nNext: Arrange a signato
  ry before submission. Verify the deadline in Prisma and confirm the signat
- ure was recorded. Recalculate if the call moves.\nVerified: 2026-12-12. Ch
+ ure was recorded. Recalculate if the call moves.\nVerified: 2026-12-24. Ch
  eck the official call before relying on this record.\nhttps://forte.se/sok
  -finansiering/utlysningar/projektbidrag-2027
 URL:https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027
@@ -505,9 +505,9 @@ DTEND;VALUE=DATE:20261218
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:36f9c0db-7708-57ce-80e1-0324a4a093bb
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:2
+DTSTAMP:20261224T070000Z
+LAST-MODIFIED:20261224T070000Z
+SEQUENCE:3
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SUMMARY:PRELIMINARY: TIME UNVERIFIED: Swedish Research Council medicine and
@@ -517,7 +517,7 @@ DESCRIPTION:Deadline: 2027-03-09 (preliminary). Announcement gives dates on
   full 2027 investigator and administering-organization conditions not yet
   published on the announcement.\nWhere: Sweden\nNext: Check full call at o
  pening and replace date-only reminder with verified cutoff if published.\n
- Verified: 2026-12-12. Check the official call before relying on this recor
+ Verified: 2026-12-24. Check the official call before relying on this recor
  d.\nhttps://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidr
  ag-inom-medicin-och-halsa.html
 URL:https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidra
@@ -552,9 +552,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:77e2a62b-285f-50ff-874f-caba17c04ff1
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:2
+DTSTAMP:20261224T070000Z
+LAST-MODIFIED:20261224T070000Z
+SEQUENCE:3
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SUMMARY:PRELIMINARY: Swedish Research Council medicine and health project g
@@ -564,7 +564,7 @@ DESCRIPTION:Deadline: 2027-03-09 (preliminary). Announcement gives dates on
   full 2027 investigator and administering-organization conditions not yet
   published on the announcement.\nWhere: Sweden\nNext: Check full call at o
  pening and replace date-only reminder with verified cutoff if published.\n
- Verified: 2026-12-12. Check the official call before relying on this recor
+ Verified: 2026-12-24. Check the official call before relying on this recor
  d.\nhttps://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidr
  ag-inom-medicin-och-halsa.html
 URL:https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidra
@@ -696,9 +696,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:99cb125c-9da0-535d-8773-c5ef2935288e
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:1
+DTSTAMP:20261224T070000Z
+LAST-MODIFIED:20261224T070000Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EIC Pathfinder Open 2027 — stage 1 — deadline
@@ -708,7 +708,7 @@ DESCRIPTION:Deadline: 2027-02-25T17:00:00+01:00 (confirmed). 17h00 Brussels
  tment letters required at stage 1.\nWhere: EU / eligible associated countr
  ies\nNext: Verify live portal and breakthrough research fit\; obtain actua
  l institutional commitments before the first-stage submission.\nVerified:
-  2026-12-12. Check the official call before relying on this record.\nhttps
+  2026-12-24. Check the official call before relying on this record.\nhttps
  ://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900
  _en?filename=EIC-2027-Work-Programme.pdf\nhttps://eic.ec.europa.eu/eic-fun
  ding-opportunities/eic-pathfinder_en
@@ -743,9 +743,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:7d3fac71-d290-5ae8-9347-f6cab3da09b2
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:1
+DTSTAMP:20261224T070000Z
+LAST-MODIFIED:20261224T070000Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EIC Pathfinder Open 2027 — stage 1 — opens
@@ -755,7 +755,7 @@ DESCRIPTION:Deadline: 2027-02-25T17:00:00+01:00 (confirmed). 17h00 Brussels
  tment letters required at stage 1.\nWhere: EU / eligible associated countr
  ies\nNext: Verify live portal and breakthrough research fit\; obtain actua
  l institutional commitments before the first-stage submission.\nVerified:
-  2026-12-12. Check the official call before relying on this record.\nhttps
+  2026-12-24. Check the official call before relying on this record.\nhttps
  ://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900
  _en?filename=EIC-2027-Work-Programme.pdf\nhttps://eic.ec.europa.eu/eic-fun
  ding-opportunities/eic-pathfinder_en
@@ -766,9 +766,9 @@ DTEND;VALUE=DATE:20261126
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:058585f6-ab6e-5e23-a417-20f8c419735a
-DTSTAMP:20261212T002033Z
-LAST-MODIFIED:20261212T002033Z
-SEQUENCE:1
+DTSTAMP:20261224T070000Z
+LAST-MODIFIED:20261224T070000Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EIC Pathfinder Open 2027 — invited stage 2 — deadline
@@ -777,7 +777,7 @@ DESCRIPTION:Deadline: 2027-09-16T17:00:00+02:00 (confirmed). 17h00 Brussels
  d after stage 1\; not a new entry opportunity.\nWhere: EU / eligible assoc
  iated countries\nNext: First-stage deadline is 25 February. Verify invitat
  ion and live portal before preparing the full proposal.\nVerified: 2026-12
- -12. Check the official call before relying on this record.\nhttps://eic.e
+ -24. Check the official call before relying on this record.\nhttps://eic.e
  c.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?file
  name=EIC-2027-Work-Programme.pdf
 URL:https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168a
@@ -941,9 +941,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:258dd7fa-05cd-5aeb-b32e-5ed333530396
-DTSTAMP:20261212T123710Z
-LAST-MODIFIED:20261212T123710Z
-SEQUENCE:2
+DTSTAMP:20261224T070000Z
+LAST-MODIFIED:20261224T070000Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:TIME UNVERIFIED: ADA Scholars 2027 — career-development applicati
@@ -956,7 +956,7 @@ DESCRIPTION:Deadline: 2027-03-19 (confirmed). Date confirmed\; cutoff time
  opment\, not a project grant.\nWhere: US-oriented training criteria\; full
   geographical eligibility not confirmed\nNext: Check exact career category
  \, geographic conditions\, event attendance and portal cutoff before relyi
- ng on the date.\nVerified: 2026-12-12. Check the official call before rely
+ ng on the date.\nVerified: 2026-12-24. Check the official call before rely
  ing on this record.\nhttps://professional.diabetes.org/research-grants/cur
  rent-funding-opportunities-ada-scholars
 URL:https://professional.diabetes.org/research-grants/current-funding-oppor
@@ -991,9 +991,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:440dceeb-ab87-5410-920e-db8b4a6cdbba
-DTSTAMP:20261212T123710Z
-LAST-MODIFIED:20261212T123710Z
-SEQUENCE:2
+DTSTAMP:20261224T070000Z
+LAST-MODIFIED:20261224T070000Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ADA Scholars 2027 — career-development application — opens
@@ -1005,7 +1005,7 @@ DESCRIPTION:Deadline: 2027-03-19 (confirmed). Date confirmed\; cutoff time
  opment\, not a project grant.\nWhere: US-oriented training criteria\; full
   geographical eligibility not confirmed\nNext: Check exact career category
  \, geographic conditions\, event attendance and portal cutoff before relyi
- ng on the date.\nVerified: 2026-12-12. Check the official call before rely
+ ng on the date.\nVerified: 2026-12-24. Check the official call before rely
  ing on this record.\nhttps://professional.diabetes.org/research-grants/cur
  rent-funding-opportunities-ada-scholars
 URL:https://professional.diabetes.org/research-grants/current-funding-oppor
@@ -1247,9 +1247,9 @@ DTEND;VALUE=DATE:20261014
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:3ef199e9-a8ee-585b-94d1-b1baae988dee
-DTSTAMP:20261221T070135Z
-LAST-MODIFIED:20261221T070135Z
-SEQUENCE:3
+DTSTAMP:20261224T070000Z
+LAST-MODIFIED:20261224T070000Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Breakthrough T1D Common Mechanisms: proposal — deadline
@@ -1261,7 +1261,7 @@ DESCRIPTION:Deadline: 2027-01-07T17:00:00-05:00 (confirmed). 17:00 US Easte
  : International\; no citizenship restriction\nNext: Community opportunity
   for autoimmune-mechanism researchers. Check RMS360 proposal requirements
   and industry documentation\; not a general diabetes-device grant.\nVerifi
- ed: 2026-12-21. Check the official call before relying on this record.\nht
+ ed: 2026-12-24. Check the official call before relying on this record.\nht
  tps://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsR
  FAFY27.pdf\nhttps://www.breakthrought1d.org/explore-research/funding-oppor
  tunities/

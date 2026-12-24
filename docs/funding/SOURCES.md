@@ -1,6 +1,6 @@
 # Funding sources and coverage
 
-**Latest source review: 23 December 2026.** The register carries the verification
+**Latest source review: 24 December 2026.** The register carries the verification
 date for each lead. These are discovery sources, not blanket eligibility claims.
 Use official call pages to add deadlines. Never copy a commercial aggregator's
 date without verifying it with the funder.
@@ -66,6 +66,11 @@ rechecked in this pass; Sovereign Tech Fund was rechecked on 23 December:
   displayed a closed 2023 competition. No new call was verified in that review.
 
 ## Source-review record
+
+The [24 December review](reviews/2026-12-24.md) records the Common Mechanisms
+14-day reminder and renews 17 source checks. Four unresolved Horizon topic
+records retain their stamps; the programme directory check is separate.
+Draft PR #42 awaits approval, so main's feeds remain unchanged.
 
 The [23 December review](reviews/2026-12-23.md) renews 15 due source checks
 and adds the ShiftSweden transition-lab call. No registered reminder threshold

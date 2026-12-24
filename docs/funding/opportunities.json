@@ -124,10 +124,10 @@
         "https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027"
       ],
       "next_action": "Confirm the host in Prisma and recheck the final call at opening. Arrange host signature within seven calendar days after closing.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T12:37:10Z",
-      "revision": 3,
-      "change": "Recorded the approved host requirement and linked the separate mandatory signature stage. The call remains preliminary."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 4,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "forte-project-2027-host-signature",
@@ -144,10 +144,10 @@
         "https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027"
       ],
       "next_action": "Arrange a signatory before submission. Verify the deadline in Prisma and confirm the signature was recorded. Recalculate if the call moves.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T12:37:10Z",
-      "revision": 1,
-      "change": "Added a separate reminder for mandatory host signature based on the preliminary call. This is not a second application window."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 2,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "eurostars-call-12-2027",
@@ -186,10 +186,10 @@
         "https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-projektbidrag-inom-medicin-och-halsa.html"
       ],
       "next_action": "Check full call at opening and replace date-only reminder with verified cutoff if published.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 2,
-      "change": "Official source re-read on 12 December 2026; recorded dates unchanged. This source check does not establish applicant eligibility."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 3,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "almi-verification",
@@ -206,10 +206,10 @@
         "https://www.almi.se/lan-finansiering/verifieringsmedel/"
       ],
       "next_action": "Speak to a regional advisor before applying; confirm eligible activity and approval before commissioning work. Almi indicates up to a few weeks after a complete application.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T12:37:10Z",
-      "revision": 4,
-      "change": "Restored limits on prototypes, investments and production while retaining the individual-applicant route."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 5,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "dfg-research-grants",
@@ -226,10 +226,10 @@
         "https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/research-grants"
       ],
       "next_action": "Assess German research-host eligibility and fit before treating this as a collaborative funding route.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 2,
-      "change": "Re-read official individual-grant rules; made the commercial-institution exclusion explicit. Rolling status unchanged."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 3,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "diabetesfonden-next-call",
@@ -246,10 +246,10 @@
         "https://www.diabetes.se/forskning/diabetesfonden/forskningsanslag-1/"
       ],
       "next_action": "Page lists an annual 20 June–15 September window but no explicit 2027 call. Keep next deadline unknown until the new edition is confirmed.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T12:37:10Z",
-      "revision": 3,
-      "change": "Restored separate early-career conditions from the current general guidance. The next dated call remains unverified."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 4,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "diabetes-uk-funding-watch",
@@ -268,10 +268,10 @@
         "https://www.diabetes.org.uk/our-research/for-researchers/applying-for-funding/funding-schemes/early-career-small-grants"
       ],
       "next_action": "Both reviewed project and early-career small-grant rounds closed 4 December 2026 despite lingering open wording. Watch for a newly dated round; no 2027 deadline inferred.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T07:03:05Z",
-      "revision": 3,
-      "change": "Reconciled the early-career scheme coverage from PR #40; the dated cutoff overrides stale open wording."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 4,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "breakthrough-t1d-funding-watch",
@@ -288,10 +288,10 @@
         "https://www.breakthrought1d.org/explore-research/funding-opportunities/"
       ],
       "next_action": "Innovative Awards and the IDDP enquiry route are recorded separately. Check every LOI before a full-proposal deadline; directory entries do not establish invitation or acceptance.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 2,
-      "change": "Read the current directory and linked FY27 Innovative Awards / IDDP documents; added separate academic and company entry routes."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 3,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "ada-funding-watch",
@@ -308,10 +308,10 @@
         "https://professional.diabetes.org/research-grants/current-funding-opportunities"
       ],
       "next_action": "ADA Scholars 2027 is now recorded separately as career development. Do not treat it or an award start date as an open research-project grant.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 2,
-      "change": "Added a distinct Scholars record; directory review found no basis for asserting a new general 2027 project-grant round."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 3,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "eic-programmes-watch",
@@ -330,10 +330,10 @@
         "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
       ],
       "next_action": "Check the separate Pathfinder Open stages. Accelerator normally requires a short-proposal GO. Approved Fast Track or Plug-In routes allow direct full proposals. Transition requires eligible prior results. Verify live portals and maturity.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T12:37:10Z",
-      "revision": 3,
-      "change": "Clarified approved direct routes to Accelerator full applications. Pathfinder Open retains its first stage and commitment letters."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 4,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "horizon-health-watch",
@@ -351,10 +351,10 @@
         "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf"
       ],
       "next_action": "NCD stage reminders are preliminary because PR #40 recorded conflicting indexed dates and the live portal remains unreadable. Check clinical readiness, General Annexes and live topic conditions before relying on any date.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T07:03:05Z",
-      "revision": 3,
-      "change": "Reconciled earlier documented uncertainty: the adopted work programme does not resolve a conflicting unreadable live portal."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 4,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "vinnova-cyberphysical-2027",
@@ -412,10 +412,10 @@
         "https://www.breakthrought1d.org/wp-content/uploads/2026/03/BreakthroughT1D_IDDP_Program_Overview_March_2026.pdf"
       ],
       "next_action": "Assess priority fit, country, matching resources, IP/open-licence compatibility and possible royalty terms before a non-confidential enquiry.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 1,
-      "change": "Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 2,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "eic-pathfinder-open-2027-stage1",
@@ -433,10 +433,10 @@
         "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en"
       ],
       "next_action": "Verify live portal and breakthrough research fit; obtain actual institutional commitments before the first-stage submission.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 1,
-      "change": "Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 2,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "eic-pathfinder-open-2027-stage2",
@@ -453,10 +453,10 @@
         "https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf"
       ],
       "next_action": "First-stage deadline is 25 February. Verify invitation and live portal before preparing the full proposal.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T00:20:33Z",
-      "revision": 1,
-      "change": "Newly recorded from official sources on 12 December 2026; not an assertion that the call opened today."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 2,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "horizon-health-ncd-2027-stage1",
@@ -515,10 +515,10 @@
         "https://professional.diabetes.org/research-grants/current-funding-opportunities-ada-scholars"
       ],
       "next_action": "Check exact career category, geographic conditions, event attendance and portal cutoff before relying on the date.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T12:37:10Z",
-      "revision": 2,
-      "change": "Restored ACGME accreditation for the resident route and clarified fellowship timing. Cutoff time and full geographic rules remain unconfirmed."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 3,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "mozilla-fellowship-2027-loi",
@@ -662,10 +662,10 @@
         "https://www.breakthrought1d.org/explore-research/funding-opportunities/"
       ],
       "next_action": "Community opportunity for autoimmune-mechanism researchers. Check RMS360 proposal requirements and industry documentation; not a general diabetes-device grant.",
-      "last_verified": "2026-12-21",
-      "updated_at": "2026-12-21T07:01:35Z",
-      "revision": 3,
-      "change": "Official sources re-read on 21 December before the source review became due. Deadline and prerequisites unchanged; see the dated review for checked sources and limits."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 4,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "id": "bt1d-project-concepts-2027-round-2",
@@ -930,10 +930,10 @@
         "https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-utlysningsaret-2027---nyheter-och-datum.html"
       ],
       "next_action": "Prepare for the announced January–February application window instead of the former summer round. Verify actual 2027 call, cutoff and host requirements; do not copy expired 2026 conditions.",
-      "last_verified": "2026-12-12",
-      "updated_at": "2026-12-12T07:03:05Z",
-      "revision": 1,
-      "change": "Newly recorded procedure/timing change announced earlier in 2026; not a claim that the call opened today."
+      "last_verified": "2026-12-24",
+      "updated_at": "2026-12-24T07:00:00Z",
+      "revision": 2,
+      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
     },
     {
       "track": "Research institution",
