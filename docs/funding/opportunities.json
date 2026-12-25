@@ -22,10 +22,10 @@
         "https://nlnet.nl/foundation/policies/generativeAI/faq/"
       ],
       "next_action": "Check working-method compatibility before writing. Pre-existing AI-generated code is not automatically disqualifying but must be disclosed; do not manufacture a dependency boundary to evade the policy.",
-      "last_verified": "2026-12-20",
-      "updated_at": "2026-12-20T07:03:37Z",
-      "revision": 5,
-      "change": "14-day reminder on 20 December. Official registered sources re-read; deadline unchanged. This source renewal does not establish applicant eligibility."
+      "last_verified": "2026-12-25",
+      "updated_at": "2026-12-25T06:59:57Z",
+      "revision": 6,
+      "change": "Official sources re-read on 25 December; recorded facts unchanged. See dated review for coverage and unresolved checks."
     },
     {
       "id": "vinnova-startups-2026",
@@ -371,10 +371,10 @@
         "https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/"
       ],
       "next_action": "Confirm a shared industrial problem, participating companies, eligible costs and application/CV annexes before preparing a proposal.",
-      "last_verified": "2026-12-20",
-      "updated_at": "2026-12-20T07:03:37Z",
-      "revision": 4,
-      "change": "30-day reminder on 20 December. Official registered sources re-read; deadline unchanged. This source renewal does not establish applicant eligibility."
+      "last_verified": "2026-12-25",
+      "updated_at": "2026-12-25T06:59:57Z",
+      "revision": 5,
+      "change": "Official sources re-read on 25 December; recorded facts unchanged. See dated review for coverage and unresolved checks."
     },
     {
       "id": "breakthrough-innovative-2027",
@@ -579,10 +579,10 @@
         "https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens"
       ],
       "next_action": "Check actual industrial need, independent partners and financing capacity before preparing an application. A general resilience theme alone does not establish fit.",
-      "last_verified": "2026-12-20",
-      "updated_at": "2026-12-20T07:03:37Z",
-      "revision": 3,
-      "change": "30-day reminder on 20 December. Official registered sources re-read; deadline unchanged. This source renewal does not establish applicant eligibility."
+      "last_verified": "2026-12-25",
+      "updated_at": "2026-12-25T06:59:57Z",
+      "revision": 4,
+      "change": "Official sources re-read on 25 December; recorded facts unchanged. See dated review for coverage and unresolved checks."
     },
     {
       "id": "sovereign-tech-fund-watch",
@@ -988,10 +988,10 @@
       "deadline_status": "confirmed",
       "opens_on": null,
       "withdrawn": false,
-      "last_verified": "2026-12-13",
-      "updated_at": "2026-12-13T07:03:03Z",
-      "revision": 1,
-      "change": "Newly recorded from official sources on 13 December; the call was announced earlier.",
+      "last_verified": "2026-12-25",
+      "updated_at": "2026-12-25T06:59:57Z",
+      "revision": 2,
+      "change": "Official sources re-read on 25 December; recorded facts unchanged. See dated review for coverage and unresolved checks.",
       "id": "era4health-iics4all-2027-full",
       "title": "ERA4Health IICS4all 2027 — invited international full proposal",
       "deadline": "2027-06-14T12:00:00+02:00",
@@ -1058,10 +1058,10 @@
       "deadline_status": "preliminary",
       "opens_on": "2027-01-21",
       "withdrawn": false,
-      "last_verified": "2026-12-13",
-      "updated_at": "2026-12-13T07:03:03Z",
-      "revision": 1,
-      "change": "Newly recorded from official sources on 13 December; the call was announced earlier.",
+      "last_verified": "2026-12-25",
+      "updated_at": "2026-12-25T06:59:57Z",
+      "revision": 2,
+      "change": "Official sources re-read on 25 December; recorded facts unchanged. See dated review for coverage and unresolved checks.",
       "id": "forte-establishment-2027",
       "title": "Forte establishment grants 2027",
       "deadline": "2027-03-18T14:00:00+01:00",
@@ -1116,7 +1116,7 @@
       "id": "era4health-nanodiagncd-2027-preproposal",
       "title": "ERA4Health NanoDiagNCD — pre-proposal",
       "track": "Collaborative research",
-      "geography": "Participating countries; Sweden is absent from the funder list",
+      "geography": "Participating countries now include Portugal/FCT; Sweden has no listed funder",
       "eligibility": "Nanotechnology must be central to NCD diagnostics or theranostics. At least three funded partners in three participating countries, including two EU or associated countries, and funded partners from at least two of academia, clinical/public health and enterprises. National rules determine eligible entities.",
       "deadline": "2027-01-19T12:00:00+01:00",
       "deadline_status": "confirmed",
@@ -1128,17 +1128,17 @@
         "https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf",
         "https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf"
       ],
-      "next_action": "For nano-enabled sensing researchers. Check Annex I for every partner and any national submission gates. Sweden has no listed funder; self-funded participation requires the collaborator rules.",
-      "last_verified": "2026-12-20",
-      "updated_at": "2026-12-20T07:03:37Z",
-      "revision": 3,
-      "change": "30-day reminder on 20 December. Official registered sources re-read; deadline unchanged. This source renewal does not establish applicant eligibility. Clarified the existing requirement for funded partners from at least two applicant categories; this is not a newly introduced funder condition."
+      "next_action": "For nano-enabled sensing researchers. Check Annex I for every partner and any national submission gates. Sweden has no listed funder; self-funded participation requires the collaborator rules. Portuguese FCT applicants must also meet the separate Statement of Commitment gate; see its record.",
+      "last_verified": "2026-12-25",
+      "updated_at": "2026-12-25T06:59:57Z",
+      "revision": 4,
+      "change": "21 December official document revision adds Portugal/FCT. Verified on 25 December; international deadlines unchanged. Portuguese national commitment gate recorded separately."
     },
     {
       "id": "era4health-nanodiagncd-2027-full",
       "title": "ERA4Health NanoDiagNCD — invited full proposal",
       "track": "Collaborative research",
-      "geography": "Participating countries; national funder restrictions apply",
+      "geography": "Participating countries now include Portugal/FCT; Sweden has no listed funder",
       "eligibility": "Invited consortia passing the pre-proposal stage and national eligibility checks.",
       "deadline": "2027-06-09T12:00:00+02:00",
       "deadline_status": "confirmed",
@@ -1150,11 +1150,11 @@
         "https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf",
         "https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf"
       ],
-      "next_action": "Submit pre-proposal first. Check national requirements and any separate national deadlines before proceeding.",
-      "last_verified": "2026-12-14",
-      "updated_at": "2026-12-14T07:04:00Z",
-      "revision": 1,
-      "change": "Added following official-source review on 14 December. This call opened earlier."
+      "next_action": "Submit pre-proposal first. Check national requirements and any separate national deadlines before proceeding. Portuguese FCT applicants must also meet the separate Statement of Commitment gate; see its record.",
+      "last_verified": "2026-12-25",
+      "updated_at": "2026-12-25T06:59:57Z",
+      "revision": 2,
+      "change": "21 December official document revision adds Portugal/FCT. Verified on 25 December; international deadlines unchanged. Portuguese national commitment gate recorded separately."
     },
     {
       "id": "vinnova-international-planning-2027",
@@ -1304,10 +1304,10 @@
         "https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/5g-och-automatisering-for-operativ-industrinytta"
       ],
       "next_action": "For industrial sensing/automation followers: verify adopter, 5G SA relevance, financial/employer prerequisites and annexes. Single full application; no LOI listed. Work must not start before submission; permitted start is 19 March–19 April 2027.",
-      "last_verified": "2026-12-20",
-      "updated_at": "2026-12-20T07:03:37Z",
-      "revision": 1,
-      "change": "Newly recorded from the official call, already open and now 30 days from its cutoff; not a new opening."
+      "last_verified": "2026-12-25",
+      "updated_at": "2026-12-25T06:59:57Z",
+      "revision": 2,
+      "change": "Official sources re-read on 25 December; recorded facts unchanged. See dated review for coverage and unresolved checks."
     },
     {
       "id": "almi-ostergotland-digital-ai-2027",
@@ -1348,6 +1348,27 @@
       "updated_at": "2026-12-23T07:02:42Z",
       "revision": 1,
       "change": "Newly captured open call for community followers; not a new opening today or a general diabetes-research grant."
+    },
+    {
+      "id": "era4health-nanodiagncd-2027-portugal-commitment",
+      "title": "NanoDiagNCD — Portuguese Statement of Commitment",
+      "track": "National prerequisite",
+      "geography": "Portugal; applicants requesting FCT funding",
+      "eligibility": "FCT applicant and project rules apply. PI needs a doctorate by closing and the required institutional link at acceptance. Self-funded Portuguese participants are exempt from this statement.",
+      "deadline": null,
+      "deadline_status": "unknown",
+      "time_basis": "Within 10 working days after the 19 January pre-proposal deadline. Exact calendar cutoff and clock require FCT confirmation.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf",
+        "https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf"
+      ],
+      "next_action": "Arrange PI and institutional legal-representative signatures; confirm the national cutoff and send the statement as instructed in the Portugal annex.",
+      "last_verified": "2026-12-25",
+      "updated_at": "2026-12-25T06:59:57Z",
+      "revision": 1,
+      "change": "New national gate following Portugal joining the call. Relative deadline verified; no exact date inferred."
     }
   ]
 }

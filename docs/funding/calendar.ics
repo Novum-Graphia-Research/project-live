@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Project LIVE funding opportunities
 BEGIN:VEVENT
 UID:urn:uuid:4d91a426-e05e-5907-be2b-6d6c3a0b91b3
-DTSTAMP:20261220T070337Z
-LAST-MODIFIED:20261220T070337Z
-SEQUENCE:5
+DTSTAMP:20261225T065957Z
+LAST-MODIFIED:20261225T065957Z
+SEQUENCE:6
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:NLnet Restack / CodeSupply January 2027 call — deadline
@@ -22,7 +22,7 @@ DESCRIPTION:Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET expl
   EU-supported funds require a European dimension\nNext: Check working-meth
  od compatibility before writing. Pre-existing AI-generated code is not aut
  omatically disqualifying but must be disclosed\; do not manufacture a depe
- ndency boundary to evade the policy.\nVerified: 2026-12-20. Check the offi
+ ndency boundary to evade the policy.\nVerified: 2026-12-25. Check the offi
  cial call before relying on this record.\nhttps://nlnet.nl/propose/\nhttps
  ://nlnet.nl/restack/\nhttps://nlnet.nl/codesupply/\nhttps://nlnet.nl/found
  ation/policies/generativeAI/2.0/\nhttps://nlnet.nl/foundation/policies/gen
@@ -57,9 +57,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:76a45769-1032-57da-90b5-854f16ba869d
-DTSTAMP:20261220T070337Z
-LAST-MODIFIED:20261220T070337Z
-SEQUENCE:5
+DTSTAMP:20261225T065957Z
+LAST-MODIFIED:20261225T065957Z
+SEQUENCE:6
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:NLnet Restack / CodeSupply January 2027 call — opens
@@ -74,7 +74,7 @@ DESCRIPTION:Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET expl
   EU-supported funds require a European dimension\nNext: Check working-meth
  od compatibility before writing. Pre-existing AI-generated code is not aut
  omatically disqualifying but must be disclosed\; do not manufacture a depe
- ndency boundary to evade the policy.\nVerified: 2026-12-20. Check the offi
+ ndency boundary to evade the policy.\nVerified: 2026-12-25. Check the offi
  cial call before relying on this record.\nhttps://nlnet.nl/propose/\nhttps
  ://nlnet.nl/restack/\nhttps://nlnet.nl/codesupply/\nhttps://nlnet.nl/found
  ation/policies/generativeAI/2.0/\nhttps://nlnet.nl/foundation/policies/gen
@@ -574,9 +574,9 @@ DTEND;VALUE=DATE:20270204
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:1832449f-2045-5162-bd7d-a9017fefacd9
-DTSTAMP:20261220T070337Z
-LAST-MODIFIED:20261220T070337Z
-SEQUENCE:4
+DTSTAMP:20261225T065957Z
+LAST-MODIFIED:20261225T065957Z
+SEQUENCE:5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova efficient development of cyber-physical systems — deadlin
@@ -589,7 +589,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish
   total eligible project costs.\nWhere: Sweden\; funded parties must meet S
  wedish entity/establishment rules\nNext: Confirm a shared industrial probl
  em\, participating companies\, eligible costs and application/CV annexes b
- efore preparing a proposal.\nVerified: 2026-12-20. Check the official call
+ efore preparing a proposal.\nVerified: 2026-12-25. Check the official call
   before relying on this record.\nhttps://www.vinnova.se/e/avancerad-digita
  lisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
@@ -623,9 +623,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:a2557b77-82ff-5a9d-800e-bdc8c6ee4b54
-DTSTAMP:20261220T070337Z
-LAST-MODIFIED:20261220T070337Z
-SEQUENCE:4
+DTSTAMP:20261225T065957Z
+LAST-MODIFIED:20261225T065957Z
+SEQUENCE:5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova efficient development of cyber-physical systems — opens
@@ -637,7 +637,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish
   total eligible project costs.\nWhere: Sweden\; funded parties must meet S
  wedish entity/establishment rules\nNext: Confirm a shared industrial probl
  em\, participating companies\, eligible costs and application/CV annexes b
- efore preparing a proposal.\nVerified: 2026-12-20. Check the official call
+ efore preparing a proposal.\nVerified: 2026-12-25. Check the official call
   before relying on this record.\nhttps://www.vinnova.se/e/avancerad-digita
  lisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
@@ -1173,9 +1173,9 @@ DTEND;VALUE=DATE:20270217
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:d96fae6d-c14f-5722-8509-20f16cbf525d
-DTSTAMP:20261220T070337Z
-LAST-MODIFIED:20261220T070337Z
-SEQUENCE:3
+DTSTAMP:20261225T065957Z
+LAST-MODIFIED:20261225T065957Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova: cybersecurity\, AI and resilience — deadline
@@ -1188,7 +1188,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedi
  unded partners require Swedish establishment\nNext: Check actual industria
  l need\, independent partners and financing capacity before preparing an a
  pplication. A general resilience theme alone does not establish fit.\nVeri
- fied: 2026-12-20. Check the official call before relying on this record.\n
+ fied: 2026-12-25. Check the official call before relying on this record.\n
  https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/c
  ybersakerhet-ai-och-resiliens
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
@@ -1222,9 +1222,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:00ea9edb-da3f-59b8-a253-2e12ebb523aa
-DTSTAMP:20261220T070337Z
-LAST-MODIFIED:20261220T070337Z
-SEQUENCE:3
+DTSTAMP:20261225T065957Z
+LAST-MODIFIED:20261225T065957Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova: cybersecurity\, AI and resilience — opens
@@ -1237,7 +1237,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedi
  unded partners require Swedish establishment\nNext: Check actual industria
  l need\, independent partners and financing capacity before preparing an a
  pplication. A general resilience theme alone does not establish fit.\nVeri
- fied: 2026-12-20. Check the official call before relying on this record.\n
+ fied: 2026-12-25. Check the official call before relying on this record.\n
  https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/c
  ybersakerhet-ai-och-resiliens
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
@@ -1972,9 +1972,9 @@ DTEND;VALUE=DATE:20261028
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:21acbf3b-a110-5f34-80ea-eff392ec1b97
-DTSTAMP:20261213T070303Z
-LAST-MODIFIED:20261213T070303Z
-SEQUENCE:1
+DTSTAMP:20261225T065957Z
+LAST-MODIFIED:20261225T065957Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health IICS4all 2027 — invited international full proposal
@@ -1986,7 +1986,7 @@ DESCRIPTION:Deadline: 2027-06-14T12:00:00+02:00 (confirmed). 12:00 CEST exp
  luded. Check every funder's national rules. Invitation after pre-proposal
   required.\nWhere: At least three participating countries\; consortium and
   funder-specific rules apply\nNext: Advance only after invitation. Match t
- he Swedish full proposal due 21 June.\nVerified: 2026-12-13. Check the off
+ he Swedish full proposal due 21 June.\nVerified: 2026-12-25. Check the off
  icial call before relying on this record.\nhttps://era4health.eu/calls/iic
  s4all2027.php\nhttps://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.p
  df\nhttps://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants
@@ -2120,9 +2120,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:dcbf22ac-9711-5768-a23d-ad813d50dc1b
-DTSTAMP:20261213T070303Z
-LAST-MODIFIED:20261213T070303Z
-SEQUENCE:1
+DTSTAMP:20261225T065957Z
+LAST-MODIFIED:20261225T065957Z
+SEQUENCE:2
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SUMMARY:PRELIMINARY: Forte establishment grants 2027 — deadline
@@ -2134,7 +2134,7 @@ DESCRIPTION:Deadline: 2027-03-18T14:00:00+01:00 (preliminary). 14:00 Swedis
   need confirmation at opening.\nWhere: Sweden\; final host conditions awai
  t opening\nNext: Check doctorate window and intended host. Re-read final c
  all on 21 January\; verify simultaneous-application restrictions with Fort
- e project grants.\nVerified: 2026-12-13. Check the official call before re
+ e project grants.\nVerified: 2026-12-25. Check the official call before re
  lying on this record.\nhttps://forte.se/sok-finansiering/utlysningar/etabl
  eringsbidrag-2027
 URL:https://forte.se/sok-finansiering/utlysningar/etableringsbidrag-2027
@@ -2167,9 +2167,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:fba59335-27ef-5b26-abdc-ab5be4214d5f
-DTSTAMP:20261213T070303Z
-LAST-MODIFIED:20261213T070303Z
-SEQUENCE:1
+DTSTAMP:20261225T065957Z
+LAST-MODIFIED:20261225T065957Z
+SEQUENCE:2
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SUMMARY:PRELIMINARY: Forte establishment grants 2027 — opens
@@ -2181,7 +2181,7 @@ DESCRIPTION:Deadline: 2027-03-18T14:00:00+01:00 (preliminary). 14:00 Swedis
   need confirmation at opening.\nWhere: Sweden\; final host conditions awai
  t opening\nNext: Check doctorate window and intended host. Re-read final c
  all on 21 January\; verify simultaneous-application restrictions with Fort
- e project grants.\nVerified: 2026-12-13. Check the official call before re
+ e project grants.\nVerified: 2026-12-25. Check the official call before re
  lying on this record.\nhttps://forte.se/sok-finansiering/utlysningar/etabl
  eringsbidrag-2027
 URL:https://forte.se/sok-finansiering/utlysningar/etableringsbidrag-2027
@@ -2305,9 +2305,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:f05d2cb8-b07e-5d9d-97ce-5ecde932a0cf
-DTSTAMP:20261220T070337Z
-LAST-MODIFIED:20261220T070337Z
-SEQUENCE:3
+DTSTAMP:20261225T065957Z
+LAST-MODIFIED:20261225T065957Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health NanoDiagNCD — pre-proposal — deadline
@@ -2316,14 +2316,16 @@ DESCRIPTION:Deadline: 2027-01-19T12:00:00+01:00 (confirmed). 12:00 CET expl
   theranostics. At least three funded partners in three participating count
  ries\, including two EU or associated countries\, and funded partners from
   at least two of academia\, clinical/public health and enterprises. Nation
- al rules determine eligible entities.\nWhere: Participating countries\; Sw
- eden is absent from the funder list\nNext: For nano-enabled sensing resear
- chers. Check Annex I for every partner and any national submission gates.
-  Sweden has no listed funder\; self-funded participation requires the coll
- aborator rules.\nVerified: 2026-12-20. Check the official call before rely
- ing on this record.\nhttps://era4health.eu/calls/NanoDiagNCD2027.php\nhttp
- s://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf\nhttps://era4he
- alth.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf
+ al rules determine eligible entities.\nWhere: Participating countries now
+  include Portugal/FCT\; Sweden has no listed funder\nNext: For nano-enable
+ d sensing researchers. Check Annex I for every partner and any national su
+ bmission gates. Sweden has no listed funder\; self-funded participation re
+ quires the collaborator rules. Portuguese FCT applicants must also meet th
+ e separate Statement of Commitment gate\; see its record.\nVerified: 2026-
+ 12-25. Check the official call before relying on this record.\nhttps://era
+ 4health.eu/calls/NanoDiagNCD2027.php\nhttps://era4health.eu/calls/docs/ERA
+ 4Health_CallText_JTC10.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_JT
+ C10_guidelines-applicants.pdf
 URL:https://era4health.eu/calls/NanoDiagNCD2027.php
 DTSTART:20270119T110000Z
 BEGIN:VALARM
@@ -2354,9 +2356,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:b47a6c82-e2ff-572d-ba6a-6d8e09d59fec
-DTSTAMP:20261220T070337Z
-LAST-MODIFIED:20261220T070337Z
-SEQUENCE:3
+DTSTAMP:20261225T065957Z
+LAST-MODIFIED:20261225T065957Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health NanoDiagNCD — pre-proposal — opens
@@ -2365,35 +2367,39 @@ DESCRIPTION:Deadline: 2027-01-19T12:00:00+01:00 (confirmed). 12:00 CET expl
   theranostics. At least three funded partners in three participating count
  ries\, including two EU or associated countries\, and funded partners from
   at least two of academia\, clinical/public health and enterprises. Nation
- al rules determine eligible entities.\nWhere: Participating countries\; Sw
- eden is absent from the funder list\nNext: For nano-enabled sensing resear
- chers. Check Annex I for every partner and any national submission gates.
-  Sweden has no listed funder\; self-funded participation requires the coll
- aborator rules.\nVerified: 2026-12-20. Check the official call before rely
- ing on this record.\nhttps://era4health.eu/calls/NanoDiagNCD2027.php\nhttp
- s://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf\nhttps://era4he
- alth.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf
+ al rules determine eligible entities.\nWhere: Participating countries now
+  include Portugal/FCT\; Sweden has no listed funder\nNext: For nano-enable
+ d sensing researchers. Check Annex I for every partner and any national su
+ bmission gates. Sweden has no listed funder\; self-funded participation re
+ quires the collaborator rules. Portuguese FCT applicants must also meet th
+ e separate Statement of Commitment gate\; see its record.\nVerified: 2026-
+ 12-25. Check the official call before relying on this record.\nhttps://era
+ 4health.eu/calls/NanoDiagNCD2027.php\nhttps://era4health.eu/calls/docs/ERA
+ 4Health_CallText_JTC10.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_JT
+ C10_guidelines-applicants.pdf
 URL:https://era4health.eu/calls/NanoDiagNCD2027.php
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:e4ea33b9-7c6a-5d68-b8a6-8680fe360465
-DTSTAMP:20261214T070400Z
-LAST-MODIFIED:20261214T070400Z
-SEQUENCE:1
+DTSTAMP:20261225T065957Z
+LAST-MODIFIED:20261225T065957Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health NanoDiagNCD — invited full proposal — deadline
 DESCRIPTION:Deadline: 2027-06-09T12:00:00+02:00 (confirmed). 12:00 CEST exp
  licitly stated..\nWho: Invited consortia passing the pre-proposal stage an
- d national eligibility checks.\nWhere: Participating countries\; national
-  funder restrictions apply\nNext: Submit pre-proposal first. Check nationa
- l requirements and any separate national deadlines before proceeding.\nVer
- ified: 2026-12-14. Check the official call before relying on this record.\
- nhttps://era4health.eu/calls/NanoDiagNCD2027.php\nhttps://era4health.eu/ca
- lls/docs/ERA4Health_CallText_JTC10.pdf\nhttps://era4health.eu/calls/docs/E
- RA4Health_JTC10_guidelines-applicants.pdf
+ d national eligibility checks.\nWhere: Participating countries now include
+  Portugal/FCT\; Sweden has no listed funder\nNext: Submit pre-proposal fir
+ st. Check national requirements and any separate national deadlines before
+  proceeding. Portuguese FCT applicants must also meet the separate Stateme
+ nt of Commitment gate\; see its record.\nVerified: 2026-12-25. Check the o
+ fficial call before relying on this record.\nhttps://era4health.eu/calls/N
+ anoDiagNCD2027.php\nhttps://era4health.eu/calls/docs/ERA4Health_CallText_J
+ TC10.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-app
+ licants.pdf
 URL:https://era4health.eu/calls/NanoDiagNCD2027.php
 DTSTART:20270609T100000Z
 BEGIN:VALARM
@@ -2726,9 +2732,9 @@ DTEND;VALUE=DATE:20270318
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:bdd8fa11-5a16-58da-b393-b31261a101f2
-DTSTAMP:20261220T070337Z
-LAST-MODIFIED:20261220T070337Z
-SEQUENCE:1
+DTSTAMP:20261225T065957Z
+LAST-MODIFIED:20261225T065957Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova: 5G and automation for industrial operations — deadline
@@ -2742,7 +2748,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish
  rify adopter\, 5G SA relevance\, financial/employer prerequisites and anne
  xes. Single full application\; no LOI listed. Work must not start before s
  ubmission\; permitted start is 19 March–19 April 2027.\nVerified: 2026-1
- 2-20. Check the official call before relying on this record.\nhttps://www.
+ 2-25. Check the official call before relying on this record.\nhttps://www.
  vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/5g-och-automa
  tisering-for-operativ-industrinytta
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
@@ -2776,9 +2782,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:d49d9221-860d-5f50-8dd3-cf25fef9500a
-DTSTAMP:20261220T070337Z
-LAST-MODIFIED:20261220T070337Z
-SEQUENCE:1
+DTSTAMP:20261225T065957Z
+LAST-MODIFIED:20261225T065957Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova: 5G and automation for industrial operations — opens
@@ -2792,7 +2798,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish
  rify adopter\, 5G SA relevance\, financial/employer prerequisites and anne
  xes. Single full application\; no LOI listed. Work must not start before s
  ubmission\; permitted start is 19 March–19 April 2027.\nVerified: 2026-1
- 2-20. Check the official call before relying on this record.\nhttps://www.
+ 2-25. Check the official call before relying on this record.\nhttps://www.
  vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/5g-och-automa
  tisering-for-operativ-industrinytta
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
