@@ -11,6 +11,11 @@ The immediate work is a literature and paper exercise.
 
 ## What the evidence lets us ask
 
+Start with the [evidence map](ADHD_EVIDENCE.md) for studies of autonomy,
+Montessori, effort and grading. The [Swedish document comparison](MONTESSORI_AND_ADHD.md)
+tests which decisions can be recovered from published accounts. The
+additional sources below cover support, selection and assisted practice.
+
 Targeted reading on 26 December 2026 covered task choice, structured support,
 assisted performance, school-year age and access to support. Selection was
 purposive. This is neither a systematic review nor a claim of novelty.
@@ -33,7 +38,7 @@ purposive. This is neither a systematic review nor a claim of novelty.
   differed from those they described as helpful. Ask both questions and test
   learning separately from engagement.
 - [Bastani et al. (2025)](https://pubmed.ncbi.nlm.nih.gov/40560616/),
-  abstract and [correction metadata](https://pubmed.ncbi.nlm.nih.gov/40833419/).
+  abstract and [correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC12403119/) to an author affiliation.
   In high-school mathematics, better assisted practice with a general AI tool
   coexisted with worse subsequent performance without it relative to controls.
   Tutor design mattered. This was not an ADHD comparison. Check the corrected
@@ -62,12 +67,8 @@ purposive. This is neither a systematic review nor a claim of novelty.
   This historical survey covered disabilities broadly. It cannot establish
   present practice, motive or rates of ADHD misdiagnosis.
 
-Next, search ERIC, PsycINFO and MEDLINE for ADHD and self-directed learning,
-choice, pacing, transitions, classroom structure and delayed transfer. Include
-null findings, supports chosen by pupils, peer outcomes and alternatives to
-AI. Log dates, strings, exclusions, corrections, overlapping samples, outcome
-definitions and access limits. Look especially for direct tests of **who
-sets the question**. Evidence on choosing from a menu answers less.
+The [next database search](ADHD_EVIDENCE.md) prioritises direct tests of
+**who sets the question**. Choosing from a menu leaves this unresolved.
 
 ## A. Can a learner take an idea somewhere else?
 
@@ -117,6 +118,22 @@ the conclusion. Report starts and unfinished tasks separately.
 Actual start time may explain part of the effect.
 Adjusting it away in the primary comparison would change the question.
 
+**Stress-test the denominator.** Take only the first period in a fictional
+trial. Use one binary delayed case per learner for this calculation.
+
+| First allocation | Demonstrated transfer | Observed follow-ups | Allocated | Among observed | Bounds among all allocated |
+| --- | --- | --- | --- | --- | --- |
+| Timing choice offered | 8 | 10 | 16 | 80% | 50% to 87.5% |
+| Assigned start | 9 | 15 | 16 | 60% | 56.25% to 62.5% |
+
+With six missing outcomes in one group and one in the other, the difference
+could range from (8 − 10)/16 to (14 − 9)/16, or **−12.5 to +31.25
+percentage points**. These are logical bounds, without sampling uncertainty.
+The apparent 20-point advantage among those observed could reverse. Asking
+who managed to return for assessment is part of studying the conditions
+of learning. Retain the same accessible follow-up opportunities in both
+conditions and record reasons for absence only when freely offered.
+
 If necessary, compare an assigned schedule matched to a learner's stated
 preference with the option to choose it again. A smaller difference would
 favour schedule fit as an explanation. Comparing only people who selected
@@ -129,12 +146,23 @@ that goal in their own terms and compare a common transfer task only where
 it remains meaningful. Report resources and unfinished work. A self-selected
 project cannot isolate the effect of choice.
 
+**Check whether the learner could use the offer.** In the
+[Montessori paper test](MONTESSORI_AND_ADHD.md), a choice period can
+coincide with scheduled help. Before attributing an outcome to timing,
+distinguish authority to move the start, access to the chosen time and
+help that advances the goal. Preserve required support. If an assigned
+appointment leaves only one feasible slot, keep that case in the comparison
+by offer and disclose the constraint. Do not recode it as a preference.
+
 **Let the question originate with the learner.** In a separate exploratory
 arm, offer the same time and resources for a learner's own investigation
 and a supplied problem. Before starting, invite the learner to suggest
 what would count as progress. Allow them to change that answer. Later,
 ask what question they would now tackle and invite a demonstration on a
-fresh example. Record no new question, a useful decision to stop and a
+fresh example. For a shared project, distinguish who first raised a question,
+who decided to pursue it and who could bring it back after a break. A team
+may finish while one member's question goes unanswered.
+Record no new question, a useful decision to stop and a
 wish for more guidance as distinct outcomes. Keep this arm descriptive
 until reviewers can justify comparing unlike goals.
 
@@ -166,6 +194,44 @@ recommend a change. Code who they ask to adjust, which constraints they
 investigate and where they say there is too little information. Compare
 learning judgements between timing labels at each level of peer impact.
 
+### Four versions to try on paper
+
+Use this fixed fictional work sample. Both loops continue indefinitely.
+
+> The first starts every four beats from zero. The other starts every six
+> from one. They cannot start together because the first always starts on
+> even beats and the other always starts on odd beats. If the second starts
+> at two instead, they first meet at eight.
+
+All versions include a later correctly explained example with different
+numbers. Punctuality has no place in the stated mathematics criteria.
+Arrival is 10.05 in every version. A separate pairing plan can let a partner
+start independently or leave them waiting from 10.00. The timetable flag
+comes from an administrative register. Cross the two facts independently.
+
+| Version | Register | Partner's situation |
+| --- | --- | --- |
+| 1 | On time | Started independently at 10.00 |
+| 2 | Late | Started independently at 10.00 |
+| 3 | On time | Had to wait five minutes |
+| 4 | Late | Had to wait five minutes |
+
+Score one point each for the impossibility prediction, the parity argument
+and the first meeting after the changed offset. The answer key is **3/3
+in every version**. Record minutes lost separately. Compare 2 with 1 and
+4 with 3 for the flag, then 3 with 1 and 4 with 2 for the wait. Keep a
+recommendation about future coordination separate from both scores.
+
+This example exposes a ceiling problem. A perfect solution and explicit
+rubric leave little room for judgement. Try a second set with the parity
+sentence reduced to “They cannot start together.” The key is now 2/3.
+Check whether the independent score changes as intended. A future study
+would need to test whether the pairing plan is credible, use several
+work samples of varying quality and compare open judgements with blinded
+rubric scores. The answer key tests only the exercise.
+
+### Who should adjust?
+
 As a separate check, give one group the cost of adjusting the timetable,
 another the cost of adjusting the pupil's routine, and a third both costs.
 Use equally feasible changes in the fictional case. Reverse which option
@@ -179,8 +245,10 @@ different learning scores, replicate with a blind subject rubric. Check for
 ambiguity about whether punctuality was part of the task. This exercise
 cannot establish institutional intent or actual referral behaviour.
 
-For a separate desk study, compare public school support policies. Can
-someone request help before assessment? Who can adjust the environment?
+The [first desk comparison](MONTESSORI_AND_ADHD.md) found a published
+example of support inside a designated choice period. Extend this to
+public school support policies. Can someone request help before assessment?
+Who can adjust the environment?
 What counts as resolution? Keep a request, a decision, help delivered and
 help experienced as useful distinct. Written rules can establish only what
 the documents specify.

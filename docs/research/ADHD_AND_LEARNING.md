@@ -3,7 +3,8 @@
 **Project LIVE · Exploratory research question · 26 December 2026**
 
 [Research programme](RESEARCH_PROGRAMME.md) · [R00 and R04](../requirements/LEDGER.md) ·
-[Evidence and proposed comparisons](ADHD_METHODS.md)
+[Montessori and ADHD](MONTESSORI_AND_ADHD.md) · [Study evidence](ADHD_EVIDENCE.md) ·
+[Proposed comparisons](ADHD_METHODS.md)
 
 **What happens to the same learner when they can decide what to investigate,
 when to begin, how fast to go and when to ask someone else to set the pace?**
@@ -37,6 +38,23 @@ disappear for good?
 
 These scenes are invented. The first measurement problem is deciding what
 we would need to know about the ordinary successful day.
+
+## Who gets to keep the question?
+
+Suppose the school has already made time for pupils to choose their work.
+That period is also a convenient time for extra teaching. A pupil can get
+the help they need without missing a shared lesson. What happens to the
+question about the delayed beat?
+
+[Three Swedish school accounts and a paper test](MONTESSORI_AND_ADHD.md)
+show why we need to follow the pupil's actual decision. Help can sustain
+the investigation, interrupt it or make a welcome pause possible. Even
+opening the same file afterwards leaves us unsure whether the pupil found
+their way back to the idea.
+
+The [evidence map](ADHD_EVIDENCE.md) separates studies of pupils with ADHD
+from comparisons of entire school programmes. It asks which decisions each
+study actually changed and which outcomes could show learning.
 
 ## What travels from diabetes research?
 
