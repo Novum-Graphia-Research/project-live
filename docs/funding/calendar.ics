@@ -1015,9 +1015,9 @@ DTEND;VALUE=DATE:20261202
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:b0f3854e-9251-52eb-ad4d-22161de35166
-DTSTAMP:20261219T070005Z
-LAST-MODIFIED:20261219T070005Z
-SEQUENCE:3
+DTSTAMP:20261226T070022Z
+LAST-MODIFIED:20261226T070022Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Mozilla Fellowship 2027: mandatory Letter of Intent — deadline
@@ -1031,7 +1031,7 @@ DESCRIPTION:Deadline: 2026-12-18T08:59:00+01:00 (confirmed). Funder states
  t funds required\nNext: LOI cutoff has passed. The FAQ rejects late submis
  sions and extensions. Submitted applicants should retain confirmation and
   await the selection process\; the March full stage is invitation-only.\nV
- erified: 2026-12-19. Check the official call before relying on this record
+ erified: 2026-12-26. Check the official call before relying on this record
  .\nhttps://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/
  2027-call-for-applications/\nhttps://www.mozillafoundation.org/en/what-we-
  do/grantmaking/fellowship/2027-call-for-applications/faqs/\nhttps://assets
@@ -1067,9 +1067,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:ae64adee-3bc9-5514-8b64-3eb079759376
-DTSTAMP:20261219T070005Z
-LAST-MODIFIED:20261219T070005Z
-SEQUENCE:3
+DTSTAMP:20261226T070022Z
+LAST-MODIFIED:20261226T070022Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Mozilla Fellowship 2027: mandatory Letter of Intent — opens
@@ -1083,7 +1083,7 @@ DESCRIPTION:Deadline: 2026-12-18T08:59:00+01:00 (confirmed). Funder states
  t funds required\nNext: LOI cutoff has passed. The FAQ rejects late submis
  sions and extensions. Submitted applicants should retain confirmation and
   await the selection process\; the March full stage is invitation-only.\nV
- erified: 2026-12-19. Check the official call before relying on this record
+ erified: 2026-12-26. Check the official call before relying on this record
  .\nhttps://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/
  2027-call-for-applications/\nhttps://www.mozillafoundation.org/en/what-we-
  do/grantmaking/fellowship/2027-call-for-applications/faqs/\nhttps://assets
@@ -1483,9 +1483,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:84a4c652-a52d-56e1-af24-69abb061f1b9
-DTSTAMP:20261221T070135Z
-LAST-MODIFIED:20261221T070135Z
-SEQUENCE:3
+DTSTAMP:20261226T070022Z
+LAST-MODIFIED:20261226T070022Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EIC Accelerator full-proposal batch 2027-01-20 — deadline
@@ -1494,7 +1494,7 @@ DESCRIPTION:Deadline: 2027-01-20T17:00:00+01:00 (confirmed). 17:00 Brussels
  st Track/Plug-In route\; see the short-proposal record.\nWhere: EU and eli
  gible associated-country applicants\nNext: Confirm admission to the full s
  tage and current portal requirements before choosing this batch.\nVerified
- : 2026-12-21. Check the official call before relying on this record.\nhttp
+ : 2026-12-26. Check the official call before relying on this record.\nhttp
  s://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
 URL:https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en
 DTSTART:20270120T160000Z
@@ -2072,9 +2072,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:bc4b371f-041e-55ac-b9aa-a41de3a059f2
-DTSTAMP:20261213T070303Z
-LAST-MODIFIED:20261213T070303Z
-SEQUENCE:1
+DTSTAMP:20261226T070022Z
+LAST-MODIFIED:20261226T070022Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:TIME UNVERIFIED: ERA4Health IICS4all 2027 — Swedish host signatur
@@ -2083,7 +2083,7 @@ DESCRIPTION:Deadline: 2027-06-28 (confirmed). Calculated as seven calendar
   days after 21 June. Exact signature clock not stated..\nWho: VR-approved
   administering organization for an invited\, submitted full proposal.\nWhe
  re: Sweden\nNext: Arrange signatory in advance. Verify exact Prisma cutoff
-  and recorded signature.\nVerified: 2026-12-13. Check the official call be
+  and recorded signature.\nVerified: 2026-12-26. Check the official call be
  fore relying on this record.\nhttps://era4health.eu/calls/iics4all2027.php
  \nhttps://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf\nhttps://e
  ra4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf\nhttps:/
@@ -2190,9 +2190,9 @@ DTEND;VALUE=DATE:20270122
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:bb90ba97-8a56-5793-a51b-4610e8429e66
-DTSTAMP:20261214T070400Z
-LAST-MODIFIED:20261214T070400Z
-SEQUENCE:1
+DTSTAMP:20261226T070022Z
+LAST-MODIFIED:20261226T070022Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:TIME UNVERIFIED: Forte dementia care — reviews or research uptake
@@ -2203,7 +2203,7 @@ DESCRIPTION:Deadline: 2027-03-04 (confirmed). Date confirmed\; closing cloc
   Forte award. One lead application across both forms.\nWhere: Sweden-led r
  esearch\nNext: For researchers studying care continuity or participation i
  n dementia care. Choose one form\, verify award eligibility and Prisma dea
- dline clock.\nVerified: 2026-12-14. Check the official call before relying
+ dline clock.\nVerified: 2026-12-26. Check the official call before relying
   on this record.\nhttps://forte.se/sok-finansiering/utlysningar/vard-och-o
  msorg-for-personer-med-demenssjukdom-2027
 URL:https://forte.se/sok-finansiering/utlysningar/vard-och-omsorg-for-perso
@@ -2238,9 +2238,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:dcc5966e-de9b-53b3-b09b-c6bf64fc79e5
-DTSTAMP:20261214T070400Z
-LAST-MODIFIED:20261214T070400Z
-SEQUENCE:1
+DTSTAMP:20261226T070022Z
+LAST-MODIFIED:20261226T070022Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Forte dementia care — reviews or research uptake — opens
@@ -2250,7 +2250,7 @@ DESCRIPTION:Deadline: 2027-03-04 (confirmed). Date confirmed\; closing cloc
   Forte award. One lead application across both forms.\nWhere: Sweden-led r
  esearch\nNext: For researchers studying care continuity or participation i
  n dementia care. Choose one form\, verify award eligibility and Prisma dea
- dline clock.\nVerified: 2026-12-14. Check the official call before relying
+ dline clock.\nVerified: 2026-12-26. Check the official call before relying
   on this record.\nhttps://forte.se/sok-finansiering/utlysningar/vard-och-o
  msorg-for-personer-med-demenssjukdom-2027
 URL:https://forte.se/sok-finansiering/utlysningar/vard-och-omsorg-for-perso
@@ -2260,9 +2260,9 @@ DTEND;VALUE=DATE:20261211
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:90b6e3cd-c06e-513f-ae43-939938c2279a
-DTSTAMP:20261214T070400Z
-LAST-MODIFIED:20261214T070400Z
-SEQUENCE:1
+DTSTAMP:20261226T070022Z
+LAST-MODIFIED:20261226T070022Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:TIME UNVERIFIED: Forte dementia care — host signature — deadlin
@@ -2270,7 +2270,7 @@ SUMMARY:TIME UNVERIFIED: Forte dementia care — host signature — deadlin
 DESCRIPTION:Deadline: 2027-03-11 (confirmed). Calculated seven calendar day
  s after 4 March\; clock unknown..\nWho: Host of a submitted eligible appli
  cation.\nWhere: Sweden\nNext: Arrange Prisma signature and confirm its cut
- off clock.\nVerified: 2026-12-14. Check the official call before relying o
+ off clock.\nVerified: 2026-12-26. Check the official call before relying o
  n this record.\nhttps://forte.se/sok-finansiering/utlysningar/vard-och-oms
  org-for-personer-med-demenssjukdom-2027
 URL:https://forte.se/sok-finansiering/utlysningar/vard-och-omsorg-for-perso
@@ -2514,9 +2514,9 @@ DTEND;VALUE=DATE:20270104
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:4bcfe6b2-41a8-56e9-94b8-8381c700125d
-DTSTAMP:20261221T070135Z
-LAST-MODIFIED:20261221T070135Z
-SEQUENCE:2
+DTSTAMP:20261226T070022Z
+LAST-MODIFIED:20261226T070022Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:THCS workforce transformation 2027 — pre-proposal — deadline
@@ -2528,17 +2528,18 @@ DESCRIPTION:Deadline: 2027-01-21T14:00:00+01:00 (confirmed). THCS call expl
  sh leads need a doctorate and an approved research host\; Forte funds non-
  economic activity. Stakeholder participation must include co-design\, test
  ing and validation. Digital tools may contribute but cannot be the primary
-  output.\nWhere: Participating funder countries\, including Sweden\; count
- ry-specific eligibility applies\nNext: Confirm an implementation question
-  about workforce capability and each partner's national eligibility. Techn
- ology must support workforce transformation. Submit through the coordinato
- r to THCS\; Swedish Prisma registration is not required at this stage.\nVe
- rified: 2026-12-21. Check the official call before relying on this record.
- \nhttps://www.thcspartnership.eu/funding/jtc-2027.kl\nhttps://www.thcspart
- nership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf\nhttps://www.thc
- spartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf
- \nhttps://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027
- -thcs
+  output.\nWhere: Participating countries including Sweden\; Portugal/FCT p
+ articipation awaits formal committee approval\nNext: Confirm an implementa
+ tion question about workforce capability and each partner's national eligi
+ bility. Technology must support workforce transformation. Submit through t
+ he coordinator to THCS\; Swedish Prisma registration is not required at th
+ is stage. For Portuguese FCT participation\, confirm committee approval an
+ d the separate commitment requirement.\nVerified: 2026-12-26. Check the of
+ ficial call before relying on this record.\nhttps://www.thcspartnership.eu
+ /funding/jtc-2027.kl\nhttps://www.thcspartnership.eu/kdocs/2257392/thcs-jt
+ c-2027-call-text-v1-6.pdf\nhttps://www.thcspartnership.eu/kdocs/2254754/th
+ cs-jtc-2027-guidelines-applicants-v1.0.pdf\nhttps://forte.se/sok-finansier
+ ing/utlysningar/framtidens-vardsystem-2027-thcs
 URL:https://www.thcspartnership.eu/funding/jtc-2027.kl
 DTSTART:20270121T130000Z
 BEGIN:VALARM
@@ -2569,9 +2570,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:93f8537c-4ec5-525c-a62c-986d4207b6f2
-DTSTAMP:20261221T070135Z
-LAST-MODIFIED:20261221T070135Z
-SEQUENCE:2
+DTSTAMP:20261226T070022Z
+LAST-MODIFIED:20261226T070022Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:THCS workforce transformation 2027 — pre-proposal — opens
@@ -2583,26 +2584,27 @@ DESCRIPTION:Deadline: 2027-01-21T14:00:00+01:00 (confirmed). THCS call expl
  sh leads need a doctorate and an approved research host\; Forte funds non-
  economic activity. Stakeholder participation must include co-design\, test
  ing and validation. Digital tools may contribute but cannot be the primary
-  output.\nWhere: Participating funder countries\, including Sweden\; count
- ry-specific eligibility applies\nNext: Confirm an implementation question
-  about workforce capability and each partner's national eligibility. Techn
- ology must support workforce transformation. Submit through the coordinato
- r to THCS\; Swedish Prisma registration is not required at this stage.\nVe
- rified: 2026-12-21. Check the official call before relying on this record.
- \nhttps://www.thcspartnership.eu/funding/jtc-2027.kl\nhttps://www.thcspart
- nership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf\nhttps://www.thc
- spartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf
- \nhttps://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027
- -thcs
+  output.\nWhere: Participating countries including Sweden\; Portugal/FCT p
+ articipation awaits formal committee approval\nNext: Confirm an implementa
+ tion question about workforce capability and each partner's national eligi
+ bility. Technology must support workforce transformation. Submit through t
+ he coordinator to THCS\; Swedish Prisma registration is not required at th
+ is stage. For Portuguese FCT participation\, confirm committee approval an
+ d the separate commitment requirement.\nVerified: 2026-12-26. Check the of
+ ficial call before relying on this record.\nhttps://www.thcspartnership.eu
+ /funding/jtc-2027.kl\nhttps://www.thcspartnership.eu/kdocs/2257392/thcs-jt
+ c-2027-call-text-v1-6.pdf\nhttps://www.thcspartnership.eu/kdocs/2254754/th
+ cs-jtc-2027-guidelines-applicants-v1.0.pdf\nhttps://forte.se/sok-finansier
+ ing/utlysningar/framtidens-vardsystem-2027-thcs
 URL:https://www.thcspartnership.eu/funding/jtc-2027.kl
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:f56fa4c2-25be-540a-80c7-104152d64d46
-DTSTAMP:20261221T070135Z
-LAST-MODIFIED:20261221T070135Z
-SEQUENCE:2
+DTSTAMP:20261226T070022Z
+LAST-MODIFIED:20261226T070022Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:THCS workforce transformation 2027 — invited full proposal — de
@@ -2615,16 +2617,17 @@ DESCRIPTION:Deadline: 2027-06-24T14:00:00+02:00 (confirmed). THCS call expl
  dish leads need a doctorate and an approved research host\; Forte funds no
  n-economic activity. Stakeholder participation must include co-design\, te
  sting and validation. Digital tools may contribute but cannot be the prima
- ry output.\nWhere: Participating funder countries\, including Sweden\; cou
- ntry-specific eligibility applies\nNext: Only invited pre-proposals advanc
- e. Follow invitation instructions and each national annex\; Swedish applic
- ants also need the separate Forte Prisma registration whose dates remain u
- nknown.\nVerified: 2026-12-21. Check the official call before relying on t
- his record.\nhttps://www.thcspartnership.eu/funding/jtc-2027.kl\nhttps://w
- ww.thcspartnership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf\nhttp
- s://www.thcspartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applican
- ts-v1.0.pdf\nhttps://forte.se/sok-finansiering/utlysningar/framtidens-vard
- system-2027-thcs
+ ry output.\nWhere: Participating countries including Sweden\; Portugal/FCT
+  participation awaits formal committee approval\nNext: Only invited pre-pr
+ oposals advance. Follow invitation instructions and each national annex\;
+  Swedish applicants also need the separate Forte Prisma registration whose
+  dates remain unknown. For Portuguese FCT participation\, confirm committe
+ e approval and the separate commitment requirement.\nVerified: 2026-12-26.
+  Check the official call before relying on this record.\nhttps://www.thcsp
+ artnership.eu/funding/jtc-2027.kl\nhttps://www.thcspartnership.eu/kdocs/22
+ 57392/thcs-jtc-2027-call-text-v1-6.pdf\nhttps://www.thcspartnership.eu/kdo
+ cs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf\nhttps://forte.se/
+ sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs
 URL:https://www.thcspartnership.eu/funding/jtc-2027.kl
 DTSTART:20270624T120000Z
 BEGIN:VALARM

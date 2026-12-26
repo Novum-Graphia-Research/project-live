@@ -537,10 +537,10 @@
         "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf"
       ],
       "next_action": "LOI cutoff has passed. The FAQ rejects late submissions and extensions. Submitted applicants should retain confirmation and await the selection process; the March full stage is invitation-only.",
-      "last_verified": "2026-12-19",
-      "updated_at": "2026-12-19T07:00:05Z",
-      "revision": 3,
-      "change": "Call, FAQ and RFP re-read on 19 December. The 18 December 08:59 CET LOI cutoff has passed; no extension announced. Historical deadline retained."
+      "last_verified": "2026-12-26",
+      "updated_at": "2026-12-26T07:00:22Z",
+      "revision": 4,
+      "change": "Official sources re-read on 26 December; recorded dates unchanged. See dated review for coverage."
     },
     {
       "id": "mozilla-fellowship-2027-full",
@@ -784,10 +784,10 @@
         "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
       ],
       "next_action": "Confirm admission to the full stage and current portal requirements before choosing this batch.",
-      "last_verified": "2026-12-21",
-      "updated_at": "2026-12-21T07:01:35Z",
-      "revision": 3,
-      "change": "Official sources re-read on 21 December before the source review became due. Deadline and prerequisites unchanged; see the dated review for checked sources and limits."
+      "last_verified": "2026-12-26",
+      "updated_at": "2026-12-26T07:00:22Z",
+      "revision": 4,
+      "change": "Official sources re-read on 26 December; recorded dates unchanged. See dated review for coverage."
     },
     {
       "id": "eic-accelerator-full-2027-03-17",
@@ -1035,10 +1035,10 @@
       "deadline_status": "confirmed",
       "opens_on": null,
       "withdrawn": false,
-      "last_verified": "2026-12-13",
-      "updated_at": "2026-12-13T07:03:03Z",
-      "revision": 1,
-      "change": "Newly recorded from official sources on 13 December; the call was announced earlier.",
+      "last_verified": "2026-12-26",
+      "updated_at": "2026-12-26T07:00:22Z",
+      "revision": 2,
+      "change": "VR call page explicitly reconfirms the seven-calendar-day host signature requirement. Previous retrieval gap resolved; exact Prisma clock still unknown.",
       "id": "era4health-iics4all-2027-swedish-signature",
       "title": "ERA4Health IICS4all 2027 — Swedish host signature",
       "deadline": "2027-06-28",
@@ -1087,10 +1087,10 @@
         "https://forte.se/sok-finansiering/utlysningar/vard-och-omsorg-for-personer-med-demenssjukdom-2027"
       ],
       "next_action": "For researchers studying care continuity or participation in dementia care. Choose one form, verify award eligibility and Prisma deadline clock.",
-      "last_verified": "2026-12-14",
-      "updated_at": "2026-12-14T07:04:00Z",
-      "revision": 1,
-      "change": "Added following official-source review on 14 December. This call opened earlier."
+      "last_verified": "2026-12-26",
+      "updated_at": "2026-12-26T07:00:22Z",
+      "revision": 2,
+      "change": "Official sources re-read on 26 December; recorded dates unchanged. See dated review for coverage."
     },
     {
       "id": "forte-dementia-2027-host-signature",
@@ -1107,10 +1107,10 @@
         "https://forte.se/sok-finansiering/utlysningar/vard-och-omsorg-for-personer-med-demenssjukdom-2027"
       ],
       "next_action": "Arrange Prisma signature and confirm its cutoff clock.",
-      "last_verified": "2026-12-14",
-      "updated_at": "2026-12-14T07:04:00Z",
-      "revision": 1,
-      "change": "Added following official-source review on 14 December. This call opened earlier."
+      "last_verified": "2026-12-26",
+      "updated_at": "2026-12-26T07:00:22Z",
+      "revision": 2,
+      "change": "Official sources re-read on 26 December; recorded dates unchanged. See dated review for coverage."
     },
     {
       "id": "era4health-nanodiagncd-2027-preproposal",
@@ -1202,72 +1202,72 @@
     },
     {
       "track": "Transnational health-systems research",
-      "geography": "Participating funder countries, including Sweden; country-specific eligibility applies",
+      "geography": "Participating countries including Sweden; Portugal/FCT participation awaits formal committee approval",
       "eligibility": "Implementation research on health and care workforce transformation. Requires 3-9 independent funded partners, at least three participating countries and two EU/associated countries; maximum two funded partners per country. National annexes govern funding. Swedish leads need a doctorate and an approved research host; Forte funds non-economic activity. Stakeholder participation must include co-design, testing and validation. Digital tools may contribute but cannot be the primary output.",
       "withdrawn": false,
       "sources": [
         "https://www.thcspartnership.eu/funding/jtc-2027.kl",
-        "https://www.thcspartnership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf",
+        "https://www.thcspartnership.eu/kdocs/2257392/thcs-jtc-2027-call-text-v1-6.pdf",
         "https://www.thcspartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf",
         "https://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs"
       ],
-      "last_verified": "2026-12-21",
-      "updated_at": "2026-12-21T07:01:35Z",
-      "revision": 2,
+      "last_verified": "2026-12-26",
+      "updated_at": "2026-12-26T07:00:22Z",
+      "revision": 3,
       "id": "thcs-workforce-2027-preproposal",
       "title": "THCS workforce transformation 2027 — pre-proposal",
       "deadline": "2027-01-21T14:00:00+01:00",
       "deadline_status": "confirmed",
       "time_basis": "THCS call explicitly states 14:00 CET.",
       "opens_on": "2026-11-16",
-      "next_action": "Confirm an implementation question about workforce capability and each partner's national eligibility. Technology must support workforce transformation. Submit through the coordinator to THCS; Swedish Prisma registration is not required at this stage.",
-      "change": "Call text v1.5, guidance and Forte page re-read on 21 December. Clarifies existing stakeholder and primary-output requirements; no new funder amendment or deadline change. Swedish registration dates remain unknown."
+      "next_action": "Confirm an implementation question about workforce capability and each partner's national eligibility. Technology must support workforce transformation. Submit through the coordinator to THCS; Swedish Prisma registration is not required at this stage. For Portuguese FCT participation, confirm committee approval and the separate commitment requirement.",
+      "change": "Call text v1.6 adds conditional Portugal/FCT participation. International deadlines unchanged; national commitment gate recorded separately."
     },
     {
       "track": "Transnational health-systems research",
-      "geography": "Participating funder countries, including Sweden; country-specific eligibility applies",
+      "geography": "Participating countries including Sweden; Portugal/FCT participation awaits formal committee approval",
       "eligibility": "Implementation research on health and care workforce transformation. Requires 3-9 independent funded partners, at least three participating countries and two EU/associated countries; maximum two funded partners per country. National annexes govern funding. Swedish leads need a doctorate and an approved research host; Forte funds non-economic activity. Stakeholder participation must include co-design, testing and validation. Digital tools may contribute but cannot be the primary output.",
       "withdrawn": false,
       "sources": [
         "https://www.thcspartnership.eu/funding/jtc-2027.kl",
-        "https://www.thcspartnership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf",
+        "https://www.thcspartnership.eu/kdocs/2257392/thcs-jtc-2027-call-text-v1-6.pdf",
         "https://www.thcspartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf",
         "https://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs"
       ],
-      "last_verified": "2026-12-21",
-      "updated_at": "2026-12-21T07:01:35Z",
-      "revision": 2,
+      "last_verified": "2026-12-26",
+      "updated_at": "2026-12-26T07:00:22Z",
+      "revision": 3,
       "id": "thcs-workforce-2027-full",
       "title": "THCS workforce transformation 2027 — invited full proposal",
       "deadline": "2027-06-24T14:00:00+02:00",
       "deadline_status": "confirmed",
       "time_basis": "THCS call explicitly states 14:00 CEST.",
       "opens_on": null,
-      "next_action": "Only invited pre-proposals advance. Follow invitation instructions and each national annex; Swedish applicants also need the separate Forte Prisma registration whose dates remain unknown.",
-      "change": "Call text v1.5, guidance and Forte page re-read on 21 December. Clarifies existing stakeholder and primary-output requirements; no new funder amendment or deadline change. Swedish registration dates remain unknown."
+      "next_action": "Only invited pre-proposals advance. Follow invitation instructions and each national annex; Swedish applicants also need the separate Forte Prisma registration whose dates remain unknown. For Portuguese FCT participation, confirm committee approval and the separate commitment requirement.",
+      "change": "Call text v1.6 adds conditional Portugal/FCT participation. International deadlines unchanged; national commitment gate recorded separately."
     },
     {
       "track": "Transnational health-systems research",
-      "geography": "Participating funder countries, including Sweden; country-specific eligibility applies",
+      "geography": "Participating countries including Sweden; Portugal/FCT participation awaits formal committee approval",
       "eligibility": "Implementation research on health and care workforce transformation. Requires 3-9 independent funded partners, at least three participating countries and two EU/associated countries; maximum two funded partners per country. National annexes govern funding. Swedish leads need a doctorate and an approved research host; Forte funds non-economic activity. Stakeholder participation must include co-design, testing and validation. Digital tools may contribute but cannot be the primary output.",
       "withdrawn": false,
       "sources": [
         "https://www.thcspartnership.eu/funding/jtc-2027.kl",
-        "https://www.thcspartnership.eu/kdocs/2256752/thcs-jtc-2027-call-text-v1-5.pdf",
+        "https://www.thcspartnership.eu/kdocs/2257392/thcs-jtc-2027-call-text-v1-6.pdf",
         "https://www.thcspartnership.eu/kdocs/2254754/thcs-jtc-2027-guidelines-applicants-v1.0.pdf",
         "https://forte.se/sok-finansiering/utlysningar/framtidens-vardsystem-2027-thcs"
       ],
-      "last_verified": "2026-12-21",
-      "updated_at": "2026-12-21T07:01:35Z",
-      "revision": 2,
+      "last_verified": "2026-12-26",
+      "updated_at": "2026-12-26T07:00:22Z",
+      "revision": 3,
       "id": "thcs-workforce-2027-swedish-registration",
       "title": "THCS workforce transformation 2027 — Swedish Prisma registration watch",
       "deadline": null,
       "deadline_status": "unknown",
       "time_basis": "Forte has not yet published opening or closing dates for the Swedish registration.",
       "opens_on": null,
-      "next_action": "Swedish applicants invited to the full stage must register with Forte in Prisma. Ensure an approved administering organisation and account, and watch Forte for the separate dates. Do not assume the international cutoff also governs Prisma.",
-      "change": "Call text v1.5, guidance and Forte page re-read on 21 December. Clarifies existing stakeholder and primary-output requirements; no new funder amendment or deadline change. Swedish registration dates remain unknown."
+      "next_action": "Swedish applicants invited to the full stage must register with Forte in Prisma. Ensure an approved administering organisation and account, and watch Forte for the separate dates. Do not assume the international cutoff also governs Prisma. For Portuguese FCT participation, confirm committee approval and the separate commitment requirement.",
+      "change": "Call text v1.6 adds conditional Portugal/FCT participation. International deadlines unchanged; national commitment gate recorded separately."
     },
     {
       "id": "vr-exploratory-2027-watch",
@@ -1369,6 +1369,26 @@
       "updated_at": "2026-12-25T06:59:57Z",
       "revision": 1,
       "change": "New national gate following Portugal joining the call. Relative deadline verified; no exact date inferred."
+    },
+    {
+      "id": "thcs-workforce-2027-portugal-commitment",
+      "title": "THCS workforce — Portuguese commitment prerequisite",
+      "track": "National prerequisite",
+      "geography": "Portugal; FCT participation subject to formal committee approval",
+      "eligibility": "FCT national eligibility applies. PI needs a doctorate by closing and an institutional link at acceptance. Self-funded Portuguese participants are exempt from this statement.",
+      "deadline": null,
+      "deadline_status": "unknown",
+      "time_basis": "Within 10 working days after the 21 January pre-proposal deadline; exact calendar cutoff and clock require confirmation.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://www.thcspartnership.eu/kdocs/2257392/thcs-jtc-2027-call-text-v1-6.pdf"
+      ],
+      "next_action": "Confirm participation approval and national eligibility with FCT; arrange PI and institutional legal-representative signatures.",
+      "last_verified": "2026-12-26",
+      "updated_at": "2026-12-26T07:00:22Z",
+      "revision": 1,
+      "change": "Conditional national prerequisite newly recorded from version 1.6. No exact deadline inferred."
     }
   ]
 }
