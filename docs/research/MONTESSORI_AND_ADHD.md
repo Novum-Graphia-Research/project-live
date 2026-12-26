@@ -142,6 +142,22 @@ that emerged while making the beat may still need a route back. A week
 later, an unfamiliar problem can test whether the idea travelled. Each
 observation answers something the others leave open.
 
+## Does a mixed-age room change the comparison?
+
+The [relative-age studies](ADHD_RELATIVE_AGE.md) give us a reason to check
+which peers a learner actually works with. In a hypothetical mixed-age
+class, a December-born pupil could be among the youngest in their year
+and among the oldest in today's group. The teacher might still use a
+year-specific standard. A seating plan cannot settle which comparison
+matters.
+
+When reading a school account, record who shares the task, who sets its
+pace and whose work provides the example. Ask whether grouping changes
+when help begins. If groups form in response to prior difficulty, a
+comparison of their outcomes confounds the reason for grouping with its
+possible effect. We have no evidence here that Montessori eliminates a
+relative-age effect.
+
 ## Next desk comparison
 
 1. Have two readers independently code the passages above. For each

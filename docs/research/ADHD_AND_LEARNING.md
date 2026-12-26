@@ -4,7 +4,7 @@
 
 [Research programme](RESEARCH_PROGRAMME.md) · [R00 and R04](../requirements/LEDGER.md) ·
 [Montessori and ADHD](MONTESSORI_AND_ADHD.md) · [Study evidence](ADHD_EVIDENCE.md) ·
-[Proposed comparisons](ADHD_METHODS.md)
+[Relative age](ADHD_RELATIVE_AGE.md) · [Proposed comparisons](ADHD_METHODS.md)
 
 **What happens to the same learner when they can decide what to investigate,
 when to begin, how fast to go and when to ask someone else to set the pace?**
@@ -123,6 +123,20 @@ the attendance record influence their judgement of the mathematics. A
 third is that the school keeps these judgements entirely separate. Each
 possibility calls for different evidence.
 
+## Compared with whom?
+
+Put the same drum-machine pupil in two rooms. In one, most classmates
+have had nearly another year to learn how to stop, save their work and
+move on. In the other, most are the pupil's age. A teacher might describe
+the same transition very differently. The transition itself might also
+feel different if everyone else has already packed up.
+
+[Swedish register studies and school-entry cutoffs](ADHD_RELATIVE_AGE.md)
+give us a way to investigate that distinction. They also raise a problem
+for our own design. If age within the class affects who comes to attention,
+a study restricted to pupils with a diagnosis can miss some of the very
+people whose experience we want to understand.
+
 ## Who gets asked to change?
 
 When a timetable and a learner repeatedly collide, which constraints do
@@ -130,9 +144,9 @@ people investigate? Which do they take as fixed? Would they recommend a
 different response if they knew the cost of changing the timetable as
 precisely as they knew the cost of changing the learner's routine?
 
-The [methods note](ADHD_METHODS.md) separates two investigations. One asks
-what conditions help learning. The other asks how institutions interpret
-the same work. Either hypothesis could fail while the other survives.
+The [methods note](ADHD_METHODS.md) separates three questions. What
+conditions help learning? How do institutions interpret the same work?
+Who becomes visible to the people deciding what help to offer?
 
 **First invitation for review.** Invent a third ending to the drum-machine
 story that defeats our proposed measures. What would let us tell the endings

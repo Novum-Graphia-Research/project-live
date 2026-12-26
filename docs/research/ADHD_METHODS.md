@@ -46,20 +46,12 @@ purposive. This is neither a systematic review nor a claim of novelty.
 
 ### Who notices difficulty and who receives help?
 
-- [Halldner et al. (2014)](https://pubmed.ncbi.nlm.nih.gov/24673585/),
-  abstract. Swedish register diagnoses varied with birth month. Parent and
-  self-ratings in separate cohorts showed no corresponding pattern. Those
-  cohorts cannot tell us whether any individual diagnosis was accurate.
-- [Frisira et al. (2024, online)](https://link.springer.com/article/10.1007/s00787-024-02459-x),
-  results and discussion. Relative age within the school year showed a
-  clearer association with teacher than parent ratings. Demands, observation
-  opportunities and reference groups can all differ. The review overlaps
-  earlier studies. Do not count them as independent replications.
-- [Persistence meta-analysis (2023)](https://doi.org/10.1016/S2215-0366%2823%2900272-9),
-  publisher summary. Across 41 studies in the primary analysis, younger
-  relative age did not significantly predict whether ADHD persisted at
-  follow-up. Neither widespread misdiagnosis nor a single explanation of
-  referral differences follows from the age pattern.
+The [relative-age note](ADHD_RELATIVE_AGE.md) expands the original reading
+on Swedish register diagnoses, parent and teacher observations and
+persistence. It separates age at entry from peer position and follows
+the route from a first concern to support. Comparison C below tests one
+part of that route.
+
 - [Skolverket guidance](https://www.skolverket.se/styrning-och-ansvar/regler-och-ansvar/ansvar-i-skolfragor/extra-anpassningar-sarskilt-stod-och-atgardsprogram)
   says schools must not require a diagnosis for support. In its
   [2016 report 440, diagrams 2–3](https://www.skolverket.se/download/18.6bfaca41169863e6a65c553/1553967032486/pdf3686.pdf#page=34),
@@ -252,6 +244,67 @@ Who can adjust the environment?
 What counts as resolution? Keep a request, a decision, help delivered and
 help experienced as useful distinct. Written rules can establish only what
 the documents specify.
+
+## C. Would the same transition attract the same concern?
+
+The [Swedish evidence](ADHD_RELATIVE_AGE.md) cannot separate actual task
+demands from the observer's comparison group. Try changing only the
+comparison an observer is invited to make.
+
+**Fixed fictional case.** A pupil aged eight years and two months solves
+the loop problem correctly. On four of ten transitions the pupil needs a
+second cue to save the work. On each occasion the pupil wants to move on,
+finds the cue helpful and joins the next activity without delaying a peer.
+The pupil wants the cue available tomorrow. No diagnosis or family history
+is given. No evidence is available about other settings.
+
+Everyone sees both of these invented summaries, measured over ten
+comparable opportunities with the same cue available.
+
+- Among 100 pupils of the same age in months, 30 needed a second cue on
+  at least four transitions.
+- Among 100 pupils in the same school year, 10 did so. Most are older.
+
+For the first version, invite comparison with the same-age group first.
+For the second, invite comparison with the school year first. A third
+version gives no prompt. Keep the facts, their display order and the
+available help fixed. In a future reviewed design, allocate versions
+randomly across readers and check that they understood both denominators.
+
+Ask separately how unusual the behaviour appears, whether the cue should
+remain available, whether to explore a wider difficulty and how much
+mathematics the pupil demonstrated. Ask which observation would change
+the answer. Do not ask readers to diagnose the pupil.
+
+**Paper answer key.** The behaviour is less common among year peers
+than among age peers. There are four occasions of help in all versions,
+no observed peer delay and identical evidence of mathematics. There is
+no answer key for how much concern is warranted. A change in the rating
+of rarity alone could be a correct reading of the numbers.
+
+The proposed comparison is the difference between prompts in the share
+recommending further inquiry, with support and maths scores reported
+separately. Repeat with identical frequencies across the two reference
+groups to check for a prompt effect alone. If judgements stay stable
+despite understanding the contrast, that weakens this account of how
+peer comparisons affect recommendations. A difference would show
+sensitivity to framing in the exercise. It could not explain how much of
+a national diagnosis gap comes from schools.
+
+**Keep the learning comparison independent.** For A, a comparison within
+diagnosed learners can still answer a question about those learners.
+To ask who might have been missed, look first for population studies with
+pre-referral measures. If both age position and difficulty affect entry
+to assessment, selecting only diagnosed pupils can create an association
+between them even when none existed at the start. Report the full eligible
+group before examining selected groups.
+
+For any later school study, distinguish expected cohort, actual classroom
+and current task group. Prefer derived age bands and relative position
+where adequate. The paper exercise needs no dates of birth. Any test of
+whether an offer of timing choice works differently by relative age would
+need a planned interaction and adequate precision. The cutoff alone
+cannot answer it.
 
 ## What would change the proposal?
 

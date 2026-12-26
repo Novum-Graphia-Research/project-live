@@ -16,6 +16,12 @@ control over a learner-originated question, tests delayed transfer and
 follows the cost across people. That is a limit of this search. It is
 too early to claim an empty field.
 
+**Who entered the study?** The [relative-age evidence](ADHD_RELATIVE_AGE.md)
+follows a Swedish birth-month association across school-entry rules,
+informants, family histories and later outcomes. If recognition varies with
+the classroom, a diagnosis-based sample can differ between settings before
+a comparison of teaching approaches even begins.
+
 ## Start with the people and decisions closest to the question
 
 ### Montessori and ADHD in the same study
@@ -218,6 +224,12 @@ indexed outcomes are still found. Search the judgement question separately.
 | Decision | Montessori OR "self-directed learning" OR "student-generated questions" OR "instructional choice" OR autonomy OR pacing OR transitions OR "work cycle" |
 | Outcome | transfer OR retention OR effort OR participation OR interruption OR resumption OR "opportunity to learn" |
 | Separate judgement search | (punctuality OR lateness OR behaviour OR behavior OR attendance) AND (grading OR marking OR "teacher judgement" OR "teacher judgment") AND (blind OR vignette OR experiment) |
+
+For the [relative-age question](ADHD_RELATIVE_AGE.md), combine the population
+terms with `("relative age" OR "school starting age" OR "entry cutoff" OR
+"birth month")`. Search again with `(referral OR recognition OR support OR
+deferral OR "family history")`. Code actual and expected school year separately
+and flag comparisons limited to referred or diagnosed pupils.
 
 Log database, exact query, date, hits, duplicates, exclusions with reasons,
 corrections and linked cohorts. Extract age, how ADHD was established,
