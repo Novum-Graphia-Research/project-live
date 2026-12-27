@@ -1,6 +1,6 @@
 # Funding sources and coverage
 
-**Latest source review: 26 December 2026.** The register carries the verification
+**Latest source review: 27 December 2026.** The register carries the verification
 date for each lead. These are discovery sources, not blanket eligibility claims.
 Use official call pages to add deadlines. Never copy a commercial aggregator's
 date without verifying it with the funder.
@@ -66,6 +66,11 @@ rechecked in this pass; Sovereign Tech Fund was rechecked on 23 December:
   displayed a closed 2023 competition. No new call was verified in that review.
 
 ## Source-review record
+
+The [27 December review](reviews/2026-12-27.md) records NLnet's seven-day
+and Pathfinder Open's 60-day reminders. Seven records receive source renewals.
+Four unresolved Horizon topic checks retain their stamps. Draft PR #42 awaits
+approval; main subscription feeds remain unchanged.
 
 The [26 December review](reviews/2026-12-26.md) records THCS version 1.6 and
 conditional Portuguese participation. Eight existing records receive renewals.
