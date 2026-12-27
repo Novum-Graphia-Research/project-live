@@ -4,6 +4,8 @@
 
 [Research programme](RESEARCH_PROGRAMME.md) · [R00 and R04](../requirements/LEDGER.md) · [Research records](README.md)
 
+[Why study ADHD, attention and the work of remembering?](ADHD_EVIDENCE.md)
+
 Project LIVE asks what people learn through sustained use of a particular
 technology and what happens to that capability when the technology changes.
 In diabetes, two routines can produce similar glucose outcomes while asking
@@ -43,6 +45,21 @@ the tool, the pupil and the partner differs. A reliable reminder may
 also free the pupil to concentrate on the duet. That benefit matters
 even if the pupil always chooses to use a reminder.
 
+## What happens during the duet?
+
+Hold tomorrow's correct answer and today's start time fixed. Now change
+one detail in the story.
+
+| During rehearsal | What the successful return would leave out |
+| --- | --- |
+| The pupil trusts the note, enjoys the duet and picks up the question tomorrow. The partner enjoys playing too. | The reminder may already be doing everything the pair wants. |
+| The pupil keeps repeating the question silently and misses a change of tempo. | A possible cost to the other activity. An unfamiliar tempo could also explain the missed change. |
+| The partner offers to remember the question and spends a break writing out the argument. | Work has moved between people. The partner may have enjoyed solving the puzzle. |
+
+A fourth possibility is that the partner suggests a new rhythm that
+makes the original question more interesting. The duet can change the
+investigation itself. Keeping score only of interruptions would miss that.
+
 ## What changes when the tool changes?
 
 Suppose a routine app update moves the saved note to a separate tab.
@@ -72,22 +89,30 @@ As in LIVE's [study of everyday success](https://github.com/Novum-Graphia-Resear
 asking for an account of every transition could itself consume the
 attention we hope to understand.
 
-## Why consider ADHD here?
+## What would change our interpretation?
 
-[Uthus and Løhre (2025)](https://doi.org/10.3389/fpsyg.2025.1624279)
-interviewed two pupils with ADHD and their teachers. Choosing when to
-pause could be helpful, while planning and getting started could be hard.
-That is a reason to ask separately who chooses the cue and what help
-makes it useful. The interviews cannot establish an average benefit.
+Suppose the pupil finds the note immediately but cannot explain the old
+answer. Look back at what they could explain before the update. Without
+that earlier observation, we cannot tell whether an understanding was
+lost or the saved answer had always been enough.
 
-One sampling caution comes from [Halldner et al. (2014)](https://doi.org/10.1111/jcpp.12229).
-Swedish register diagnoses varied with birth month. Parent and self-reports
-in separate cohorts showed no corresponding pattern. A sample recruited
-through diagnosis alone may miss learners with similar support needs.
-The example makes no claim that the experience is specific to ADHD.
+Conversely, imagine the pupil still needs help finding the note, yet
+can show a partner why a new offset changes the result. Counting every
+request for help as a failure would obscure what the pupil learned.
+
+Try a further fictional change. Keep the note and rehearsal time fixed.
+In one version the pupil chooses the reminder time. In another the pupil
+asks a teacher to set it. The reminder sounds at the same time in both.
+What would let us tell whether deciding was useful, burdensome or
+immaterial? Comparing people who chose different arrangements could
+simply reflect what each person already found helpful.
 
 This is a fictional paper exercise. LIVE has collected no participant data
 for it. It proposes no change to care, accommodations or engineering scope.
+Any later work with people would require separate justification, accessible
+consent and ethics review, including safeguarding and ongoing assent for
+children. Use fictional examples in public discussion.
 
-**Question for review.** What is the least intrusive way to distinguish
-finding the file, recovering the idea and using it somewhere new?
+**Question for review.** What is the least intrusive way to find out
+whether the pupil could give the duet their attention and still return
+to the idea they cared about?
