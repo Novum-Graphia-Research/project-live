@@ -32,6 +32,7 @@ specific research snapshots; PRs show subsequent discussion and current status.
 | What does existing AID co-adaptation research already address? | [Trial prior art](https://github.com/Novum-Graphia-Research/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/COADAPTATION_TRIAL_PRIOR_ART.md) |
 | How should ordinary successful self-management be studied? | [Studying ordinary success](https://github.com/Novum-Graphia-Research/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/SAFETY_II_METHODS.md) |
 | How do continuity concerns cross organizational boundaries? | [Organizational interfaces](https://github.com/Novum-Graphia-Research/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/CROSS_ORGANIZATION_CONTINUITY.md) |
+| Under what conditions can an interest emerge and become something people pursue together? | [Studying the Soil](STUDYING_THE_SOIL.md) · Exploratory reading and a reproducible scheduling example |
 
 These are exploratory records, with differing levels of source access and review.
 They are leads for critical assessment, not an audited systematic review. Formal
