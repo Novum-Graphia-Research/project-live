@@ -1,154 +1,93 @@
-# ADHD and learning when the bell rings
+# Returning to a question after an interruption
 
-**Project LIVE · Exploratory research question · 26 December 2026**
+**Project LIVE · Exploratory example in ADHD and learning · 27 December 2026**
 
-[Research programme](RESEARCH_PROGRAMME.md) · [R00 and R04](../requirements/LEDGER.md) ·
-[Montessori and ADHD](MONTESSORI_AND_ADHD.md) · [Study evidence](ADHD_EVIDENCE.md) ·
-[Relative age](ADHD_RELATIVE_AGE.md) · [Proposed comparisons](ADHD_METHODS.md)
+[Research programme](RESEARCH_PROGRAMME.md) · [R00 and R04](../requirements/LEDGER.md) · [Research records](README.md)
 
-**What happens to the same learner when they can decide what to investigate,
-when to begin, how fast to go and when to ask someone else to set the pace?**
+Project LIVE asks what people learn through sustained use of a particular
+technology and what happens to that capability when the technology changes.
+In diabetes, two routines can produce similar glucose outcomes while asking
+different things of the person using them. A change in feedback can reveal
+which parts of a routine carry over and which need rebuilding.
 
-This is a proposal for discussion. Project LIVE has collected no participant
-data for it. It makes no finding about ADHD, schools or AI. It leaves the
-diabetes programme, clinical care and engineering scope unchanged.
+Here is the same measurement problem in a learning activity.
 
-## Two reasons to stay
+**When a tool helps someone stop and return to an idea, what can they carry
+into a new setting, what does the tool preserve for them, and whose attention
+does it take?**
 
-Imagine a pupil working on a drum machine. One loop restarts every four beats,
-another every six. Both start together on beat zero. The pupil predicts
-their starts will coincide again after twelve beats. Then comes a better question.
-What if the second loop starts one beat late?
+## A saved file and an unfinished thought
 
-The bell rings. The pupil keeps working. A school record shows a late arrival
-at the next lesson.
+Imagine a pupil with ADHD making music with a partner. One loop starts
+every four beats and the other every six. Both start on beat zero and meet
+again on beat twelve. While practising, the pupil wonders whether they
+will ever meet if the second loop starts one beat late.
 
-In one version, the pupil discovers why the loops can never meet and later
-uses the idea to solve an unfamiliar problem. In another, the pupil worked it
-out ten minutes ago, wants to leave and cannot manage the transition. A cue
-from a teacher would have been welcome. Both could happen on the same day.
-In any version, a classmate may be waiting for a partner.
+It is time to rehearse a duet. The pupil wants to join their partner and
+keep the question for tomorrow. For several weeks the music app has given
+a reminder before rehearsal and offered a place to leave a short note.
+When the pupil reopens the project, the app shows that note beside the loops.
 
-The attendance record can be perfectly accurate and leave all of this open.
+The pair start on time. The next day the pupil opens the file and correctly
+predicts that the loops will never meet. What made that possible?
 
-Now imagine an **on-time** arrival. Did the pupil save the question and
-pick it up tomorrow? Did someone else spend their break helping them switch?
-Did a well-timed reminder make both activities possible? Did the question
-disappear for good?
+- The pupil may have written “even against odd” and used it to recover the
+  argument. Every multiple of four is even. Adding one to a multiple of
+  six always gives an odd number.
+- The pupil may have saved the answer and still need help explaining it.
+- A partner may have remembered the question and helped reconstruct the
+  argument. Both pupils may value doing this together.
 
-These scenes are invented. The first measurement problem is deciding what
-we would need to know about the ordinary successful day.
+The recorded opening time and correct answer can be identical. The work of
+the tool, the pupil and the partner differs. A reliable reminder may
+also free the pupil to concentrate on the duet. That benefit matters
+even if the pupil always chooses to use a reminder.
 
-## Who gets to keep the question?
+## What changes when the tool changes?
 
-Suppose the school has already made time for pupils to choose their work.
-That period is also a convenient time for extra teaching. A pupil can get
-the help they need without missing a shared lesson. What happens to the
-question about the delayed beat?
+Suppose a routine app update moves the saved note to a separate tab.
+The reminder, the note itself and the pupil's usual support remain available.
+Now the pupil takes longer to resume. They might be looking for the note,
+reconstructing the argument or deciding to pursue a different idea.
 
-[Three Swedish school accounts and a paper test](MONTESSORI_AND_ADHD.md)
-show why we need to follow the pupil's actual decision. Help can sustain
-the investigation, interrupt it or make a welcome pause possible. Even
-opening the same file afterwards leaves us unsure whether the pupil found
-their way back to the idea.
+Use the [transfer and recovery distinction](https://github.com/Novum-Graphia-Research/project-live/blob/c40e261f20b3c3ddf179aa0cea28639bd8dc4387/docs/research/RELATIONAL_CAPABILITY/02_MEASUREMENT_AND_STRUCTURAL_TRANSFER.md)
+from the exploratory work in PR #27 to separate the observations.
 
-The [evidence map](ADHD_EVIDENCE.md) separates studies of pupils with ADHD
-from comparisons of entire school programmes. It asks which decisions each
-study actually changed and which outcomes could show learning.
-
-## What travels from diabetes research?
-
-In Project LIVE's [research programme](RESEARCH_PROGRAMME.md), a stable
-glucose outcome can coexist with changing effort, understanding and reliance
-on a particular configuration. A device change may reveal what a familiar
-routine had concealed. Here the configuration includes the timetable, people,
-tools, expectations and the learner's authority to change them.
-
-| Earlier question in LIVE | Educational comparison it suggests |
+| Moment | What would help distinguish the explanations? |
 | --- | --- |
-| [What made an ordinary success possible?](https://github.com/Novum-Graphia-Research/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/SAFETY_II_METHODS.md) | Sample smooth transitions as well as late ones. Ask whose planning, prompting and recovery made them possible. |
-| [Can the same record arise from different capabilities?](https://github.com/Novum-Graphia-Research/project-live/blob/c40e261f20b3c3ddf179aa0cea28639bd8dc4387/docs/research/RELATIONAL_CAPABILITY/01_ADAPTATION_AND_IDENTIFIABILITY.md) | Hold the recorded result fixed. Vary what evidence is available about understanding, support and the learner's intention. |
-| [What transfers and what must be rebuilt?](https://github.com/Novum-Graphia-Research/project-live/blob/c40e261f20b3c3ddf179aa0cea28639bd8dc4387/docs/research/RELATIONAL_CAPABILITY/02_MEASUREMENT_AND_STRUCTURAL_TRANSFER.md) | Change the example while preserving its rule. Score the first attempt separately from recovery after feedback and later retention. |
-| [Where does responsibility end?](https://github.com/Novum-Graphia-Research/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/CROSS_ORGANIZATION_CONTINUITY.md) | A referral can be complete while access to help is still unresolved. Check what changed for the learner after the handoff. |
+| Familiar routine | Could the pupil pause when they wanted, join the duet and resume the question? What did each person do? |
+| First return after the change | Could the pupil locate the note? Once it was visible, could they recover the idea? Record help at each step. |
+| A new case | Delay the second loop by two beats. Can the pupil predict and explain the first meeting at beat eight? Listing beats is a valid strategy. |
+| Later use | Does the extra work persist, disappear with practice or move to the partner? Is the arrangement welcome to both? |
 
-Three related drafts sharpen the question. [Assistance and learning](https://github.com/Novum-Graphia-Research/project-live/blob/8ec87f57bcbc24ff321c589b4b647dc21b2ae219/docs/research/CAPABILITY_DEVELOPMENT.md)
-asks what someone can do on an unfamiliar task. [Who gets the time back?](https://github.com/Novum-Graphia-Research/project-live/blob/2cc21eeef6a94a63a1d53d2b68e4a47f2c029136/docs/research/SKYDIVE_DISCOURSE.md)
-prompts us to follow effort into the next activity and across people.
-[Continuity of choice](https://github.com/Novum-Graphia-Research/project-live/blob/c96d0f9549aabd8024b298e0e023aad66a984731/docs/research/CONTINUITY_OF_CHOICE.md) asks whether a new intention can
-emerge during an activity. The pupil wanted to make a beat. The question
-about timing came later. A study that only scores completion of the original
-task would miss it.
+Compare with another return under the familiar layout to check ordinary
+variation and practice. If finding the note takes longer but reasoning
+once it is found stays intact, the first place to look is access to the
+cue. If both layouts work equally well, record that too. A single correct
+answer cannot establish that the tool taught the strategy.
 
-These links pin exploratory work from PRs #22, #27 and #43–45. Each retains
-its own review status. What travels is a way of asking questions. Diabetes
-research supplies no clinical evidence about ADHD.
+The pupil may choose to abandon the question. A return time alone cannot
+distinguish that choice from wanting to resume and being unable to do so.
+As in LIVE's [study of everyday success](https://github.com/Novum-Graphia-Research/project-live/blob/07f215ca9fcdf2f4d0204f6572deed84cb95df29/docs/research/SAFETY_II_METHODS.md),
+asking for an account of every transition could itself consume the
+attention we hope to understand.
 
-## What should the school be able to tell us?
+## Why consider ADHD here?
 
-**Learning.** Can the learner explain a rule, recognise when it fails and use
-it elsewhere? Long concentration, a polished AI-assisted answer and an
-on-time submission each leave that question open.
+[Uthus and Løhre (2025)](https://doi.org/10.3389/fpsyg.2025.1624279)
+interviewed two pupils with ADHD and their teachers. Choosing when to
+pause could be helpful, while planning and getting started could be hard.
+That is a reason to ask separately who chooses the cue and what help
+makes it useful. The interviews cannot establish an average benefit.
 
-**Control.** Could the learner begin, stay, stop and return when they wanted
-to? Choosing a predictable timetable or delegating reminders can be an
-exercise of agency. The freedom to keep going matters little if stopping
-when you want to remains out of reach.
+One sampling caution comes from [Halldner et al. (2014)](https://doi.org/10.1111/jcpp.12229).
+Swedish register diagnoses varied with birth month. Parent and self-reports
+in separate cohorts showed no corresponding pattern. A sample recruited
+through diagnosis alone may miss learners with similar support needs.
+The example makes no claim that the experience is specific to ADHD.
 
-**Participation.** Did the learner get to do something they valued with
-other people? Did a partner lose a turn? A shared start can make a duet
-possible. An identical deadline for a solo exercise may serve a different
-purpose. Ask what coordination actually required.
+This is a fictional paper exercise. LIVE has collected no participant data
+for it. It proposes no change to care, accommodations or engineering scope.
 
-**Cost.** What did the learner, peers, family and staff have to do? Include
-quiet success with little effort, abandoned attempts and unwanted help.
-Time saved in class may reappear as work at home.
-
-ADHD belongs in this inquiry because difficulties with attention and impulse
-control can affect everyday life across settings and vary with the situation
-([1177](https://www.1177.se/sjukdomar--besvar/hjarna-och-nerver/neuropsykiatriska-funktionsnedsattningar/adhd/)).
-A learner can understand the mathematics and still need considerable support.
-Success in a chosen activity cannot rule out ADHD. Tardiness cannot establish
-it. A benefit from choice might also be common across learners.
-
-## When could conformity enter the measure?
-
-Suppose a pupil must arrive at the scheduled time to have their solution
-marked. A missing mark can mean that the pupil missed the assessment,
-that they could not solve the problem, or both. Even perfect agreement
-among markers tells us little about the work they never saw. Count who
-had a chance to demonstrate understanding before comparing scores.
-
-A second possibility is that the marker sees the solution and still lets
-the attendance record influence their judgement of the mathematics. A
-third is that the school keeps these judgements entirely separate. Each
-possibility calls for different evidence.
-
-## Compared with whom?
-
-Put the same drum-machine pupil in two rooms. In one, most classmates
-have had nearly another year to learn how to stop, save their work and
-move on. In the other, most are the pupil's age. A teacher might describe
-the same transition very differently. The transition itself might also
-feel different if everyone else has already packed up.
-
-[Swedish register studies and school-entry cutoffs](ADHD_RELATIVE_AGE.md)
-give us a way to investigate that distinction. They also raise a problem
-for our own design. If age within the class affects who comes to attention,
-a study restricted to pupils with a diagnosis can miss some of the very
-people whose experience we want to understand.
-
-## Who gets asked to change?
-
-When a timetable and a learner repeatedly collide, which constraints do
-people investigate? Which do they take as fixed? Would they recommend a
-different response if they knew the cost of changing the timetable as
-precisely as they knew the cost of changing the learner's routine?
-
-The [methods note](ADHD_METHODS.md) separates three questions. What
-conditions help learning? How do institutions interpret the same work?
-Who becomes visible to the people deciding what help to offer?
-
-**First invitation for review.** Invent a third ending to the drum-machine
-story that defeats our proposed measures. What would let us tell the endings
-apart without making someone spend their day proving they were paying
-attention? Use fictional examples in public discussion.
+**Question for review.** What is the least intrusive way to distinguish
+finding the file, recovering the idea and using it somewhere new?
