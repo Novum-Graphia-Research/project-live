@@ -37,6 +37,12 @@ These are exploratory records, with differing levels of source access and review
 They are leads for critical assessment, not an audited systematic review. Formal
 examples illustrate assumptions; they do not establish clinical mechanisms.
 
+## An experiment in shared responsibility
+
+[Who Regulates the Regulators?](regulators/README.md) tests whether separate
+services can all meet their targets while a person misses a deadline. An
+independent proposal with contrary evidence and a runnable scheduling game.
+
 ## Work to date and next steps
 
 We have formulated research questions and competing hypotheses, investigated
