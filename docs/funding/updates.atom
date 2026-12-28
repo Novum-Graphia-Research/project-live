@@ -2,12 +2,123 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
   <title>Project LIVE funding updates</title>
-  <updated>2026-12-27T06:59:42Z</updated>
+  <updated>2026-12-28T07:02:34Z</updated>
   <link href="https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom" rel="self" />
   <link href="https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding" />
   <author>
     <name>Project LIVE contributors</name>
   </author>
+  <entry>
+    <id>urn:uuid:cde745ed-ede8-55a9-8af4-4a5127f06c7e</id>
+    <title>Breakthrough T1D FY27 Innovative Awards — full proposal</title>
+    <updated>2026-12-28T07:02:34Z</updated>
+    <link href="https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27InnovativeRFA.pdf" />
+    <content type="text">30-day reminder on 28 December. Official RFA recovered via directory link and re-read; deadline and eligibility unchanged.
+
+Deadline: 2027-01-27T17:00:00-05:00 (confirmed). 17:00 Eastern explicitly stated in RFA; January EST = 23:00 CET.
+Who: Qualified doctoral/equivalent investigators with faculty/equivalent positions. Focused, testable high-risk T1D research; preliminary data not required. Not a direct for-profit company award. Merely incremental studies and resource generation alone are excluded.
+Where: US and foreign non-profit/public organizations
+Next: Submit the full proposal directly in RMS360. The RFA lists no separate LOI. Check host eligibility, templates and extra documentation for human-subject research.
+Verified: 2026-12-28. Check the official call before relying on this record.
+https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27InnovativeRFA.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:c06180f7-44e2-5dcc-9a0f-3d59d6684c5b</id>
+    <title>Swedish Research Council clinical treatment studies 2027</title>
+    <updated>2026-12-28T07:02:34Z</updated>
+    <link href="https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-studie-inom-behandlingsforskning.html" />
+    <content type="text">Official sources re-read on 28 December; dates unchanged. See dated review for source scope and newly recorded conditional IICS4all prerequisites.
+
+Deadline: 2027-02-09 (confirmed). Date confirmed by upcoming call. Closing time and timezone not yet published..
+Who: Swedish clinical-research route. The 2027 procedure requires a full application directly and support letters from every participating region. Final investigator, host and study requirements await the actual call.
+Where: Sweden; exact 2027 administering-organization rules await full call
+Next: Prepare institutional and regional support for direct full submission; recheck full 2027 eligibility and cutoff clock when the call opens on 5 January.
+Verified: 2026-12-28. Check the official call before relying on this record.
+https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-studie-inom-behandlingsforskning.html
+https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlingsforskning.html
+https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-utlysningsaret-2027---nyheter-och-datum.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:20771ae3-a183-52d7-9c28-ac3d0b3a971a</id>
+    <title>ERA4Health IICS4all 2027 — international pre-proposal</title>
+    <updated>2026-12-28T07:02:34Z</updated>
+    <link href="https://era4health.eu/calls/iics4all2027.php" />
+    <content type="text">Official sources re-read on 28 December; dates unchanged. See dated review for source scope and newly recorded conditional IICS4all prerequisites.
+
+Deadline: 2027-01-14T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated..
+Who: Multinational investigator-initiated phase III randomised comparative-effectiveness or off-patent repurposing studies. New interventions, non-CE-marked devices and observational-only studies are excluded. Check every funder's national rules.
+Where: At least three participating countries; consortium and funder-specific rules apply
+Next: Confirm trial scope and every national rule. Swedish applicants must notify the VR national contact before consortium submission and also submit Prisma by 21 January. Breakthrough T1D applicants must confirm eligibility before submission. UK support requires NIHR notice at least seven days before submission deadline. The optional ECRIN supplement required contact by 30 November 2026 and a signed letter; do not assume late access.
+Verified: 2026-12-28. Check the official call before relying on this record.
+https://era4health.eu/calls/iics4all2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
+https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:f580693f-cc3c-5cc9-ad0c-2b01ed1ed895</id>
+    <title>ERA4Health IICS4all 2027 — Swedish parallel pre-proposal</title>
+    <updated>2026-12-28T07:02:34Z</updated>
+    <link href="https://era4health.eu/calls/iics4all2027.php" />
+    <content type="text">Official sources re-read on 28 December; dates unchanged. See dated review for source scope and newly recorded conditional IICS4all prerequisites.
+
+Deadline: 2027-01-21T14:00:00+01:00 (confirmed). 14:00 Swedish page, interpreted as Europe/Stockholm CET..
+Who: Researcher holding a doctorate at a VR-approved host, employment at least 20% during the award. Company researchers cannot receive VR funding.
+Where: Sweden, with mandatory international consortium
+Next: Notify the VR national contact before international submission by 14 January. Submit matching Prisma application by 21 January. Check responsible-internationalisation attestation and host guidance, single-consortium and grant-overlap restrictions.
+Verified: 2026-12-28. Check the official call before relying on this record.
+https://era4health.eu/calls/iics4all2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
+https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html
+https://www.vr.se/soka-finansiering/krav-och-villkor/internationellt-samarbete.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:f6544e1b-6afc-527a-b5d5-8b4fe5161820</id>
+    <title>NLnet GeoCommons — first call</title>
+    <updated>2026-12-28T07:02:34Z</updated>
+    <link href="https://nlnet.nl/geocommons/" />
+    <content type="text">Official sources re-read on 28 December; dates unchanged. See dated review for source scope and newly recorded conditional IICS4all prerequisites.
+
+Deadline: 2027-03-03T12:00:00+01:00 (confirmed). Funder explicitly states 3 March 2027 at 12:00 CET (noon)..
+Who: Individuals, informal groups and organisations can apply for geospatial R&amp;D. Results must be openly licensed, with scientific outputs open access. GenAI projects are excluded unless directly relevant and already used by more than one million active human users; non-generative automation is allowed. Check conflict-of-interest exclusions and the human-authorship policy.
+Where: International with a strong European dimension; ordinarily at least 60% of funds to participants from Horizon Europe-eligible countries
+Next: For followers developing reusable geospatial components: check thematic fit, European dimension and GenAI/provenance restrictions before the January opening. Applications must be human-written in English. Later clarification is invitation-based; no separate fixed LOI date is published. Generic health AI is not sufficient fit.
+Verified: 2026-12-28. Check the official call before relying on this record.
+https://nlnet.nl/geocommons/
+https://nlnet.nl/geocommons/eligibility/
+https://nlnet.nl/geocommons/guideforapplicants/
+https://nlnet.nl/geocommons/faq/
+https://nlnet.nl/foundation/policies/generativeAI/2.0/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:8f620caa-51af-5362-ab88-a417340d75cc</id>
+    <title>ERA4Health IICS4all: mandatory NIHR advance notice</title>
+    <updated>2026-12-28T07:02:34Z</updated>
+    <link href="https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf" />
+    <content type="text">Newly recorded prerequisite from official guidance on 28 December; not a newly introduced funder condition.
+
+Deadline: 2027-01-07 (confirmed). Calculated from 14 January minus at least seven days; separate cutoff clock not specified. Confirm receipt requirements with NIHR..
+Who: Consortia requesting UK NIHR support; UK national remit and host rules apply.
+Where: UK applicants within an international consortium
+Next: Verify the UK component with NIHR and send the required one-page notice at least seven days before the pre-proposal deadline. No notice has been sent by this watch.
+Verified: 2026-12-28. Check the official call before relying on this record.
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:004b9cbe-3d2a-55c3-92d8-b9ef47a98d82</id>
+    <title>ERA4Health IICS4all: optional ECRIN supplement contact gate</title>
+    <updated>2026-12-28T07:02:34Z</updated>
+    <link href="https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf" />
+    <content type="text">Newly recorded prerequisite from official guidance on 28 December; not a newly introduced funder condition.
+
+Deadline: 2026-11-30 (confirmed). Published contact deadline; clock unspecified. Already passed when first recorded..
+Who: Only consortia seeking the additional cross-cutting management support through ECRIN; not a prerequisite for every IICS4all proposal.
+Where: Participating international clinical-study consortia
+Next: Check whether timely contact occurred and obtain the signed service letter for the pre-proposal. If missed, ask ECRIN about availability; no exception is assumed. Otherwise describe alternative trial-management support.
+Verified: 2026-12-28. Check the official call before relying on this record.
+https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf</content>
+  </entry>
   <entry>
     <id>urn:uuid:aa6eee77-487c-5d13-ba12-3cb26dd632ee</id>
     <title>NLnet Restack / CodeSupply January 2027 call</title>
@@ -606,20 +717,6 @@ https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysni
 https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-utlysningsaret-2027---nyheter-och-datum.html</content>
   </entry>
   <entry>
-    <id>urn:uuid:1867f7db-e010-5f06-92e6-bc1d01b5fa2f</id>
-    <title>Breakthrough T1D FY27 Innovative Awards — full proposal</title>
-    <updated>2026-12-23T07:02:42Z</updated>
-    <link href="https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27InnovativeRFA.pdf" />
-    <content type="text">Official sources re-read on 23 December; recorded dates and conditions unchanged. See the dated source review for coverage and remaining limitations.
-
-Deadline: 2027-01-27T17:00:00-05:00 (confirmed). 17:00 Eastern explicitly stated in RFA; January EST = 23:00 CET.
-Who: Qualified doctoral/equivalent investigators with faculty/equivalent positions. Focused, testable high-risk T1D research; preliminary data not required. Not a direct for-profit company award. Merely incremental studies and resource generation alone are excluded.
-Where: US and foreign non-profit/public organizations
-Next: Submit the full proposal directly in RMS360. The RFA lists no separate LOI. Check host eligibility, templates and extra documentation for human-subject research.
-Verified: 2026-12-23. Check the official call before relying on this record.
-https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27InnovativeRFA.pdf</content>
-  </entry>
-  <entry>
     <id>urn:uuid:bc27ba20-0139-52c8-86c3-1e6c62b39794</id>
     <title>Sovereign Tech Fund: established open infrastructure</title>
     <updated>2026-12-23T07:02:42Z</updated>
@@ -778,57 +875,6 @@ Verified: 2026-12-23. Check the official call before relying on this record.
 https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en</content>
   </entry>
   <entry>
-    <id>urn:uuid:fc39d90e-6084-5058-825c-962848514755</id>
-    <title>Swedish Research Council clinical treatment studies 2027</title>
-    <updated>2026-12-23T07:02:42Z</updated>
-    <link href="https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-studie-inom-behandlingsforskning.html" />
-    <content type="text">Official sources re-read on 23 December; recorded dates and conditions unchanged. See the dated source review for coverage and remaining limitations.
-
-Deadline: 2027-02-09 (confirmed). Date confirmed by upcoming call. Closing time and timezone not yet published..
-Who: Swedish clinical-research route. The 2027 procedure requires a full application directly and support letters from every participating region. Final investigator, host and study requirements await the actual call.
-Where: Sweden; exact 2027 administering-organization rules await full call
-Next: Prepare institutional and regional support for direct full submission; recheck full 2027 eligibility and cutoff clock when the call opens on 5 January.
-Verified: 2026-12-23. Check the official call before relying on this record.
-https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-studie-inom-behandlingsforskning.html
-https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlingsforskning.html
-https://www.vr.se/aktuellt/nyheter/nyhetsarkiv/2026-11-11-utlysningsaret-2027---nyheter-och-datum.html</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:cca8281c-9314-5cdf-a202-f5d29d26933a</id>
-    <title>ERA4Health IICS4all 2027 — international pre-proposal</title>
-    <updated>2026-12-23T07:02:42Z</updated>
-    <link href="https://era4health.eu/calls/iics4all2027.php" />
-    <content type="text">Official sources re-read on 23 December; recorded dates and conditions unchanged. See the dated source review for coverage and remaining limitations.
-
-Deadline: 2027-01-14T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated..
-Who: Multinational investigator-initiated phase III randomised comparative-effectiveness or off-patent repurposing studies. New interventions, non-CE-marked devices and observational-only studies are excluded. Check every funder's national rules.
-Where: At least three participating countries; consortium and funder-specific rules apply
-Next: Confirm trial scope and every national rule. Swedish applicants must notify the VR national contact before consortium submission and also submit Prisma by 21 January. Breakthrough T1D applicants must confirm eligibility before submission.
-Verified: 2026-12-23. Check the official call before relying on this record.
-https://era4health.eu/calls/iics4all2027.php
-https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
-https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
-https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:902e02e6-f6d0-5cff-a850-b137fb5c6ff5</id>
-    <title>ERA4Health IICS4all 2027 — Swedish parallel pre-proposal</title>
-    <updated>2026-12-23T07:02:42Z</updated>
-    <link href="https://era4health.eu/calls/iics4all2027.php" />
-    <content type="text">Official sources re-read on 23 December; recorded dates and conditions unchanged. See the dated source review for coverage and remaining limitations.
-
-Deadline: 2027-01-21T14:00:00+01:00 (confirmed). 14:00 Swedish page, interpreted as Europe/Stockholm CET..
-Who: Researcher holding a doctorate at a VR-approved host, employment at least 20% during the award. Company researchers cannot receive VR funding.
-Where: Sweden, with mandatory international consortium
-Next: Notify the VR national contact before international submission by 14 January. Submit matching Prisma application by 21 January. Check responsible-internationalisation attestation and host guidance, single-consortium and grant-overlap restrictions.
-Verified: 2026-12-23. Check the official call before relying on this record.
-https://era4health.eu/calls/iics4all2027.php
-https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
-https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
-https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html
-https://www.vr.se/soka-finansiering/krav-och-villkor/internationellt-samarbete.html</content>
-  </entry>
-  <entry>
     <id>urn:uuid:b93d4c8c-4f41-5aad-ace2-7150816697e0</id>
     <title>Vinnova ShiftSweden: innovation projects in transition labs</title>
     <updated>2026-12-23T07:02:42Z</updated>
@@ -934,24 +980,6 @@ Where: Swedish Research Council programme; eligible host countries and applicant
 Next: Follow the 17 March opening for applicant and host rules, submission stages and exact cutoff. Assess fit for a short test of a potentially groundbreaking research idea; later support is not assured.
 Verified: 2026-12-17. Check the official call before relying on this record.
 https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-explorativt-bidrag-inom-banbrytande-forskning-2027.html</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:988c09ed-5435-5f0c-ae70-9d44f597af5e</id>
-    <title>NLnet GeoCommons — first call</title>
-    <updated>2026-12-16T07:05:49Z</updated>
-    <link href="https://nlnet.nl/geocommons/" />
-    <content type="text">Newly recorded from official call, eligibility, guide, FAQ and policy. Opens 3 January and closes 3 March 2027; distinct from the existing January Restack/CodeSupply cutoff.
-
-Deadline: 2027-03-03T12:00:00+01:00 (confirmed). Funder explicitly states 3 March 2027 at 12:00 CET (noon)..
-Who: Individuals, informal groups and organisations can apply for geospatial R&amp;D. Results must be openly licensed, with scientific outputs open access. GenAI projects are excluded unless directly relevant and already used by more than one million active human users; non-generative automation is allowed. Check conflict-of-interest exclusions and the human-authorship policy.
-Where: International with a strong European dimension; ordinarily at least 60% of funds to participants from Horizon Europe-eligible countries
-Next: For followers developing reusable geospatial components: check thematic fit, European dimension and GenAI/provenance restrictions before the January opening. Applications must be human-written in English. Later clarification is invitation-based; no separate fixed LOI date is published. Generic health AI is not sufficient fit.
-Verified: 2026-12-16. Check the official call before relying on this record.
-https://nlnet.nl/geocommons/
-https://nlnet.nl/geocommons/eligibility/
-https://nlnet.nl/geocommons/guideforapplicants/
-https://nlnet.nl/geocommons/faq/
-https://nlnet.nl/foundation/policies/generativeAI/2.0/</content>
   </entry>
   <entry>
     <id>urn:uuid:d9dfaffb-5842-55f1-bf48-48402c9ba524</id>
