@@ -85,9 +85,9 @@ DTEND;VALUE=DATE:20261104
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:767f0a64-e0d3-5878-96f6-1419ed07b5c5
-DTSTAMP:20261227T065942Z
-LAST-MODIFIED:20261227T065942Z
-SEQUENCE:5
+DTSTAMP:20261229T070034Z
+LAST-MODIFIED:20261229T070034Z
+SEQUENCE:6
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova Innovativa Startups 2026 — deadline
@@ -97,7 +97,7 @@ DESCRIPTION:Deadline: 2027-01-12T14:00:00+01:00 (confirmed). 14:00 on Swedi
  urnover/balance-sheet and distribution limits. Check all conditions at dec
  ision date.\nWhere: Sweden\nNext: Community opportunity: check company age
   and every eligibility condition before investing application work.\nVerif
- ied: 2026-12-27. Check the official call before relying on this record.\nh
+ ied: 2026-12-29. Check the official call before relying on this record.\nh
  ttps://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
 URL:https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
 DTSTART:20270112T130000Z
@@ -129,9 +129,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:aaf09d13-ad71-5a52-9410-bb7d0d04c320
-DTSTAMP:20261227T065942Z
-LAST-MODIFIED:20261227T065942Z
-SEQUENCE:5
+DTSTAMP:20261229T070034Z
+LAST-MODIFIED:20261229T070034Z
+SEQUENCE:6
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova Innovativa Startups 2026 — opens
@@ -141,7 +141,7 @@ DESCRIPTION:Deadline: 2027-01-12T14:00:00+01:00 (confirmed). 14:00 on Swedi
  urnover/balance-sheet and distribution limits. Check all conditions at dec
  ision date.\nWhere: Sweden\nNext: Community opportunity: check company age
   and every eligibility condition before investing application work.\nVerif
- ied: 2026-12-27. Check the official call before relying on this record.\nh
+ ied: 2026-12-29. Check the official call before relying on this record.\nh
  ttps://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
 URL:https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/
 DTSTART;VALUE=DATE:20261012
@@ -431,9 +431,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:ff9962eb-d810-5001-a1dd-83da996360f4
-DTSTAMP:20261217T070343Z
-LAST-MODIFIED:20261217T070343Z
-SEQUENCE:3
+DTSTAMP:20261229T070034Z
+LAST-MODIFIED:20261229T070034Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Eurostars spring 2027\, call 12 — deadline
@@ -441,14 +441,16 @@ DESCRIPTION:Deadline: 2027-03-04T14:00:00+01:00 (confirmed). 14:00 CET expl
  icitly confirmed in the official central submission portal.\nWho: Innovati
  ve SME-led consortium: at least two independent entities in two Eurostars
   countries. National rules also apply\; Swedish companies need two registe
- red annual reports and employer registration\, plus financial assessment.\
- nWhere: International Eurostars consortium\; national funding rules apply\
- nNext: Check SME cost share\, participant/country caps\, signatures and ea
- ch national annex. Central portal confirms 17 December opening\; do not in
- fer eligibility for any named partner.\nVerified: 2026-12-17. Check the of
- ficial call before relying on this record.\nhttps://www.vinnova.se/en/call
- s-for-proposals/eurostars/eurostars-spring-2027-call-12/\nhttps://www.vinn
- ova.se/eurostars/\nhttps://myeurekaproject.org/competition/31/overview
+ red annual reports and employer registration\, plus financial assessment.
+  Each Swedish project participant may allocate at most 20% of its budget t
+ o external consultants.\nWhere: International Eurostars consortium\; natio
+ nal funding rules apply\nNext: Check SME cost share\, participant/country
+  caps\, signatures and each national annex. Central portal confirms 17 Dec
+ ember opening\; do not infer eligibility for any named partner.\nVerified:
+  2026-12-29. Check the official call before relying on this record.\nhttps
+ ://www.vinnova.se/en/calls-for-proposals/eurostars/eurostars-spring-2027-c
+ all-12/\nhttps://www.vinnova.se/eurostars/\nhttps://myeurekaproject.org/co
+ mpetition/31/overview
 URL:https://www.vinnova.se/en/calls-for-proposals/eurostars/eurostars-sprin
  g-2027-call-12/
 DTSTART:20270304T130000Z
@@ -480,9 +482,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:eee48393-4694-5cc5-946b-5c63aaa43a89
-DTSTAMP:20261217T070343Z
-LAST-MODIFIED:20261217T070343Z
-SEQUENCE:3
+DTSTAMP:20261229T070034Z
+LAST-MODIFIED:20261229T070034Z
+SEQUENCE:4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Eurostars spring 2027\, call 12 — opens
@@ -490,14 +492,16 @@ DESCRIPTION:Deadline: 2027-03-04T14:00:00+01:00 (confirmed). 14:00 CET expl
  icitly confirmed in the official central submission portal.\nWho: Innovati
  ve SME-led consortium: at least two independent entities in two Eurostars
   countries. National rules also apply\; Swedish companies need two registe
- red annual reports and employer registration\, plus financial assessment.\
- nWhere: International Eurostars consortium\; national funding rules apply\
- nNext: Check SME cost share\, participant/country caps\, signatures and ea
- ch national annex. Central portal confirms 17 December opening\; do not in
- fer eligibility for any named partner.\nVerified: 2026-12-17. Check the of
- ficial call before relying on this record.\nhttps://www.vinnova.se/en/call
- s-for-proposals/eurostars/eurostars-spring-2027-call-12/\nhttps://www.vinn
- ova.se/eurostars/\nhttps://myeurekaproject.org/competition/31/overview
+ red annual reports and employer registration\, plus financial assessment.
+  Each Swedish project participant may allocate at most 20% of its budget t
+ o external consultants.\nWhere: International Eurostars consortium\; natio
+ nal funding rules apply\nNext: Check SME cost share\, participant/country
+  caps\, signatures and each national annex. Central portal confirms 17 Dec
+ ember opening\; do not infer eligibility for any named partner.\nVerified:
+  2026-12-29. Check the official call before relying on this record.\nhttps
+ ://www.vinnova.se/en/calls-for-proposals/eurostars/eurostars-spring-2027-c
+ all-12/\nhttps://www.vinnova.se/eurostars/\nhttps://myeurekaproject.org/co
+ mpetition/31/overview
 URL:https://www.vinnova.se/en/calls-for-proposals/eurostars/eurostars-sprin
  g-2027-call-12/
 DTSTART;VALUE=DATE:20261217
@@ -1247,9 +1251,9 @@ DTEND;VALUE=DATE:20261014
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:3ef199e9-a8ee-585b-94d1-b1baae988dee
-DTSTAMP:20261224T070000Z
-LAST-MODIFIED:20261224T070000Z
-SEQUENCE:4
+DTSTAMP:20261229T070034Z
+LAST-MODIFIED:20261229T070034Z
+SEQUENCE:5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Breakthrough T1D Common Mechanisms: proposal — deadline
@@ -1261,7 +1265,7 @@ DESCRIPTION:Deadline: 2027-01-07T17:00:00-05:00 (confirmed). 17:00 US Easte
  : International\; no citizenship restriction\nNext: Community opportunity
   for autoimmune-mechanism researchers. Check RMS360 proposal requirements
   and industry documentation\; not a general diabetes-device grant.\nVerifi
- ed: 2026-12-24. Check the official call before relying on this record.\nht
+ ed: 2026-12-29. Check the official call before relying on this record.\nht
  tps://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsR
  FAFY27.pdf\nhttps://www.breakthrought1d.org/explore-research/funding-oppor
  tunities/
@@ -2664,9 +2668,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:1e62bb44-acbc-5b5a-b09c-f5810dc4fb60
-DTSTAMP:20261217T070343Z
-LAST-MODIFIED:20261217T070343Z
-SEQUENCE:1
+DTSTAMP:20261229T070034Z
+LAST-MODIFIED:20261229T070034Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:TIME UNVERIFIED: Swedish Research Council exploratory grant for gro
@@ -2680,7 +2684,7 @@ DESCRIPTION:Deadline: 2027-04-20 (confirmed). Date published on the upcomin
  nditions await full call\nNext: Follow the 17 March opening for applicant
   and host rules\, submission stages and exact cutoff. Assess fit for a sho
  rt test of a potentially groundbreaking research idea\; later support is n
- ot assured.\nVerified: 2026-12-17. Check the official call before relying
+ ot assured.\nVerified: 2026-12-29. Check the official call before relying
   on this record.\nhttps://www.vr.se/soka-finansiering/utlysningar/2026-11-
  11-explorativt-bidrag-inom-banbrytande-forskning-2027.html
 URL:https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-explorativt-
@@ -2715,9 +2719,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:7a7551c4-5d96-55d9-8916-537a6d2947b2
-DTSTAMP:20261217T070343Z
-LAST-MODIFIED:20261217T070343Z
-SEQUENCE:1
+DTSTAMP:20261229T070034Z
+LAST-MODIFIED:20261229T070034Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Swedish Research Council exploratory grant for groundbreaking resea
@@ -2731,7 +2735,7 @@ DESCRIPTION:Deadline: 2027-04-20 (confirmed). Date published on the upcomin
  nditions await full call\nNext: Follow the 17 March opening for applicant
   and host rules\, submission stages and exact cutoff. Assess fit for a sho
  rt test of a potentially groundbreaking research idea\; later support is n
- ot assured.\nVerified: 2026-12-17. Check the official call before relying
+ ot assured.\nVerified: 2026-12-29. Check the official call before relying
   on this record.\nhttps://www.vr.se/soka-finansiering/utlysningar/2026-11-
  11-explorativt-bidrag-inom-banbrytande-forskning-2027.html
 URL:https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-explorativt-
@@ -3042,6 +3046,106 @@ URL:https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.
  pdf
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:afe9fac5-0964-59a0-b020-84c1ae517fb3
+DTSTAMP:20261229T070034Z
+LAST-MODIFIED:20261229T070034Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Vinnova FFI safe automation 2027 — spring cutoff — deadline
+DESCRIPTION:Deadline: 2027-03-16T14:00:00+01:00 (confirmed). Published cuto
+ ff at 14:00 on Swedish page\, interpreted as Europe/Stockholm. Call planne
+ d for January\; exact opening day unknown..\nWho: Research bodies\, compan
+ ies\, public and nonprofit organisations\; at least two organisations per
+  project. Safe automated vehicles\, road-user safety\, vehicle/infrastruct
+ ure integration or enabling methods for safe automation. Full conditions n
+ ot yet published.\nWhere: Sweden\; full national establishment and funding
+  conditions await opening\nNext: Watch the January opening for full eligib
+ ility\, annexes and submission stages. Assess a genuine transport-safety a
+ pplication with at least two organisations\; generic health automation alo
+ ne is not sufficient.\nVerified: 2026-12-29. Check the official call befor
+ e relying on this record.\nhttps://www.vinnova.se/e/trafiksaker-automatise
+ ring-ffi/trafiksaker-automatisering-2027/
+URL:https://www.vinnova.se/e/trafiksaker-automatisering-ffi/trafiksaker-aut
+ omatisering-2027/
+DTSTART:20270316T130000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:af864f88-997b-5f8a-8420-41673f1fb77d
+DTSTAMP:20261229T070034Z
+LAST-MODIFIED:20261229T070034Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:Vinnova FFI safe automation 2027 — autumn cutoff — deadline
+DESCRIPTION:Deadline: 2027-09-28T14:00:00+02:00 (confirmed). Published cuto
+ ff at 14:00 on Swedish page\, interpreted as Europe/Stockholm. Call planne
+ d for January\; exact opening day unknown..\nWho: Research bodies\, compan
+ ies\, public and nonprofit organisations\; at least two organisations per
+  project. Safe automated vehicles\, road-user safety\, vehicle/infrastruct
+ ure integration or enabling methods for safe automation. Full conditions n
+ ot yet published.\nWhere: Sweden\; full national establishment and funding
+  conditions await opening\nNext: Watch the January opening for full eligib
+ ility\, annexes and submission stages. Assess a genuine transport-safety a
+ pplication with at least two organisations\; generic health automation alo
+ ne is not sufficient.\nVerified: 2026-12-29. Check the official call befor
+ e relying on this record.\nhttps://www.vinnova.se/e/trafiksaker-automatise
+ ring-ffi/trafiksaker-automatisering-2027/
+URL:https://www.vinnova.se/e/trafiksaker-automatisering-ffi/trafiksaker-aut
+ omatisering-2027/
+DTSTART:20270928T120000Z
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P60D

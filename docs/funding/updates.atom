@@ -2,12 +2,99 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
   <title>Project LIVE funding updates</title>
-  <updated>2026-12-28T07:02:34Z</updated>
+  <updated>2026-12-29T07:00:34Z</updated>
   <link href="https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom" rel="self" />
   <link href="https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding" />
   <author>
     <name>Project LIVE contributors</name>
   </author>
+  <entry>
+    <id>urn:uuid:69ed712c-855f-5247-a696-fe0d91303cf9</id>
+    <title>Vinnova Innovativa Startups 2026</title>
+    <updated>2026-12-29T07:00:34Z</updated>
+    <link href="https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/" />
+    <content type="text">14-day reminder on 29 December. Call and formal requirements re-read; 12 January at 14:00 CET unchanged.
+
+Deadline: 2027-01-12T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET).
+Who: Swedish limited companies no older than ten years, at most ten employees, subject to turnover/balance-sheet and distribution limits. Check all conditions at decision date.
+Where: Sweden
+Next: Community opportunity: check company age and every eligibility condition before investing application work.
+Verified: 2026-12-29. Check the official call before relying on this record.
+https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:423f5035-3cca-5ca3-afb9-a1597471ca13</id>
+    <title>Eurostars spring 2027, call 12</title>
+    <updated>2026-12-29T07:00:34Z</updated>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/eurostars/eurostars-spring-2027-call-12/" />
+    <content type="text">Swedish and central sources re-read on 29 December. Add previously omitted Swedish external-consultant cap; not a new funder rule. Dates unchanged.
+
+Deadline: 2027-03-04T14:00:00+01:00 (confirmed). 14:00 CET explicitly confirmed in the official central submission portal.
+Who: Innovative SME-led consortium: at least two independent entities in two Eurostars countries. National rules also apply; Swedish companies need two registered annual reports and employer registration, plus financial assessment. Each Swedish project participant may allocate at most 20% of its budget to external consultants.
+Where: International Eurostars consortium; national funding rules apply
+Next: Check SME cost share, participant/country caps, signatures and each national annex. Central portal confirms 17 December opening; do not infer eligibility for any named partner.
+Verified: 2026-12-29. Check the official call before relying on this record.
+https://www.vinnova.se/en/calls-for-proposals/eurostars/eurostars-spring-2027-call-12/
+https://www.vinnova.se/eurostars/
+https://myeurekaproject.org/competition/31/overview</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:c5883f4d-5340-5c26-82b2-8bbd9f53e441</id>
+    <title>Breakthrough T1D Common Mechanisms: proposal</title>
+    <updated>2026-12-29T07:00:34Z</updated>
+    <link href="https://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsRFAFY27.pdf" />
+    <content type="text">Registered official sources re-read on 29 December; dates unchanged. See dated review for verification scope.
+
+Deadline: 2027-01-07T17:00:00-05:00 (confirmed). 17:00 US Eastern Standard Time = 23:00 Europe/Stockholm..
+Who: Qualified investigators with a relevant doctorate/equivalent and faculty/equivalent role. Academic and for-profit applicants can participate. Mechanistic research must address T1D, multiple sclerosis and lupus; clinical trials excluded.
+Where: International; no citizenship restriction
+Next: Community opportunity for autoimmune-mechanism researchers. Check RMS360 proposal requirements and industry documentation; not a general diabetes-device grant.
+Verified: 2026-12-29. Check the official call before relying on this record.
+https://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsRFAFY27.pdf
+https://www.breakthrought1d.org/explore-research/funding-opportunities/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:0831eec5-441c-55b6-9060-fe2b29fce95d</id>
+    <title>Swedish Research Council exploratory grant for groundbreaking research 2027</title>
+    <updated>2026-12-29T07:00:34Z</updated>
+    <link href="https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-explorativt-bidrag-inom-banbrytande-forskning-2027.html" />
+    <content type="text">Registered official sources re-read on 29 December; dates unchanged. See dated review for verification scope.
+
+Deadline: 2027-04-20 (confirmed). Date published on the upcoming call page; cutoff time and timezone not yet specified..
+Who: Upcoming call for transformative research across all subject areas. Investigator, administering-organization and participation requirements have not yet been published; do not infer company or individual eligibility.
+Where: Swedish Research Council programme; eligible host countries and applicant conditions await full call
+Next: Follow the 17 March opening for applicant and host rules, submission stages and exact cutoff. Assess fit for a short test of a potentially groundbreaking research idea; later support is not assured.
+Verified: 2026-12-29. Check the official call before relying on this record.
+https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-explorativt-bidrag-inom-banbrytande-forskning-2027.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:71b852d4-8092-5d3d-9424-1fe4cb3973f9</id>
+    <title>Vinnova FFI safe automation 2027 — spring cutoff</title>
+    <updated>2026-12-29T07:00:34Z</updated>
+    <link href="https://www.vinnova.se/e/trafiksaker-automatisering-ffi/trafiksaker-automatisering-2027/" />
+    <content type="text">New upcoming-call watch from official page; published cutoff recorded, full conditions and exact opening date remain unknown.
+
+Deadline: 2027-03-16T14:00:00+01:00 (confirmed). Published cutoff at 14:00 on Swedish page, interpreted as Europe/Stockholm. Call planned for January; exact opening day unknown..
+Who: Research bodies, companies, public and nonprofit organisations; at least two organisations per project. Safe automated vehicles, road-user safety, vehicle/infrastructure integration or enabling methods for safe automation. Full conditions not yet published.
+Where: Sweden; full national establishment and funding conditions await opening
+Next: Watch the January opening for full eligibility, annexes and submission stages. Assess a genuine transport-safety application with at least two organisations; generic health automation alone is not sufficient.
+Verified: 2026-12-29. Check the official call before relying on this record.
+https://www.vinnova.se/e/trafiksaker-automatisering-ffi/trafiksaker-automatisering-2027/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:31bc84be-aec9-5c12-ac6c-d69ee949d976</id>
+    <title>Vinnova FFI safe automation 2027 — autumn cutoff</title>
+    <updated>2026-12-29T07:00:34Z</updated>
+    <link href="https://www.vinnova.se/e/trafiksaker-automatisering-ffi/trafiksaker-automatisering-2027/" />
+    <content type="text">New upcoming-call watch from official page; published cutoff recorded, full conditions and exact opening date remain unknown.
+
+Deadline: 2027-09-28T14:00:00+02:00 (confirmed). Published cutoff at 14:00 on Swedish page, interpreted as Europe/Stockholm. Call planned for January; exact opening day unknown..
+Who: Research bodies, companies, public and nonprofit organisations; at least two organisations per project. Safe automated vehicles, road-user safety, vehicle/infrastructure integration or enabling methods for safe automation. Full conditions not yet published.
+Where: Sweden; full national establishment and funding conditions await opening
+Next: Watch the January opening for full eligibility, annexes and submission stages. Assess a genuine transport-safety application with at least two organisations; generic health automation alone is not sufficient.
+Verified: 2026-12-29. Check the official call before relying on this record.
+https://www.vinnova.se/e/trafiksaker-automatisering-ffi/trafiksaker-automatisering-2027/</content>
+  </entry>
   <entry>
     <id>urn:uuid:cde745ed-ede8-55a9-8af4-4a5127f06c7e</id>
     <title>Breakthrough T1D FY27 Innovative Awards — full proposal</title>
@@ -136,20 +223,6 @@ https://nlnet.nl/restack/
 https://nlnet.nl/codesupply/
 https://nlnet.nl/foundation/policies/generativeAI/2.0/
 https://nlnet.nl/foundation/policies/generativeAI/faq/</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:d32c1c2f-3355-537d-8aa8-b7fe8c34c7d6</id>
-    <title>Vinnova Innovativa Startups 2026</title>
-    <updated>2026-12-27T06:59:42Z</updated>
-    <link href="https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/" />
-    <content type="text">Official registered sources re-read on 27 December. Recorded dates and conditions unchanged; see dated review for coverage.
-
-Deadline: 2027-01-12T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET).
-Who: Swedish limited companies no older than ten years, at most ten employees, subject to turnover/balance-sheet and distribution limits. Check all conditions at decision date.
-Where: Sweden
-Next: Community opportunity: check company age and every eligibility condition before investing application work.
-Verified: 2026-12-27. Check the official call before relying on this record.
-https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/</content>
   </entry>
   <entry>
     <id>urn:uuid:6da57a7d-acc8-5d9c-a7ae-decac95fb7ab</id>
@@ -687,21 +760,6 @@ Verified: 2026-12-24. Check the official call before relying on this record.
 https://professional.diabetes.org/research-grants/current-funding-opportunities-ada-scholars</content>
   </entry>
   <entry>
-    <id>urn:uuid:6fd7afae-a012-54d2-be4e-be5bb7bba370</id>
-    <title>Breakthrough T1D Common Mechanisms: proposal</title>
-    <updated>2026-12-24T07:00:00Z</updated>
-    <link href="https://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsRFAFY27.pdf" />
-    <content type="text">Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations.
-
-Deadline: 2027-01-07T17:00:00-05:00 (confirmed). 17:00 US Eastern Standard Time = 23:00 Europe/Stockholm..
-Who: Qualified investigators with a relevant doctorate/equivalent and faculty/equivalent role. Academic and for-profit applicants can participate. Mechanistic research must address T1D, multiple sclerosis and lupus; clinical trials excluded.
-Where: International; no citizenship restriction
-Next: Community opportunity for autoimmune-mechanism researchers. Check RMS360 proposal requirements and industry documentation; not a general diabetes-device grant.
-Verified: 2026-12-24. Check the official call before relying on this record.
-https://www.breakthrought1d.org/wp-content/uploads/2026/11/CommonMechanismsRFAFY27.pdf
-https://www.breakthrought1d.org/explore-research/funding-opportunities/</content>
-  </entry>
-  <entry>
     <id>urn:uuid:d3479e13-3391-51bf-a6e7-7b1f2f3d660d</id>
     <title>Swedish Research Council clinical planning / feasibility 2027</title>
     <updated>2026-12-24T07:00:00Z</updated>
@@ -950,36 +1008,6 @@ https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
 https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
 https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html
 https://www.vr.se/soka-finansiering/krav-och-villkor/internationellt-samarbete.html</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:c63fd653-4dab-5e8d-9455-850f21d2703d</id>
-    <title>Eurostars spring 2027, call 12</title>
-    <updated>2026-12-17T07:03:43Z</updated>
-    <link href="https://www.vinnova.se/en/calls-for-proposals/eurostars/eurostars-spring-2027-call-12/" />
-    <content type="text">Call opens on 17 December 2026. Central portal and both Swedish source pages re-read; 4 March 2027 at 14:00 CET and recorded national prerequisites unchanged. Other national annexes require partner-specific checks.
-
-Deadline: 2027-03-04T14:00:00+01:00 (confirmed). 14:00 CET explicitly confirmed in the official central submission portal.
-Who: Innovative SME-led consortium: at least two independent entities in two Eurostars countries. National rules also apply; Swedish companies need two registered annual reports and employer registration, plus financial assessment.
-Where: International Eurostars consortium; national funding rules apply
-Next: Check SME cost share, participant/country caps, signatures and each national annex. Central portal confirms 17 December opening; do not infer eligibility for any named partner.
-Verified: 2026-12-17. Check the official call before relying on this record.
-https://www.vinnova.se/en/calls-for-proposals/eurostars/eurostars-spring-2027-call-12/
-https://www.vinnova.se/eurostars/
-https://myeurekaproject.org/competition/31/overview</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:0959776f-b3ba-5192-ba97-efab8ba71303</id>
-    <title>Swedish Research Council exploratory grant for groundbreaking research 2027</title>
-    <updated>2026-12-17T07:03:43Z</updated>
-    <link href="https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-explorativt-bidrag-inom-banbrytande-forskning-2027.html" />
-    <content type="text">New watch from the official upcoming call: 17 March–20 April 2027. Published calendar dates are recorded; detailed terms and cutoff clock remain unknown.
-
-Deadline: 2027-04-20 (confirmed). Date published on the upcoming call page; cutoff time and timezone not yet specified..
-Who: Upcoming call for transformative research across all subject areas. Investigator, administering-organization and participation requirements have not yet been published; do not infer company or individual eligibility.
-Where: Swedish Research Council programme; eligible host countries and applicant conditions await full call
-Next: Follow the 17 March opening for applicant and host rules, submission stages and exact cutoff. Assess fit for a short test of a potentially groundbreaking research idea; later support is not assured.
-Verified: 2026-12-17. Check the official call before relying on this record.
-https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-explorativt-bidrag-inom-banbrytande-forskning-2027.html</content>
   </entry>
   <entry>
     <id>urn:uuid:d9dfaffb-5842-55f1-bf48-48402c9ba524</id>

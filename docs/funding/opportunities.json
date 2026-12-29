@@ -42,10 +42,10 @@
         "https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/"
       ],
       "next_action": "Community opportunity: check company age and every eligibility condition before investing application work.",
-      "last_verified": "2026-12-27",
-      "updated_at": "2026-12-27T06:59:42Z",
-      "revision": 5,
-      "change": "Official registered sources re-read on 27 December. Recorded dates and conditions unchanged; see dated review for coverage."
+      "last_verified": "2026-12-29",
+      "updated_at": "2026-12-29T07:00:34Z",
+      "revision": 6,
+      "change": "14-day reminder on 29 December. Call and formal requirements re-read; 12 January at 14:00 CET unchanged."
     },
     {
       "id": "efsd-novo-2027",
@@ -154,7 +154,7 @@
       "title": "Eurostars spring 2027, call 12",
       "track": "Collaborative R&D",
       "geography": "International Eurostars consortium; national funding rules apply",
-      "eligibility": "Innovative SME-led consortium: at least two independent entities in two Eurostars countries. National rules also apply; Swedish companies need two registered annual reports and employer registration, plus financial assessment.",
+      "eligibility": "Innovative SME-led consortium: at least two independent entities in two Eurostars countries. National rules also apply; Swedish companies need two registered annual reports and employer registration, plus financial assessment. Each Swedish project participant may allocate at most 20% of its budget to external consultants.",
       "deadline": "2027-03-04T14:00:00+01:00",
       "deadline_status": "confirmed",
       "time_basis": "14:00 CET explicitly confirmed in the official central submission portal",
@@ -166,10 +166,10 @@
         "https://myeurekaproject.org/competition/31/overview"
       ],
       "next_action": "Check SME cost share, participant/country caps, signatures and each national annex. Central portal confirms 17 December opening; do not infer eligibility for any named partner.",
-      "last_verified": "2026-12-17",
-      "updated_at": "2026-12-17T07:03:43Z",
-      "revision": 3,
-      "change": "Call opens on 17 December 2026. Central portal and both Swedish source pages re-read; 4 March 2027 at 14:00 CET and recorded national prerequisites unchanged. Other national annexes require partner-specific checks."
+      "last_verified": "2026-12-29",
+      "updated_at": "2026-12-29T07:00:34Z",
+      "revision": 4,
+      "change": "Swedish and central sources re-read on 29 December. Add previously omitted Swedish external-consultant cap; not a new funder rule. Dates unchanged."
     },
     {
       "id": "vr-medicine-health-2027",
@@ -662,10 +662,10 @@
         "https://www.breakthrought1d.org/explore-research/funding-opportunities/"
       ],
       "next_action": "Community opportunity for autoimmune-mechanism researchers. Check RMS360 proposal requirements and industry documentation; not a general diabetes-device grant.",
-      "last_verified": "2026-12-24",
-      "updated_at": "2026-12-24T07:00:00Z",
-      "revision": 4,
-      "change": "Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations."
+      "last_verified": "2026-12-29",
+      "updated_at": "2026-12-29T07:00:34Z",
+      "revision": 5,
+      "change": "Registered official sources re-read on 29 December; dates unchanged. See dated review for verification scope."
     },
     {
       "id": "bt1d-project-concepts-2027-round-2",
@@ -1284,10 +1284,10 @@
         "https://www.vr.se/soka-finansiering/utlysningar/2026-11-11-explorativt-bidrag-inom-banbrytande-forskning-2027.html"
       ],
       "next_action": "Follow the 17 March opening for applicant and host rules, submission stages and exact cutoff. Assess fit for a short test of a potentially groundbreaking research idea; later support is not assured.",
-      "last_verified": "2026-12-17",
-      "updated_at": "2026-12-17T07:03:43Z",
-      "revision": 1,
-      "change": "New watch from the official upcoming call: 17 March–20 April 2027. Published calendar dates are recorded; detailed terms and cutoff clock remain unknown."
+      "last_verified": "2026-12-29",
+      "updated_at": "2026-12-29T07:00:34Z",
+      "revision": 2,
+      "change": "Registered official sources re-read on 29 December; dates unchanged. See dated review for verification scope."
     },
     {
       "id": "vinnova-5g-industrial-2027",
@@ -1429,6 +1429,46 @@
       "sources": [
         "https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf"
       ]
+    },
+    {
+      "id": "vinnova-ffi-safe-automation-2027-spring",
+      "title": "Vinnova FFI safe automation 2027 — spring cutoff",
+      "track": "Collaborative transport R&D",
+      "geography": "Sweden; full national establishment and funding conditions await opening",
+      "eligibility": "Research bodies, companies, public and nonprofit organisations; at least two organisations per project. Safe automated vehicles, road-user safety, vehicle/infrastructure integration or enabling methods for safe automation. Full conditions not yet published.",
+      "deadline": "2027-03-16T14:00:00+01:00",
+      "deadline_status": "confirmed",
+      "time_basis": "Published cutoff at 14:00 on Swedish page, interpreted as Europe/Stockholm. Call planned for January; exact opening day unknown.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://www.vinnova.se/e/trafiksaker-automatisering-ffi/trafiksaker-automatisering-2027/"
+      ],
+      "next_action": "Watch the January opening for full eligibility, annexes and submission stages. Assess a genuine transport-safety application with at least two organisations; generic health automation alone is not sufficient.",
+      "last_verified": "2026-12-29",
+      "updated_at": "2026-12-29T07:00:34Z",
+      "revision": 1,
+      "change": "New upcoming-call watch from official page; published cutoff recorded, full conditions and exact opening date remain unknown."
+    },
+    {
+      "id": "vinnova-ffi-safe-automation-2027-autumn",
+      "title": "Vinnova FFI safe automation 2027 — autumn cutoff",
+      "track": "Collaborative transport R&D",
+      "geography": "Sweden; full national establishment and funding conditions await opening",
+      "eligibility": "Research bodies, companies, public and nonprofit organisations; at least two organisations per project. Safe automated vehicles, road-user safety, vehicle/infrastructure integration or enabling methods for safe automation. Full conditions not yet published.",
+      "deadline": "2027-09-28T14:00:00+02:00",
+      "deadline_status": "confirmed",
+      "time_basis": "Published cutoff at 14:00 on Swedish page, interpreted as Europe/Stockholm. Call planned for January; exact opening day unknown.",
+      "opens_on": null,
+      "withdrawn": false,
+      "sources": [
+        "https://www.vinnova.se/e/trafiksaker-automatisering-ffi/trafiksaker-automatisering-2027/"
+      ],
+      "next_action": "Watch the January opening for full eligibility, annexes and submission stages. Assess a genuine transport-safety application with at least two organisations; generic health automation alone is not sufficient.",
+      "last_verified": "2026-12-29",
+      "updated_at": "2026-12-29T07:00:34Z",
+      "revision": 1,
+      "change": "New upcoming-call watch from official page; published cutoff recorded, full conditions and exact opening date remain unknown."
     }
   ]
 }
