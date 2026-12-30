@@ -2,12 +2,230 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
   <title>Project LIVE funding updates</title>
-  <updated>2026-12-29T07:00:34Z</updated>
+  <updated>2026-12-30T07:02:52Z</updated>
   <link href="https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom" rel="self" />
   <link href="https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding" />
   <author>
     <name>Project LIVE contributors</name>
   </author>
+  <entry>
+    <id>urn:uuid:7768d0d3-266d-52d8-b886-e096cd8d5672</id>
+    <title>Vinnova efficient development of cyber-physical systems</title>
+    <updated>2026-12-30T07:02:52Z</updated>
+    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/" />
+    <content type="text">Official sources re-read on 30 December; recorded facts unchanged. See dated review for coverage.
+
+Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish call time, interpreted as Europe/Stockholm (CET).
+Who: At least two industrial companies. Industry-driven AI methods/tools across product development, requirements, verification and regulatory compliance; research bodies may also join. Duration 12–24 months. Support covers at most 50% of total eligible project costs.
+Where: Sweden; funded parties must meet Swedish entity/establishment rules
+Next: Confirm a shared industrial problem, participating companies, eligible costs and application/CV annexes before preparing a proposal.
+Verified: 2026-12-30. Check the official call before relying on this record.
+https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:bc1c0a56-7337-53cc-9fea-dc7d0c1c5b1e</id>
+    <title>Vinnova: cybersecurity, AI and resilience</title>
+    <updated>2026-12-30T07:02:52Z</updated>
+    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens" />
+    <content type="text">Official sources re-read on 30 December; recorded facts unchanged. See dated review for coverage.
+
+Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET)..
+Who: At least two legal entities, including a Swedish company. Companies in the same group count as one party. Industry needs and use are required; the call includes trustworthy and secure industrial AI. Projects run 12-24 months, with support up to 50% of eligible project costs.
+Where: Swedish industry; funded partners require Swedish establishment
+Next: Check actual industrial need, independent partners and financing capacity before preparing an application. A general resilience theme alone does not establish fit.
+Verified: 2026-12-30. Check the official call before relying on this record.
+https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:c262e54b-ba4a-5579-a5d0-1097c9485217</id>
+    <title>ERA4Health IICS4all 2027 — invited Swedish parallel full proposal</title>
+    <updated>2026-12-30T07:02:52Z</updated>
+    <link href="https://era4health.eu/calls/iics4all2027.php" />
+    <content type="text">Official sources re-read on 30 December; recorded facts unchanged. See dated review for coverage.
+
+Deadline: 2027-06-21T14:00:00+02:00 (confirmed). 14:00 Swedish page, interpreted as Europe/Stockholm CEST..
+Who: Same Swedish eligibility as the pre-proposal. Invited consortia only.
+Where: Sweden, with mandatory international consortium
+Next: Invited consortia only: match international full proposal due 14 June. Check the responsible-internationalisation attestation and host guidance. Arrange host signature within seven calendar days.
+Verified: 2026-12-30. Check the official call before relying on this record.
+https://era4health.eu/calls/iics4all2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
+https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html
+https://www.vr.se/soka-finansiering/krav-och-villkor/internationellt-samarbete.html</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:2f8404d6-03e3-5633-8db0-9e43c456a4d8</id>
+    <title>ERA4Health NanoDiagNCD — pre-proposal</title>
+    <updated>2026-12-30T07:02:52Z</updated>
+    <link href="https://era4health.eu/calls/NanoDiagNCD2027.php" />
+    <content type="text">Official sources re-read on 30 December; recorded facts unchanged. See dated review for coverage.
+
+Deadline: 2027-01-19T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated..
+Who: Nanotechnology must be central to NCD diagnostics or theranostics. At least three funded partners in three participating countries, including two EU or associated countries, and funded partners from at least two of academia, clinical/public health and enterprises. National rules determine eligible entities.
+Where: Participating countries now include Portugal/FCT; Sweden has no listed funder
+Next: For nano-enabled sensing researchers. Check Annex I for every partner and any national submission gates. Sweden has no listed funder; self-funded participation requires the collaborator rules. Portuguese FCT applicants must also meet the separate Statement of Commitment gate; see its record.
+Verified: 2026-12-30. Check the official call before relying on this record.
+https://era4health.eu/calls/NanoDiagNCD2027.php
+https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf
+https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:d90d56ed-79bf-5af2-aa13-0e9988c6dcf7</id>
+    <title>Vinnova: 5G and automation for industrial operations</title>
+    <updated>2026-12-30T07:02:52Z</updated>
+    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/5g-och-automatisering-for-operativ-industrinytta" />
+    <content type="text">Official sources re-read on 30 December; recorded facts unchanged. See dated review for coverage.
+
+Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish call time, interpreted as Europe/Stockholm (CET)..
+Who: At least two legal entities, including a Swedish limited company and an industrial adopter. Swedish coordinator; 5G SA must enable the solution. Projects run 12–36 months, with at most 50% project funding. Individuals and sole traders cannot participate.
+Where: Sweden; funded foreign parties require Swedish establishment
+Next: For industrial sensing/automation followers: verify adopter, 5G SA relevance, financial/employer prerequisites and annexes. Single full application; no LOI listed. Work must not start before submission; permitted start is 19 March–19 April 2027.
+Verified: 2026-12-30. Check the official call before relying on this record.
+https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/5g-och-automatisering-for-operativ-industrinytta</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:4cf116ba-23d2-5e06-8dcc-bb537d6e6151</id>
+    <title>Ostergotland digitalisation and AI development checks 2027</title>
+    <updated>2026-12-30T07:02:52Z</updated>
+    <link href="https://www.almi.se/globalassets/regioner/ostergotland/bilder-ostergotland/nyheter-ostergotland/infoblad-utvcheck-dig-2027_intresseanmalan.pdf" />
+    <content type="text">30-day reminder on 30 December. Official information sheet re-read; 29 January date-only cutoff and regional adoption conditions unchanged.
+
+Deadline: 2027-01-29 (confirmed). Date confirmed in the official timeline; cutoff clock and timezone unspecified. Adviser availability until 16:00 is not a submission cutoff..
+Who: EU-defined SMEs with at least two employees, turnover above SEK 1 million and sound finances. Supports external services for digitalisation/AI adoption. Excludes ongoing application/web development and new digital products where developing such products is the company business model. Own time or work cannot meet the required co-financing.
+Where: Sweden: operations in Ostergotland county required
+Next: For eligible regional followers adopting digital tools: contact Almi for interest registration, full general conditions and exact submission cutoff. Check signatory, KYC and de minimis requirements before applying; do not assume eligibility for software-product R&amp;D.
+Verified: 2026-12-30. Check the official call before relying on this record.
+https://www.almi.se/globalassets/regioner/ostergotland/bilder-ostergotland/nyheter-ostergotland/infoblad-utvcheck-dig-2027_intresseanmalan.pdf</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:bfbe6eb1-7835-5167-a99e-59c97cbcb0af</id>
+    <title>CELTIC-NEXT Spring 2027 — FPP, unresolved cutoff time</title>
+    <updated>2026-12-30T07:02:52Z</updated>
+    <link href="https://www.celticnext.eu/celtic-next-spring-call-2027/" />
+    <content type="text">Added after official-source review on 30 December; see dated review for limitations.
+
+Deadline: 2027-04-23T14:00:00+02:00 (preliminary). Earlier planning reminder: Vinnova lists 14:00 Swedish time; CELTIC explicitly states 23:59 CEST on the same day. Resolve the discrepancy before relying on either cutoff..
+Who: ICT companies and research bodies; at least two companies from different Eureka countries, with an industrial participant in each represented country. Confirm national funding before submission.
+Where: Eureka countries; national funding rules apply
+Next: Submit a full project proposal to CELTIC, not an LOI. Clarify cutoff with both offices; arrange each partner declaration within two weeks of actual submission. National awards are separate from the Eureka label.
+Verified: 2026-12-30. Check the official call before relying on this record.
+https://www.celticnext.eu/celtic-next-spring-call-2027/
+https://www.celticnext.eu/proposal-submission-step-by-step/
+https://www.vinnova.se/e/eureka-kluster-medfinansiering/eureka-celtic-next-informations-och-2026-04273/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:22f163c7-d67e-5380-b24c-50d195bccd8d</id>
+    <title>CELTIC-NEXT Spring 2027 — invited Swedish funding stage</title>
+    <updated>2026-12-30T07:02:52Z</updated>
+    <link href="https://www.vinnova.se/e/eureka-kluster-medfinansiering/eureka-celtic-next-informations-och-2026-04273/" />
+    <content type="text">Added after official-source review on 30 December; see dated review for limitations.
+
+Deadline: unknown (unknown). Later national deadline is not separately established; do not treat the international April date as this invited-stage deadline..
+Who: Eureka label and Vinnova invitation required. Swedish coordinator and SME participant; SME declaration requires at least three full-time-equivalent employees and SEK 1 million net turnover excluding public grants. Swedish establishment rules apply.
+Where: Sweden
+Next: Ask Vinnova for invitation timing. Check company effort at least 60%, country share at most 60%, and consultant/licence cap 20% (30% if justified). Await approvals in at least two countries before starting.
+Verified: 2026-12-30. Check the official call before relying on this record.
+https://www.vinnova.se/e/eureka-kluster-medfinansiering/eureka-celtic-next-informations-och-2026-04273/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:cfc61086-a6a9-50b5-8fa5-0a32cde2a68d</id>
+    <title>CELTIC-NEXT Spring 2027 — partner declarations</title>
+    <updated>2026-12-30T07:02:52Z</updated>
+    <link href="https://www.celticnext.eu/proposal-submission-step-by-step/" />
+    <content type="text">Added after official-source review on 30 December; see dated review for limitations.
+
+Deadline: unknown (unknown). Relative gate: within two weeks after actual proposal submission; no universal calendar cutoff..
+Who: Each partner in a submitted CELTIC proposal must return its signed Confirmation Letter/Declaration of Acceptance.
+Where: Every consortium partner
+Next: Record the actual submission date and calculate the two-week deadline for every partner. This is separate from the later consortium agreement and national awards.
+Verified: 2026-12-30. Check the official call before relying on this record.
+https://www.celticnext.eu/proposal-submission-step-by-step/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:481f3130-9db0-5232-b826-481b797a9a0d</id>
+    <title>FFI Accelerated Startup Partnership — 2027-02-16</title>
+    <updated>2026-12-30T07:02:52Z</updated>
+    <link href="https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/" />
+    <content type="text">Added after official-source review on 30 December; see dated review for limitations.
+
+Deadline: 2027-02-16T14:00:00+01:00 (confirmed). 14:00 Swedish time; Europe/Stockholm CET or CEST according to cutoff..
+Who: Small knowledge-intensive company registered at most ten years, with an established transport needs-owner. Only startups receive funding. Validation TRL/BRL 2–4 or implementation 5–8; road-transport relevance required.
+Where: Swedish coordinator; foreign startups may participate
+Next: Check startup definition and aid route separately: the under-five-year rule concerns startup aid, while de minimis is another route. Confirm at least 25% project co-financing, coordinator-employed lead and annexes. Start after submission, within one month of cutoff; maximum one year.
+Verified: 2026-12-30. Check the official call before relying on this record.
+https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:9d8db413-0d65-54fb-b052-641ca0572c50</id>
+    <title>FFI Accelerated Startup Partnership — 2027-04-06</title>
+    <updated>2026-12-30T07:02:52Z</updated>
+    <link href="https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/" />
+    <content type="text">Added after official-source review on 30 December; see dated review for limitations.
+
+Deadline: 2027-04-06T14:00:00+02:00 (confirmed). 14:00 Swedish time; Europe/Stockholm CET or CEST according to cutoff..
+Who: Small knowledge-intensive company registered at most ten years, with an established transport needs-owner. Only startups receive funding. Validation TRL/BRL 2–4 or implementation 5–8; road-transport relevance required.
+Where: Swedish coordinator; foreign startups may participate
+Next: Check startup definition and aid route separately: the under-five-year rule concerns startup aid, while de minimis is another route. Confirm at least 25% project co-financing, coordinator-employed lead and annexes. Start after submission, within one month of cutoff; maximum one year.
+Verified: 2026-12-30. Check the official call before relying on this record.
+https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:50679b30-0b73-5700-852a-818a2e595922</id>
+    <title>FFI Accelerated Startup Partnership — 2027-06-02</title>
+    <updated>2026-12-30T07:02:52Z</updated>
+    <link href="https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/" />
+    <content type="text">Added after official-source review on 30 December; see dated review for limitations.
+
+Deadline: 2027-06-02T14:00:00+02:00 (confirmed). 14:00 Swedish time; Europe/Stockholm CET or CEST according to cutoff..
+Who: Small knowledge-intensive company registered at most ten years, with an established transport needs-owner. Only startups receive funding. Validation TRL/BRL 2–4 or implementation 5–8; road-transport relevance required.
+Where: Swedish coordinator; foreign startups may participate
+Next: Check startup definition and aid route separately: the under-five-year rule concerns startup aid, while de minimis is another route. Confirm at least 25% project co-financing, coordinator-employed lead and annexes. Start after submission, within one month of cutoff; maximum one year.
+Verified: 2026-12-30. Check the official call before relying on this record.
+https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:3812953b-8e22-549c-afaf-3717c9872263</id>
+    <title>FFI Accelerated Startup Partnership — 2027-08-24</title>
+    <updated>2026-12-30T07:02:52Z</updated>
+    <link href="https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/" />
+    <content type="text">Added after official-source review on 30 December; see dated review for limitations.
+
+Deadline: 2027-08-24T14:00:00+02:00 (confirmed). 14:00 Swedish time; Europe/Stockholm CET or CEST according to cutoff..
+Who: Small knowledge-intensive company registered at most ten years, with an established transport needs-owner. Only startups receive funding. Validation TRL/BRL 2–4 or implementation 5–8; road-transport relevance required.
+Where: Swedish coordinator; foreign startups may participate
+Next: Check startup definition and aid route separately: the under-five-year rule concerns startup aid, while de minimis is another route. Confirm at least 25% project co-financing, coordinator-employed lead and annexes. Start after submission, within one month of cutoff; maximum one year.
+Verified: 2026-12-30. Check the official call before relying on this record.
+https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:e4526796-985f-5981-9675-ba855305810d</id>
+    <title>FFI Accelerated Startup Partnership — 2027-10-12</title>
+    <updated>2026-12-30T07:02:52Z</updated>
+    <link href="https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/" />
+    <content type="text">Added after official-source review on 30 December; see dated review for limitations.
+
+Deadline: 2027-10-12T14:00:00+02:00 (confirmed). 14:00 Swedish time; Europe/Stockholm CET or CEST according to cutoff..
+Who: Small knowledge-intensive company registered at most ten years, with an established transport needs-owner. Only startups receive funding. Validation TRL/BRL 2–4 or implementation 5–8; road-transport relevance required.
+Where: Swedish coordinator; foreign startups may participate
+Next: Check startup definition and aid route separately: the under-five-year rule concerns startup aid, while de minimis is another route. Confirm at least 25% project co-financing, coordinator-employed lead and annexes. Start after submission, within one month of cutoff; maximum one year.
+Verified: 2026-12-30. Check the official call before relying on this record.
+https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:5520df35-b713-5208-9af1-ac7fe64167a3</id>
+    <title>FFI Accelerated Startup Partnership — 2027-11-11</title>
+    <updated>2026-12-30T07:02:52Z</updated>
+    <link href="https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/" />
+    <content type="text">Added after official-source review on 30 December; see dated review for limitations.
+
+Deadline: 2027-11-11T14:00:00+01:00 (confirmed). 14:00 Swedish time; Europe/Stockholm CET or CEST according to cutoff..
+Who: Small knowledge-intensive company registered at most ten years, with an established transport needs-owner. Only startups receive funding. Validation TRL/BRL 2–4 or implementation 5–8; road-transport relevance required.
+Where: Swedish coordinator; foreign startups may participate
+Next: Check startup definition and aid route separately: the under-five-year rule concerns startup aid, while de minimis is another route. Confirm at least 25% project co-financing, coordinator-employed lead and annexes. Start after submission, within one month of cutoff; maximum one year.
+Verified: 2026-12-30. Check the official call before relying on this record.
+https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/</content>
+  </entry>
   <entry>
     <id>urn:uuid:69ed712c-855f-5247-a696-fe0d91303cf9</id>
     <title>Vinnova Innovativa Startups 2026</title>
@@ -284,20 +502,6 @@ https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_
 https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en</content>
   </entry>
   <entry>
-    <id>urn:uuid:2ad22e21-bb77-5ee3-a6a2-75639d29ab3b</id>
-    <title>Ostergotland digitalisation and AI development checks 2027</title>
-    <updated>2026-12-27T06:59:42Z</updated>
-    <link href="https://www.almi.se/globalassets/regioner/ostergotland/bilder-ostergotland/nyheter-ostergotland/infoblad-utvcheck-dig-2027_intresseanmalan.pdf" />
-    <content type="text">Official registered sources re-read on 27 December. Recorded dates and conditions unchanged; see dated review for coverage.
-
-Deadline: 2027-01-29 (confirmed). Date confirmed in the official timeline; cutoff clock and timezone unspecified. Adviser availability until 16:00 is not a submission cutoff..
-Who: EU-defined SMEs with at least two employees, turnover above SEK 1 million and sound finances. Supports external services for digitalisation/AI adoption. Excludes ongoing application/web development and new digital products where developing such products is the company business model. Own time or work cannot meet the required co-financing.
-Where: Sweden: operations in Ostergotland county required
-Next: For eligible regional followers adopting digital tools: contact Almi for interest registration, full general conditions and exact submission cutoff. Check signatory, KYC and de minimis requirements before applying; do not assume eligibility for software-product R&amp;D.
-Verified: 2026-12-27. Check the official call before relying on this record.
-https://www.almi.se/globalassets/regioner/ostergotland/bilder-ostergotland/nyheter-ostergotland/infoblad-utvcheck-dig-2027_intresseanmalan.pdf</content>
-  </entry>
-  <entry>
     <id>urn:uuid:3f1cfe30-bc10-5fb2-8830-45aafb8820c6</id>
     <title>Mozilla Fellowship 2027: mandatory Letter of Intent</title>
     <updated>2026-12-26T07:00:22Z</updated>
@@ -438,34 +642,6 @@ Verified: 2026-12-26. Check the official call before relying on this record.
 https://www.thcspartnership.eu/kdocs/2257392/thcs-jtc-2027-call-text-v1-6.pdf</content>
   </entry>
   <entry>
-    <id>urn:uuid:fc7aead5-546c-54fa-901e-7ed56b2200a4</id>
-    <title>Vinnova efficient development of cyber-physical systems</title>
-    <updated>2026-12-25T06:59:57Z</updated>
-    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/" />
-    <content type="text">Official sources re-read on 25 December; recorded facts unchanged. See dated review for coverage and unresolved checks.
-
-Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish call time, interpreted as Europe/Stockholm (CET).
-Who: At least two industrial companies. Industry-driven AI methods/tools across product development, requirements, verification and regulatory compliance; research bodies may also join. Duration 12–24 months. Support covers at most 50% of total eligible project costs.
-Where: Sweden; funded parties must meet Swedish entity/establishment rules
-Next: Confirm a shared industrial problem, participating companies, eligible costs and application/CV annexes before preparing a proposal.
-Verified: 2026-12-25. Check the official call before relying on this record.
-https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:57943556-1771-536d-8789-48601d18ef1d</id>
-    <title>Vinnova: cybersecurity, AI and resilience</title>
-    <updated>2026-12-25T06:59:57Z</updated>
-    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens" />
-    <content type="text">Official sources re-read on 25 December; recorded facts unchanged. See dated review for coverage and unresolved checks.
-
-Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET)..
-Who: At least two legal entities, including a Swedish company. Companies in the same group count as one party. Industry needs and use are required; the call includes trustworthy and secure industrial AI. Projects run 12-24 months, with support up to 50% of eligible project costs.
-Where: Swedish industry; funded partners require Swedish establishment
-Next: Check actual industrial need, independent partners and financing capacity before preparing an application. A general resilience theme alone does not establish fit.
-Verified: 2026-12-25. Check the official call before relying on this record.
-https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens</content>
-  </entry>
-  <entry>
     <id>urn:uuid:2e3afb27-f597-586f-a291-8144efef5fc8</id>
     <title>ERA4Health IICS4all 2027 — invited international full proposal</title>
     <updated>2026-12-25T06:59:57Z</updated>
@@ -497,22 +673,6 @@ Verified: 2026-12-25. Check the official call before relying on this record.
 https://forte.se/sok-finansiering/utlysningar/etableringsbidrag-2027</content>
   </entry>
   <entry>
-    <id>urn:uuid:3ed32688-e0a7-5ea4-bc4e-3ec36b215788</id>
-    <title>ERA4Health NanoDiagNCD — pre-proposal</title>
-    <updated>2026-12-25T06:59:57Z</updated>
-    <link href="https://era4health.eu/calls/NanoDiagNCD2027.php" />
-    <content type="text">21 December official document revision adds Portugal/FCT. Verified on 25 December; international deadlines unchanged. Portuguese national commitment gate recorded separately.
-
-Deadline: 2027-01-19T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated..
-Who: Nanotechnology must be central to NCD diagnostics or theranostics. At least three funded partners in three participating countries, including two EU or associated countries, and funded partners from at least two of academia, clinical/public health and enterprises. National rules determine eligible entities.
-Where: Participating countries now include Portugal/FCT; Sweden has no listed funder
-Next: For nano-enabled sensing researchers. Check Annex I for every partner and any national submission gates. Sweden has no listed funder; self-funded participation requires the collaborator rules. Portuguese FCT applicants must also meet the separate Statement of Commitment gate; see its record.
-Verified: 2026-12-25. Check the official call before relying on this record.
-https://era4health.eu/calls/NanoDiagNCD2027.php
-https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf
-https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf</content>
-  </entry>
-  <entry>
     <id>urn:uuid:9a96dd66-b1b7-5f2c-9578-797121f0d5c8</id>
     <title>ERA4Health NanoDiagNCD — invited full proposal</title>
     <updated>2026-12-25T06:59:57Z</updated>
@@ -527,20 +687,6 @@ Verified: 2026-12-25. Check the official call before relying on this record.
 https://era4health.eu/calls/NanoDiagNCD2027.php
 https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf
 https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:cc8d77ee-dab1-5227-8a9c-4654d855cc02</id>
-    <title>Vinnova: 5G and automation for industrial operations</title>
-    <updated>2026-12-25T06:59:57Z</updated>
-    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/5g-och-automatisering-for-operativ-industrinytta" />
-    <content type="text">Official sources re-read on 25 December; recorded facts unchanged. See dated review for coverage and unresolved checks.
-
-Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish call time, interpreted as Europe/Stockholm (CET)..
-Who: At least two legal entities, including a Swedish limited company and an industrial adopter. Swedish coordinator; 5G SA must enable the solution. Projects run 12–36 months, with at most 50% project funding. Individuals and sole traders cannot participate.
-Where: Sweden; funded foreign parties require Swedish establishment
-Next: For industrial sensing/automation followers: verify adopter, 5G SA relevance, financial/employer prerequisites and annexes. Single full application; no LOI listed. Work must not start before submission; permitted start is 19 March–19 April 2027.
-Verified: 2026-12-25. Check the official call before relying on this record.
-https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/5g-och-automatisering-for-operativ-industrinytta</content>
   </entry>
   <entry>
     <id>urn:uuid:d380ff66-b872-5f4e-82c8-58513ef2517d</id>
@@ -990,24 +1136,6 @@ Verified: 2026-12-19. Check the official call before relying on this record.
 https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/
 https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/
 https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:3f54a3ba-3d33-501c-9e3d-6dde4b8a345d</id>
-    <title>ERA4Health IICS4all 2027 — invited Swedish parallel full proposal</title>
-    <updated>2026-12-18T07:00:09Z</updated>
-    <link href="https://era4health.eu/calls/iics4all2027.php" />
-    <content type="text">VR responsible-internationalisation attestation added to the Swedish full-stage checks; dates unchanged.
-
-Deadline: 2027-06-21T14:00:00+02:00 (confirmed). 14:00 Swedish page, interpreted as Europe/Stockholm CEST..
-Who: Same Swedish eligibility as the pre-proposal. Invited consortia only.
-Where: Sweden, with mandatory international consortium
-Next: Invited consortia only: match international full proposal due 14 June. Check the responsible-internationalisation attestation and host guidance. Arrange host signature within seven calendar days.
-Verified: 2026-12-18. Check the official call before relying on this record.
-https://era4health.eu/calls/iics4all2027.php
-https://era4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf
-https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
-https://www.vr.se/soka-finansiering/utlysningar/2026-10-19-projektbidrag-for-internationella-samarbeten-inom-halsoforskning-era4health.html
-https://www.vr.se/soka-finansiering/krav-och-villkor/internationellt-samarbete.html</content>
   </entry>
   <entry>
     <id>urn:uuid:d9dfaffb-5842-55f1-bf48-48402c9ba524</id>

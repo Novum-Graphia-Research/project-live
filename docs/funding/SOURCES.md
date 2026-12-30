@@ -1,6 +1,6 @@
 # Funding sources and coverage
 
-**Latest source review: 29 December 2026.** The register carries the verification
+**Latest source review: 30 December 2026.** The register carries the verification
 date for each lead. These are discovery sources, not blanket eligibility claims.
 Use official call pages to add deadlines. Never copy a commercial aggregator's
 date without verifying it with the funder.
@@ -66,6 +66,11 @@ rechecked in this pass; Sovereign Tech Fund was rechecked on 23 December:
   displayed a closed 2023 competition. No new call was verified in that review.
 
 ## Source-review record
+
+The [30 December review](reviews/2026-12-30.md) records the Ostergotland
+30-day reminder, six renewed checks, CELTIC submission gates and six FFI ASP
+cutoffs. CELTIC cutoff times differ between official sources. Four Horizon checks
+remain unresolved. Draft PR #42 awaits approval; main feeds remain unchanged.
 
 The [29 December review](reviews/2026-12-29.md) records the startup 14-day
 reminder, four renewed checks, a Swedish Eurostars prerequisite and two FFI

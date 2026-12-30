@@ -578,9 +578,9 @@ DTEND;VALUE=DATE:20270204
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:1832449f-2045-5162-bd7d-a9017fefacd9
-DTSTAMP:20261225T065957Z
-LAST-MODIFIED:20261225T065957Z
-SEQUENCE:5
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:6
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova efficient development of cyber-physical systems — deadlin
@@ -593,7 +593,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish
   total eligible project costs.\nWhere: Sweden\; funded parties must meet S
  wedish entity/establishment rules\nNext: Confirm a shared industrial probl
  em\, participating companies\, eligible costs and application/CV annexes b
- efore preparing a proposal.\nVerified: 2026-12-25. Check the official call
+ efore preparing a proposal.\nVerified: 2026-12-30. Check the official call
   before relying on this record.\nhttps://www.vinnova.se/e/avancerad-digita
  lisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
@@ -627,9 +627,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:a2557b77-82ff-5a9d-800e-bdc8c6ee4b54
-DTSTAMP:20261225T065957Z
-LAST-MODIFIED:20261225T065957Z
-SEQUENCE:5
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:6
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova efficient development of cyber-physical systems — opens
@@ -641,7 +641,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish
   total eligible project costs.\nWhere: Sweden\; funded parties must meet S
  wedish entity/establishment rules\nNext: Confirm a shared industrial probl
  em\, participating companies\, eligible costs and application/CV annexes b
- efore preparing a proposal.\nVerified: 2026-12-25. Check the official call
+ efore preparing a proposal.\nVerified: 2026-12-30. Check the official call
   before relying on this record.\nhttps://www.vinnova.se/e/avancerad-digita
  lisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
@@ -1177,9 +1177,9 @@ DTEND;VALUE=DATE:20270217
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:d96fae6d-c14f-5722-8509-20f16cbf525d
-DTSTAMP:20261225T065957Z
-LAST-MODIFIED:20261225T065957Z
-SEQUENCE:4
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova: cybersecurity\, AI and resilience — deadline
@@ -1192,7 +1192,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedi
  unded partners require Swedish establishment\nNext: Check actual industria
  l need\, independent partners and financing capacity before preparing an a
  pplication. A general resilience theme alone does not establish fit.\nVeri
- fied: 2026-12-25. Check the official call before relying on this record.\n
+ fied: 2026-12-30. Check the official call before relying on this record.\n
  https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/c
  ybersakerhet-ai-och-resiliens
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
@@ -1226,9 +1226,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:00ea9edb-da3f-59b8-a253-2e12ebb523aa
-DTSTAMP:20261225T065957Z
-LAST-MODIFIED:20261225T065957Z
-SEQUENCE:4
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova: cybersecurity\, AI and resilience — opens
@@ -1241,7 +1241,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 on Swedi
  unded partners require Swedish establishment\nNext: Check actual industria
  l need\, independent partners and financing capacity before preparing an a
  pplication. A general resilience theme alone does not establish fit.\nVeri
- fied: 2026-12-25. Check the official call before relying on this record.\n
+ fied: 2026-12-30. Check the official call before relying on this record.\n
  https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/c
  ybersakerhet-ai-och-resiliens
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
@@ -2032,9 +2032,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:61a6408d-1082-5420-9818-a95ca1675e8f
-DTSTAMP:20261218T070009Z
-LAST-MODIFIED:20261218T070009Z
-SEQUENCE:2
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health IICS4all 2027 — invited Swedish parallel full proposal
@@ -2045,7 +2045,7 @@ DESCRIPTION:Deadline: 2027-06-21T14:00:00+02:00 (confirmed). 14:00 Swedish
  datory international consortium\nNext: Invited consortia only: match inter
  national full proposal due 14 June. Check the responsible-internationalisa
  tion attestation and host guidance. Arrange host signature within seven ca
- lendar days.\nVerified: 2026-12-18. Check the official call before relying
+ lendar days.\nVerified: 2026-12-30. Check the official call before relying
   on this record.\nhttps://era4health.eu/calls/iics4all2027.php\nhttps://er
  a4health.eu/calls/docs/ERA4Health_CallText_JTC9.pdf\nhttps://era4health.eu
  /calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf\nhttps://www.vr.se/s
@@ -2315,9 +2315,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:f05d2cb8-b07e-5d9d-97ce-5ecde932a0cf
-DTSTAMP:20261225T065957Z
-LAST-MODIFIED:20261225T065957Z
-SEQUENCE:4
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health NanoDiagNCD — pre-proposal — deadline
@@ -2332,7 +2332,7 @@ DESCRIPTION:Deadline: 2027-01-19T12:00:00+01:00 (confirmed). 12:00 CET expl
  bmission gates. Sweden has no listed funder\; self-funded participation re
  quires the collaborator rules. Portuguese FCT applicants must also meet th
  e separate Statement of Commitment gate\; see its record.\nVerified: 2026-
- 12-25. Check the official call before relying on this record.\nhttps://era
+ 12-30. Check the official call before relying on this record.\nhttps://era
  4health.eu/calls/NanoDiagNCD2027.php\nhttps://era4health.eu/calls/docs/ERA
  4Health_CallText_JTC10.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_JT
  C10_guidelines-applicants.pdf
@@ -2366,9 +2366,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:b47a6c82-e2ff-572d-ba6a-6d8e09d59fec
-DTSTAMP:20261225T065957Z
-LAST-MODIFIED:20261225T065957Z
-SEQUENCE:4
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health NanoDiagNCD — pre-proposal — opens
@@ -2383,7 +2383,7 @@ DESCRIPTION:Deadline: 2027-01-19T12:00:00+01:00 (confirmed). 12:00 CET expl
  bmission gates. Sweden has no listed funder\; self-funded participation re
  quires the collaborator rules. Portuguese FCT applicants must also meet th
  e separate Statement of Commitment gate\; see its record.\nVerified: 2026-
- 12-25. Check the official call before relying on this record.\nhttps://era
+ 12-30. Check the official call before relying on this record.\nhttps://era
  4health.eu/calls/NanoDiagNCD2027.php\nhttps://era4health.eu/calls/docs/ERA
  4Health_CallText_JTC10.pdf\nhttps://era4health.eu/calls/docs/ERA4Health_JT
  C10_guidelines-applicants.pdf
@@ -2745,9 +2745,9 @@ DTEND;VALUE=DATE:20270318
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:bdd8fa11-5a16-58da-b393-b31261a101f2
-DTSTAMP:20261225T065957Z
-LAST-MODIFIED:20261225T065957Z
-SEQUENCE:2
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova: 5G and automation for industrial operations — deadline
@@ -2761,7 +2761,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish
  rify adopter\, 5G SA relevance\, financial/employer prerequisites and anne
  xes. Single full application\; no LOI listed. Work must not start before s
  ubmission\; permitted start is 19 March–19 April 2027.\nVerified: 2026-1
- 2-25. Check the official call before relying on this record.\nhttps://www.
+ 2-30. Check the official call before relying on this record.\nhttps://www.
  vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/5g-och-automa
  tisering-for-operativ-industrinytta
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
@@ -2795,9 +2795,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:d49d9221-860d-5f50-8dd3-cf25fef9500a
-DTSTAMP:20261225T065957Z
-LAST-MODIFIED:20261225T065957Z
-SEQUENCE:2
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Vinnova: 5G and automation for industrial operations — opens
@@ -2811,7 +2811,7 @@ DESCRIPTION:Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish
  rify adopter\, 5G SA relevance\, financial/employer prerequisites and anne
  xes. Single full application\; no LOI listed. Work must not start before s
  ubmission\; permitted start is 19 March–19 April 2027.\nVerified: 2026-1
- 2-25. Check the official call before relying on this record.\nhttps://www.
+ 2-30. Check the official call before relying on this record.\nhttps://www.
  vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/5g-och-automa
  tisering-for-operativ-industrinytta
 URL:https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-0416
@@ -2821,9 +2821,9 @@ DTEND;VALUE=DATE:20261014
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:fd8f287f-748b-57ed-8b45-70485e356c92
-DTSTAMP:20261227T065942Z
-LAST-MODIFIED:20261227T065942Z
-SEQUENCE:2
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:TIME UNVERIFIED: Ostergotland digitalisation and AI development che
@@ -2840,7 +2840,7 @@ DESCRIPTION:Deadline: 2027-01-29 (confirmed). Date confirmed in the officia
   Almi for interest registration\, full general conditions and exact submis
  sion cutoff. Check signatory\, KYC and de minimis requirements before appl
  ying\; do not assume eligibility for software-product R&D.\nVerified: 2026
- -12-27. Check the official call before relying on this record.\nhttps://ww
+ -12-30. Check the official call before relying on this record.\nhttps://ww
  w.almi.se/globalassets/regioner/ostergotland/bilder-ostergotland/nyheter-o
  stergotland/infoblad-utvcheck-dig-2027_intresseanmalan.pdf
 URL:https://www.almi.se/globalassets/regioner/ostergotland/bilder-ostergotl
@@ -2875,9 +2875,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:4675ac68-a281-5a7e-929e-f8537887e3e6
-DTSTAMP:20261227T065942Z
-LAST-MODIFIED:20261227T065942Z
-SEQUENCE:2
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Ostergotland digitalisation and AI development checks 2027 — open
@@ -2894,7 +2894,7 @@ DESCRIPTION:Deadline: 2027-01-29 (confirmed). Date confirmed in the officia
   Almi for interest registration\, full general conditions and exact submis
  sion cutoff. Check signatory\, KYC and de minimis requirements before appl
  ying\; do not assume eligibility for software-product R&D.\nVerified: 2026
- -12-27. Check the official call before relying on this record.\nhttps://ww
+ -12-30. Check the official call before relying on this record.\nhttps://ww
  w.almi.se/globalassets/regioner/ostergotland/bilder-ostergotland/nyheter-o
  stergotland/infoblad-utvcheck-dig-2027_intresseanmalan.pdf
 URL:https://www.almi.se/globalassets/regioner/ostergotland/bilder-ostergotl
@@ -3171,5 +3171,539 @@ ACTION:DISPLAY
 TRIGGER:-P1D
 DESCRIPTION:Review funding deadline and eligibility
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:85026255-8223-5409-89e0-db629a3222fb
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:PRELIMINARY: CELTIC-NEXT Spring 2027 — FPP\, unresolved cutoff ti
+ me — deadline
+DESCRIPTION:Deadline: 2027-04-23T14:00:00+02:00 (preliminary). Earlier plan
+ ning reminder: Vinnova lists 14:00 Swedish time\; CELTIC explicitly states
+  23:59 CEST on the same day. Resolve the discrepancy before relying on eit
+ her cutoff..\nWho: ICT companies and research bodies\; at least two compan
+ ies from different Eureka countries\, with an industrial participant in ea
+ ch represented country. Confirm national funding before submission.\nWhere
+ : Eureka countries\; national funding rules apply\nNext: Submit a full pro
+ ject proposal to CELTIC\, not an LOI. Clarify cutoff with both offices\; a
+ rrange each partner declaration within two weeks of actual submission. Nat
+ ional awards are separate from the Eureka label.\nVerified: 2026-12-30. Ch
+ eck the official call before relying on this record.\nhttps://www.celticne
+ xt.eu/celtic-next-spring-call-2027/\nhttps://www.celticnext.eu/proposal-su
+ bmission-step-by-step/\nhttps://www.vinnova.se/e/eureka-kluster-medfinansi
+ ering/eureka-celtic-next-informations-och-2026-04273/
+URL:https://www.celticnext.eu/celtic-next-spring-call-2027/
+DTSTART:20270423T120000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:d64f536c-c9f3-5646-ac71-69210561b07e
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:1
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:PRELIMINARY: CELTIC-NEXT Spring 2027 — FPP\, unresolved cutoff ti
+ me — opens
+DESCRIPTION:Deadline: 2027-04-23T14:00:00+02:00 (preliminary). Earlier plan
+ ning reminder: Vinnova lists 14:00 Swedish time\; CELTIC explicitly states
+  23:59 CEST on the same day. Resolve the discrepancy before relying on eit
+ her cutoff..\nWho: ICT companies and research bodies\; at least two compan
+ ies from different Eureka countries\, with an industrial participant in ea
+ ch represented country. Confirm national funding before submission.\nWhere
+ : Eureka countries\; national funding rules apply\nNext: Submit a full pro
+ ject proposal to CELTIC\, not an LOI. Clarify cutoff with both offices\; a
+ rrange each partner declaration within two weeks of actual submission. Nat
+ ional awards are separate from the Eureka label.\nVerified: 2026-12-30. Ch
+ eck the official call before relying on this record.\nhttps://www.celticne
+ xt.eu/celtic-next-spring-call-2027/\nhttps://www.celticnext.eu/proposal-su
+ bmission-step-by-step/\nhttps://www.vinnova.se/e/eureka-kluster-medfinansi
+ ering/eureka-celtic-next-informations-och-2026-04273/
+URL:https://www.celticnext.eu/celtic-next-spring-call-2027/
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:549e3003-4710-5779-bb31-39ac516d2d52
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:FFI Accelerated Startup Partnership — 2027-02-16 — deadline
+DESCRIPTION:Deadline: 2027-02-16T14:00:00+01:00 (confirmed). 14:00 Swedish
+  time\; Europe/Stockholm CET or CEST according to cutoff..\nWho: Small kno
+ wledge-intensive company registered at most ten years\, with an establishe
+ d transport needs-owner. Only startups receive funding. Validation TRL/BRL
+  2–4 or implementation 5–8\; road-transport relevance required.\nWhere
+ : Swedish coordinator\; foreign startups may participate\nNext: Check star
+ tup definition and aid route separately: the under-five-year rule concerns
+  startup aid\, while de minimis is another route. Confirm at least 25% pro
+ ject co-financing\, coordinator-employed lead and annexes. Start after sub
+ mission\, within one month of cutoff\; maximum one year.\nVerified: 2026-1
+ 2-30. Check the official call before relying on this record.\nhttps://www.
+ vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-star
+ tup-2026-04407/
+URL:https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-a
+ ccelerated-startup-2026-04407/
+DTSTART:20270216T130000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:cedc855f-d976-5ac6-8c00-65a2dcf9e557
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:FFI Accelerated Startup Partnership — 2027-02-16 — opens
+DESCRIPTION:Deadline: 2027-02-16T14:00:00+01:00 (confirmed). 14:00 Swedish
+  time\; Europe/Stockholm CET or CEST according to cutoff..\nWho: Small kno
+ wledge-intensive company registered at most ten years\, with an establishe
+ d transport needs-owner. Only startups receive funding. Validation TRL/BRL
+  2–4 or implementation 5–8\; road-transport relevance required.\nWhere
+ : Swedish coordinator\; foreign startups may participate\nNext: Check star
+ tup definition and aid route separately: the under-five-year rule concerns
+  startup aid\, while de minimis is another route. Confirm at least 25% pro
+ ject co-financing\, coordinator-employed lead and annexes. Start after sub
+ mission\, within one month of cutoff\; maximum one year.\nVerified: 2026-1
+ 2-30. Check the official call before relying on this record.\nhttps://www.
+ vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-star
+ tup-2026-04407/
+URL:https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-a
+ ccelerated-startup-2026-04407/
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:a06f2b94-42ce-58c6-a74d-860e46d5a28d
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:FFI Accelerated Startup Partnership — 2027-04-06 — deadline
+DESCRIPTION:Deadline: 2027-04-06T14:00:00+02:00 (confirmed). 14:00 Swedish
+  time\; Europe/Stockholm CET or CEST according to cutoff..\nWho: Small kno
+ wledge-intensive company registered at most ten years\, with an establishe
+ d transport needs-owner. Only startups receive funding. Validation TRL/BRL
+  2–4 or implementation 5–8\; road-transport relevance required.\nWhere
+ : Swedish coordinator\; foreign startups may participate\nNext: Check star
+ tup definition and aid route separately: the under-five-year rule concerns
+  startup aid\, while de minimis is another route. Confirm at least 25% pro
+ ject co-financing\, coordinator-employed lead and annexes. Start after sub
+ mission\, within one month of cutoff\; maximum one year.\nVerified: 2026-1
+ 2-30. Check the official call before relying on this record.\nhttps://www.
+ vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-star
+ tup-2026-04407/
+URL:https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-a
+ ccelerated-startup-2026-04407/
+DTSTART:20270406T120000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:f3b00885-657d-568f-934f-3a00fd671a5a
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:FFI Accelerated Startup Partnership — 2027-04-06 — opens
+DESCRIPTION:Deadline: 2027-04-06T14:00:00+02:00 (confirmed). 14:00 Swedish
+  time\; Europe/Stockholm CET or CEST according to cutoff..\nWho: Small kno
+ wledge-intensive company registered at most ten years\, with an establishe
+ d transport needs-owner. Only startups receive funding. Validation TRL/BRL
+  2–4 or implementation 5–8\; road-transport relevance required.\nWhere
+ : Swedish coordinator\; foreign startups may participate\nNext: Check star
+ tup definition and aid route separately: the under-five-year rule concerns
+  startup aid\, while de minimis is another route. Confirm at least 25% pro
+ ject co-financing\, coordinator-employed lead and annexes. Start after sub
+ mission\, within one month of cutoff\; maximum one year.\nVerified: 2026-1
+ 2-30. Check the official call before relying on this record.\nhttps://www.
+ vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-star
+ tup-2026-04407/
+URL:https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-a
+ ccelerated-startup-2026-04407/
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:dbfc9ffe-6822-5b4e-a009-7114b63da077
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:FFI Accelerated Startup Partnership — 2027-06-02 — deadline
+DESCRIPTION:Deadline: 2027-06-02T14:00:00+02:00 (confirmed). 14:00 Swedish
+  time\; Europe/Stockholm CET or CEST according to cutoff..\nWho: Small kno
+ wledge-intensive company registered at most ten years\, with an establishe
+ d transport needs-owner. Only startups receive funding. Validation TRL/BRL
+  2–4 or implementation 5–8\; road-transport relevance required.\nWhere
+ : Swedish coordinator\; foreign startups may participate\nNext: Check star
+ tup definition and aid route separately: the under-five-year rule concerns
+  startup aid\, while de minimis is another route. Confirm at least 25% pro
+ ject co-financing\, coordinator-employed lead and annexes. Start after sub
+ mission\, within one month of cutoff\; maximum one year.\nVerified: 2026-1
+ 2-30. Check the official call before relying on this record.\nhttps://www.
+ vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-star
+ tup-2026-04407/
+URL:https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-a
+ ccelerated-startup-2026-04407/
+DTSTART:20270602T120000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:3ec1067f-2f2f-5b92-bc60-9d1219295f90
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:FFI Accelerated Startup Partnership — 2027-06-02 — opens
+DESCRIPTION:Deadline: 2027-06-02T14:00:00+02:00 (confirmed). 14:00 Swedish
+  time\; Europe/Stockholm CET or CEST according to cutoff..\nWho: Small kno
+ wledge-intensive company registered at most ten years\, with an establishe
+ d transport needs-owner. Only startups receive funding. Validation TRL/BRL
+  2–4 or implementation 5–8\; road-transport relevance required.\nWhere
+ : Swedish coordinator\; foreign startups may participate\nNext: Check star
+ tup definition and aid route separately: the under-five-year rule concerns
+  startup aid\, while de minimis is another route. Confirm at least 25% pro
+ ject co-financing\, coordinator-employed lead and annexes. Start after sub
+ mission\, within one month of cutoff\; maximum one year.\nVerified: 2026-1
+ 2-30. Check the official call before relying on this record.\nhttps://www.
+ vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-star
+ tup-2026-04407/
+URL:https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-a
+ ccelerated-startup-2026-04407/
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:b48561a1-5255-5d3e-8412-14c82aef779b
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:FFI Accelerated Startup Partnership — 2027-08-24 — deadline
+DESCRIPTION:Deadline: 2027-08-24T14:00:00+02:00 (confirmed). 14:00 Swedish
+  time\; Europe/Stockholm CET or CEST according to cutoff..\nWho: Small kno
+ wledge-intensive company registered at most ten years\, with an establishe
+ d transport needs-owner. Only startups receive funding. Validation TRL/BRL
+  2–4 or implementation 5–8\; road-transport relevance required.\nWhere
+ : Swedish coordinator\; foreign startups may participate\nNext: Check star
+ tup definition and aid route separately: the under-five-year rule concerns
+  startup aid\, while de minimis is another route. Confirm at least 25% pro
+ ject co-financing\, coordinator-employed lead and annexes. Start after sub
+ mission\, within one month of cutoff\; maximum one year.\nVerified: 2026-1
+ 2-30. Check the official call before relying on this record.\nhttps://www.
+ vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-star
+ tup-2026-04407/
+URL:https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-a
+ ccelerated-startup-2026-04407/
+DTSTART:20270824T120000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:9cd60889-e89a-594c-94ef-1671dea11043
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:FFI Accelerated Startup Partnership — 2027-08-24 — opens
+DESCRIPTION:Deadline: 2027-08-24T14:00:00+02:00 (confirmed). 14:00 Swedish
+  time\; Europe/Stockholm CET or CEST according to cutoff..\nWho: Small kno
+ wledge-intensive company registered at most ten years\, with an establishe
+ d transport needs-owner. Only startups receive funding. Validation TRL/BRL
+  2–4 or implementation 5–8\; road-transport relevance required.\nWhere
+ : Swedish coordinator\; foreign startups may participate\nNext: Check star
+ tup definition and aid route separately: the under-five-year rule concerns
+  startup aid\, while de minimis is another route. Confirm at least 25% pro
+ ject co-financing\, coordinator-employed lead and annexes. Start after sub
+ mission\, within one month of cutoff\; maximum one year.\nVerified: 2026-1
+ 2-30. Check the official call before relying on this record.\nhttps://www.
+ vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-star
+ tup-2026-04407/
+URL:https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-a
+ ccelerated-startup-2026-04407/
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:0836b6aa-b8f2-5a98-9baf-441104490476
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:FFI Accelerated Startup Partnership — 2027-10-12 — deadline
+DESCRIPTION:Deadline: 2027-10-12T14:00:00+02:00 (confirmed). 14:00 Swedish
+  time\; Europe/Stockholm CET or CEST according to cutoff..\nWho: Small kno
+ wledge-intensive company registered at most ten years\, with an establishe
+ d transport needs-owner. Only startups receive funding. Validation TRL/BRL
+  2–4 or implementation 5–8\; road-transport relevance required.\nWhere
+ : Swedish coordinator\; foreign startups may participate\nNext: Check star
+ tup definition and aid route separately: the under-five-year rule concerns
+  startup aid\, while de minimis is another route. Confirm at least 25% pro
+ ject co-financing\, coordinator-employed lead and annexes. Start after sub
+ mission\, within one month of cutoff\; maximum one year.\nVerified: 2026-1
+ 2-30. Check the official call before relying on this record.\nhttps://www.
+ vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-star
+ tup-2026-04407/
+URL:https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-a
+ ccelerated-startup-2026-04407/
+DTSTART:20271012T120000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:50019df2-f9e6-5823-9480-ef6df3c9fbdc
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:FFI Accelerated Startup Partnership — 2027-10-12 — opens
+DESCRIPTION:Deadline: 2027-10-12T14:00:00+02:00 (confirmed). 14:00 Swedish
+  time\; Europe/Stockholm CET or CEST according to cutoff..\nWho: Small kno
+ wledge-intensive company registered at most ten years\, with an establishe
+ d transport needs-owner. Only startups receive funding. Validation TRL/BRL
+  2–4 or implementation 5–8\; road-transport relevance required.\nWhere
+ : Swedish coordinator\; foreign startups may participate\nNext: Check star
+ tup definition and aid route separately: the under-five-year rule concerns
+  startup aid\, while de minimis is another route. Confirm at least 25% pro
+ ject co-financing\, coordinator-employed lead and annexes. Start after sub
+ mission\, within one month of cutoff\; maximum one year.\nVerified: 2026-1
+ 2-30. Check the official call before relying on this record.\nhttps://www.
+ vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-star
+ tup-2026-04407/
+URL:https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-a
+ ccelerated-startup-2026-04407/
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:ffe5f6f1-b028-5330-ba6e-f502cd86faad
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:FFI Accelerated Startup Partnership — 2027-11-11 — deadline
+DESCRIPTION:Deadline: 2027-11-11T14:00:00+01:00 (confirmed). 14:00 Swedish
+  time\; Europe/Stockholm CET or CEST according to cutoff..\nWho: Small kno
+ wledge-intensive company registered at most ten years\, with an establishe
+ d transport needs-owner. Only startups receive funding. Validation TRL/BRL
+  2–4 or implementation 5–8\; road-transport relevance required.\nWhere
+ : Swedish coordinator\; foreign startups may participate\nNext: Check star
+ tup definition and aid route separately: the under-five-year rule concerns
+  startup aid\, while de minimis is another route. Confirm at least 25% pro
+ ject co-financing\, coordinator-employed lead and annexes. Start after sub
+ mission\, within one month of cutoff\; maximum one year.\nVerified: 2026-1
+ 2-30. Check the official call before relying on this record.\nhttps://www.
+ vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-star
+ tup-2026-04407/
+URL:https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-a
+ ccelerated-startup-2026-04407/
+DTSTART:20271111T130000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P60D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P14D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Review funding deadline and eligibility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:4ff1655d-25e2-5040-8a4f-ad32b9d929da
+DTSTAMP:20261230T070252Z
+LAST-MODIFIED:20261230T070252Z
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SUMMARY:FFI Accelerated Startup Partnership — 2027-11-11 — opens
+DESCRIPTION:Deadline: 2027-11-11T14:00:00+01:00 (confirmed). 14:00 Swedish
+  time\; Europe/Stockholm CET or CEST according to cutoff..\nWho: Small kno
+ wledge-intensive company registered at most ten years\, with an establishe
+ d transport needs-owner. Only startups receive funding. Validation TRL/BRL
+  2–4 or implementation 5–8\; road-transport relevance required.\nWhere
+ : Swedish coordinator\; foreign startups may participate\nNext: Check star
+ tup definition and aid route separately: the under-five-year rule concerns
+  startup aid\, while de minimis is another route. Confirm at least 25% pro
+ ject co-financing\, coordinator-employed lead and annexes. Start after sub
+ mission\, within one month of cutoff\; maximum one year.\nVerified: 2026-1
+ 2-30. Check the official call before relying on this record.\nhttps://www.
+ vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-star
+ tup-2026-04407/
+URL:https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-a
+ ccelerated-startup-2026-04407/
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
 END:VEVENT
 END:VCALENDAR

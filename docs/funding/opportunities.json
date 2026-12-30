@@ -371,10 +371,10 @@
         "https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/effektiv-produktutveckling-av-2026-01892/"
       ],
       "next_action": "Confirm a shared industrial problem, participating companies, eligible costs and application/CV annexes before preparing a proposal.",
-      "last_verified": "2026-12-25",
-      "updated_at": "2026-12-25T06:59:57Z",
-      "revision": 5,
-      "change": "Official sources re-read on 25 December; recorded facts unchanged. See dated review for coverage and unresolved checks."
+      "last_verified": "2026-12-30",
+      "updated_at": "2026-12-30T07:02:52Z",
+      "revision": 6,
+      "change": "Official sources re-read on 30 December; recorded facts unchanged. See dated review for coverage."
     },
     {
       "id": "breakthrough-innovative-2027",
@@ -579,10 +579,10 @@
         "https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/cybersakerhet-ai-och-resiliens"
       ],
       "next_action": "Check actual industrial need, independent partners and financing capacity before preparing an application. A general resilience theme alone does not establish fit.",
-      "last_verified": "2026-12-25",
-      "updated_at": "2026-12-25T06:59:57Z",
-      "revision": 4,
-      "change": "Official sources re-read on 25 December; recorded facts unchanged. See dated review for coverage and unresolved checks."
+      "last_verified": "2026-12-30",
+      "updated_at": "2026-12-30T07:02:52Z",
+      "revision": 5,
+      "change": "Official sources re-read on 30 December; recorded facts unchanged. See dated review for coverage."
     },
     {
       "id": "sovereign-tech-fund-watch",
@@ -1011,10 +1011,10 @@
       "deadline_status": "confirmed",
       "opens_on": null,
       "withdrawn": false,
-      "last_verified": "2026-12-18",
-      "updated_at": "2026-12-18T07:00:09Z",
-      "revision": 2,
-      "change": "VR responsible-internationalisation attestation added to the Swedish full-stage checks; dates unchanged.",
+      "last_verified": "2026-12-30",
+      "updated_at": "2026-12-30T07:02:52Z",
+      "revision": 3,
+      "change": "Official sources re-read on 30 December; recorded facts unchanged. See dated review for coverage.",
       "id": "era4health-iics4all-2027-swedish-full",
       "title": "ERA4Health IICS4all 2027 — invited Swedish parallel full proposal",
       "deadline": "2027-06-21T14:00:00+02:00",
@@ -1129,10 +1129,10 @@
         "https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf"
       ],
       "next_action": "For nano-enabled sensing researchers. Check Annex I for every partner and any national submission gates. Sweden has no listed funder; self-funded participation requires the collaborator rules. Portuguese FCT applicants must also meet the separate Statement of Commitment gate; see its record.",
-      "last_verified": "2026-12-25",
-      "updated_at": "2026-12-25T06:59:57Z",
-      "revision": 4,
-      "change": "21 December official document revision adds Portugal/FCT. Verified on 25 December; international deadlines unchanged. Portuguese national commitment gate recorded separately."
+      "last_verified": "2026-12-30",
+      "updated_at": "2026-12-30T07:02:52Z",
+      "revision": 5,
+      "change": "Official sources re-read on 30 December; recorded facts unchanged. See dated review for coverage."
     },
     {
       "id": "era4health-nanodiagncd-2027-full",
@@ -1304,10 +1304,10 @@
         "https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/5g-och-automatisering-for-operativ-industrinytta"
       ],
       "next_action": "For industrial sensing/automation followers: verify adopter, 5G SA relevance, financial/employer prerequisites and annexes. Single full application; no LOI listed. Work must not start before submission; permitted start is 19 March–19 April 2027.",
-      "last_verified": "2026-12-25",
-      "updated_at": "2026-12-25T06:59:57Z",
-      "revision": 2,
-      "change": "Official sources re-read on 25 December; recorded facts unchanged. See dated review for coverage and unresolved checks."
+      "last_verified": "2026-12-30",
+      "updated_at": "2026-12-30T07:02:52Z",
+      "revision": 3,
+      "change": "Official sources re-read on 30 December; recorded facts unchanged. See dated review for coverage."
     },
     {
       "id": "almi-ostergotland-digital-ai-2027",
@@ -1324,10 +1324,10 @@
         "https://www.almi.se/globalassets/regioner/ostergotland/bilder-ostergotland/nyheter-ostergotland/infoblad-utvcheck-dig-2027_intresseanmalan.pdf"
       ],
       "next_action": "For eligible regional followers adopting digital tools: contact Almi for interest registration, full general conditions and exact submission cutoff. Check signatory, KYC and de minimis requirements before applying; do not assume eligibility for software-product R&D.",
-      "last_verified": "2026-12-27",
-      "updated_at": "2026-12-27T06:59:42Z",
-      "revision": 2,
-      "change": "Official registered sources re-read on 27 December. Recorded dates and conditions unchanged; see dated review for coverage."
+      "last_verified": "2026-12-30",
+      "updated_at": "2026-12-30T07:02:52Z",
+      "revision": 3,
+      "change": "30-day reminder on 30 December. Official information sheet re-read; 29 January date-only cutoff and regional adoption conditions unchanged."
     },
     {
       "id": "vinnova-shiftsweden-labs-2027",
@@ -1469,6 +1469,188 @@
       "updated_at": "2026-12-29T07:00:34Z",
       "revision": 1,
       "change": "New upcoming-call watch from official page; published cutoff recorded, full conditions and exact opening date remain unknown."
+    },
+    {
+      "deadline_status": "preliminary",
+      "opens_on": "2026-12-01",
+      "withdrawn": false,
+      "last_verified": "2026-12-30",
+      "updated_at": "2026-12-30T07:02:52Z",
+      "revision": 1,
+      "change": "Added after official-source review on 30 December; see dated review for limitations.",
+      "id": "celtic-next-spring-2027-fpp",
+      "title": "CELTIC-NEXT Spring 2027 — FPP, unresolved cutoff time",
+      "track": "International ICT research",
+      "geography": "Eureka countries; national funding rules apply",
+      "eligibility": "ICT companies and research bodies; at least two companies from different Eureka countries, with an industrial participant in each represented country. Confirm national funding before submission.",
+      "deadline": "2027-04-23T14:00:00+02:00",
+      "time_basis": "Earlier planning reminder: Vinnova lists 14:00 Swedish time; CELTIC explicitly states 23:59 CEST on the same day. Resolve the discrepancy before relying on either cutoff.",
+      "sources": [
+        "https://www.celticnext.eu/celtic-next-spring-call-2027/",
+        "https://www.celticnext.eu/proposal-submission-step-by-step/",
+        "https://www.vinnova.se/e/eureka-kluster-medfinansiering/eureka-celtic-next-informations-och-2026-04273/"
+      ],
+      "next_action": "Submit a full project proposal to CELTIC, not an LOI. Clarify cutoff with both offices; arrange each partner declaration within two weeks of actual submission. National awards are separate from the Eureka label."
+    },
+    {
+      "deadline_status": "unknown",
+      "opens_on": null,
+      "withdrawn": false,
+      "last_verified": "2026-12-30",
+      "updated_at": "2026-12-30T07:02:52Z",
+      "revision": 1,
+      "change": "Added after official-source review on 30 December; see dated review for limitations.",
+      "id": "celtic-next-spring-2027-swedish-stage",
+      "title": "CELTIC-NEXT Spring 2027 — invited Swedish funding stage",
+      "track": "National follow-on funding",
+      "geography": "Sweden",
+      "eligibility": "Eureka label and Vinnova invitation required. Swedish coordinator and SME participant; SME declaration requires at least three full-time-equivalent employees and SEK 1 million net turnover excluding public grants. Swedish establishment rules apply.",
+      "deadline": null,
+      "time_basis": "Later national deadline is not separately established; do not treat the international April date as this invited-stage deadline.",
+      "sources": [
+        "https://www.vinnova.se/e/eureka-kluster-medfinansiering/eureka-celtic-next-informations-och-2026-04273/"
+      ],
+      "next_action": "Ask Vinnova for invitation timing. Check company effort at least 60%, country share at most 60%, and consultant/licence cap 20% (30% if justified). Await approvals in at least two countries before starting."
+    },
+    {
+      "deadline_status": "unknown",
+      "opens_on": null,
+      "withdrawn": false,
+      "last_verified": "2026-12-30",
+      "updated_at": "2026-12-30T07:02:52Z",
+      "revision": 1,
+      "change": "Added after official-source review on 30 December; see dated review for limitations.",
+      "id": "celtic-next-spring-2027-partner-declarations",
+      "title": "CELTIC-NEXT Spring 2027 — partner declarations",
+      "track": "Mandatory submission follow-up",
+      "geography": "Every consortium partner",
+      "eligibility": "Each partner in a submitted CELTIC proposal must return its signed Confirmation Letter/Declaration of Acceptance.",
+      "deadline": null,
+      "time_basis": "Relative gate: within two weeks after actual proposal submission; no universal calendar cutoff.",
+      "sources": [
+        "https://www.celticnext.eu/proposal-submission-step-by-step/"
+      ],
+      "next_action": "Record the actual submission date and calculate the two-week deadline for every partner. This is separate from the later consortium agreement and national awards."
+    },
+    {
+      "deadline_status": "confirmed",
+      "opens_on": "2026-12-22",
+      "withdrawn": false,
+      "last_verified": "2026-12-30",
+      "updated_at": "2026-12-30T07:02:52Z",
+      "revision": 1,
+      "change": "Added after official-source review on 30 December; see dated review for limitations.",
+      "id": "vinnova-ffi-asp-2027-02-16",
+      "title": "FFI Accelerated Startup Partnership — 2027-02-16",
+      "track": "Transport innovation partnership",
+      "geography": "Swedish coordinator; foreign startups may participate",
+      "eligibility": "Small knowledge-intensive company registered at most ten years, with an established transport needs-owner. Only startups receive funding. Validation TRL/BRL 2–4 or implementation 5–8; road-transport relevance required.",
+      "deadline": "2027-02-16T14:00:00+01:00",
+      "time_basis": "14:00 Swedish time; Europe/Stockholm CET or CEST according to cutoff.",
+      "sources": [
+        "https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/"
+      ],
+      "next_action": "Check startup definition and aid route separately: the under-five-year rule concerns startup aid, while de minimis is another route. Confirm at least 25% project co-financing, coordinator-employed lead and annexes. Start after submission, within one month of cutoff; maximum one year."
+    },
+    {
+      "deadline_status": "confirmed",
+      "opens_on": "2026-12-22",
+      "withdrawn": false,
+      "last_verified": "2026-12-30",
+      "updated_at": "2026-12-30T07:02:52Z",
+      "revision": 1,
+      "change": "Added after official-source review on 30 December; see dated review for limitations.",
+      "id": "vinnova-ffi-asp-2027-04-06",
+      "title": "FFI Accelerated Startup Partnership — 2027-04-06",
+      "track": "Transport innovation partnership",
+      "geography": "Swedish coordinator; foreign startups may participate",
+      "eligibility": "Small knowledge-intensive company registered at most ten years, with an established transport needs-owner. Only startups receive funding. Validation TRL/BRL 2–4 or implementation 5–8; road-transport relevance required.",
+      "deadline": "2027-04-06T14:00:00+02:00",
+      "time_basis": "14:00 Swedish time; Europe/Stockholm CET or CEST according to cutoff.",
+      "sources": [
+        "https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/"
+      ],
+      "next_action": "Check startup definition and aid route separately: the under-five-year rule concerns startup aid, while de minimis is another route. Confirm at least 25% project co-financing, coordinator-employed lead and annexes. Start after submission, within one month of cutoff; maximum one year."
+    },
+    {
+      "deadline_status": "confirmed",
+      "opens_on": "2026-12-22",
+      "withdrawn": false,
+      "last_verified": "2026-12-30",
+      "updated_at": "2026-12-30T07:02:52Z",
+      "revision": 1,
+      "change": "Added after official-source review on 30 December; see dated review for limitations.",
+      "id": "vinnova-ffi-asp-2027-06-02",
+      "title": "FFI Accelerated Startup Partnership — 2027-06-02",
+      "track": "Transport innovation partnership",
+      "geography": "Swedish coordinator; foreign startups may participate",
+      "eligibility": "Small knowledge-intensive company registered at most ten years, with an established transport needs-owner. Only startups receive funding. Validation TRL/BRL 2–4 or implementation 5–8; road-transport relevance required.",
+      "deadline": "2027-06-02T14:00:00+02:00",
+      "time_basis": "14:00 Swedish time; Europe/Stockholm CET or CEST according to cutoff.",
+      "sources": [
+        "https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/"
+      ],
+      "next_action": "Check startup definition and aid route separately: the under-five-year rule concerns startup aid, while de minimis is another route. Confirm at least 25% project co-financing, coordinator-employed lead and annexes. Start after submission, within one month of cutoff; maximum one year."
+    },
+    {
+      "deadline_status": "confirmed",
+      "opens_on": "2026-12-22",
+      "withdrawn": false,
+      "last_verified": "2026-12-30",
+      "updated_at": "2026-12-30T07:02:52Z",
+      "revision": 1,
+      "change": "Added after official-source review on 30 December; see dated review for limitations.",
+      "id": "vinnova-ffi-asp-2027-08-24",
+      "title": "FFI Accelerated Startup Partnership — 2027-08-24",
+      "track": "Transport innovation partnership",
+      "geography": "Swedish coordinator; foreign startups may participate",
+      "eligibility": "Small knowledge-intensive company registered at most ten years, with an established transport needs-owner. Only startups receive funding. Validation TRL/BRL 2–4 or implementation 5–8; road-transport relevance required.",
+      "deadline": "2027-08-24T14:00:00+02:00",
+      "time_basis": "14:00 Swedish time; Europe/Stockholm CET or CEST according to cutoff.",
+      "sources": [
+        "https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/"
+      ],
+      "next_action": "Check startup definition and aid route separately: the under-five-year rule concerns startup aid, while de minimis is another route. Confirm at least 25% project co-financing, coordinator-employed lead and annexes. Start after submission, within one month of cutoff; maximum one year."
+    },
+    {
+      "deadline_status": "confirmed",
+      "opens_on": "2026-12-22",
+      "withdrawn": false,
+      "last_verified": "2026-12-30",
+      "updated_at": "2026-12-30T07:02:52Z",
+      "revision": 1,
+      "change": "Added after official-source review on 30 December; see dated review for limitations.",
+      "id": "vinnova-ffi-asp-2027-10-12",
+      "title": "FFI Accelerated Startup Partnership — 2027-10-12",
+      "track": "Transport innovation partnership",
+      "geography": "Swedish coordinator; foreign startups may participate",
+      "eligibility": "Small knowledge-intensive company registered at most ten years, with an established transport needs-owner. Only startups receive funding. Validation TRL/BRL 2–4 or implementation 5–8; road-transport relevance required.",
+      "deadline": "2027-10-12T14:00:00+02:00",
+      "time_basis": "14:00 Swedish time; Europe/Stockholm CET or CEST according to cutoff.",
+      "sources": [
+        "https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/"
+      ],
+      "next_action": "Check startup definition and aid route separately: the under-five-year rule concerns startup aid, while de minimis is another route. Confirm at least 25% project co-financing, coordinator-employed lead and annexes. Start after submission, within one month of cutoff; maximum one year."
+    },
+    {
+      "deadline_status": "confirmed",
+      "opens_on": "2026-12-22",
+      "withdrawn": false,
+      "last_verified": "2026-12-30",
+      "updated_at": "2026-12-30T07:02:52Z",
+      "revision": 1,
+      "change": "Added after official-source review on 30 December; see dated review for limitations.",
+      "id": "vinnova-ffi-asp-2027-11-11",
+      "title": "FFI Accelerated Startup Partnership — 2027-11-11",
+      "track": "Transport innovation partnership",
+      "geography": "Swedish coordinator; foreign startups may participate",
+      "eligibility": "Small knowledge-intensive company registered at most ten years, with an established transport needs-owner. Only startups receive funding. Validation TRL/BRL 2–4 or implementation 5–8; road-transport relevance required.",
+      "deadline": "2027-11-11T14:00:00+01:00",
+      "time_basis": "14:00 Swedish time; Europe/Stockholm CET or CEST according to cutoff.",
+      "sources": [
+        "https://www.vinnova.se/e/accelerate-startup-partnership---ffi/ffi-asp-accelerated-startup-2026-04407/"
+      ],
+      "next_action": "Check startup definition and aid route separately: the under-five-year rule concerns startup aid, while de minimis is another route. Confirm at least 25% project co-financing, coordinator-employed lead and annexes. Start after submission, within one month of cutoff; maximum one year."
     }
   ]
 }
