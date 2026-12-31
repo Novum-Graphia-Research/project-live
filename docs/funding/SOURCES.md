@@ -1,6 +1,6 @@
 # Funding sources and coverage
 
-**Latest source review: 30 December 2026.** The register carries the verification
+**Latest source review: 31 December 2026.** The register carries the verification
 date for each lead. These are discovery sources, not blanket eligibility claims.
 Use official call pages to add deadlines. Never copy a commercial aggregator's
 date without verifying it with the funder.
@@ -66,6 +66,10 @@ rechecked in this pass; Sovereign Tech Fund was rechecked on 23 December:
   displayed a closed 2023 competition. No new call was verified in that review.
 
 ## Source-review record
+
+The [31 December review](reviews/2026-12-31.md) records four reminder thresholds
+and eight renewed source checks. The THCS PDF was recovered through its official
+call page. Four Horizon checks remain unresolved. Draft PR #42 awaits approval.
 
 The [30 December review](reviews/2026-12-30.md) records the Ostergotland
 30-day reminder, six renewed checks, CELTIC submission gates and six FFI ASP
