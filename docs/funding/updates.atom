@@ -2,12 +2,131 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:uuid:59c7dde9-3aa5-5a02-892e-6b5ed4c649fd</id>
   <title>Project LIVE funding updates</title>
-  <updated>2026-12-31T07:00:03Z</updated>
+  <updated>2027-01-01T07:01:39Z</updated>
   <link href="https://raw.githubusercontent.com/Novum-Graphia-Research/project-live/main/docs/funding/updates.atom" rel="self" />
   <link href="https://github.com/Novum-Graphia-Research/project-live/tree/main/docs/funding" />
   <author>
     <name>Project LIVE contributors</name>
   </author>
+  <entry>
+    <id>urn:uuid:e41427df-8c7b-5bea-9e9b-68b8fd8a36a1</id>
+    <title>NLnet Restack / CodeSupply January 2027 call</title>
+    <updated>2027-01-01T07:01:39Z</updated>
+    <link href="https://nlnet.nl/propose/" />
+    <content type="text">Official registered sources re-read on 1 January; dates unchanged. See dated review for coverage.
+
+Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated by funder.
+Who: Open internet infrastructure (Restack) or software supply-chain technology (CodeSupply); assess actual fund scope and European dimension. GenAI policy 2.0 normally prohibits generated proposals and funded artefacts, including code; read-only review is permitted, with an accessibility exception. Restack separately excludes GenAI projects unless they exceed one million active human users and directly concern the stack; non-GenAI automation can be in scope.
+Where: Fund-specific; EU-supported funds require a European dimension
+Next: Check working-method compatibility before writing. Pre-existing AI-generated code is not automatically disqualifying but must be disclosed; do not manufacture a dependency boundary to evade the policy.
+Verified: 2027-01-01. Check the official call before relying on this record.
+https://nlnet.nl/propose/
+https://nlnet.nl/restack/
+https://nlnet.nl/codesupply/
+https://nlnet.nl/foundation/policies/generativeAI/2.0/
+https://nlnet.nl/foundation/policies/generativeAI/faq/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:486aed69-858b-546d-8855-68a41a0f5787</id>
+    <title>EFSD / Novo diabetes research in Europe</title>
+    <updated>2027-01-01T07:01:39Z</updated>
+    <link href="https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-novo-nordisk-as-programme-for-diabetes-research-in-europe-call/" />
+    <content type="text">Official registered sources re-read on 1 January; dates unchanged. See dated review for coverage.
+
+Deadline: 2027-02-01T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated by funder.
+Who: Eligible investigators at non-profit institutions. General rules exclude industry-employed collaborators unless the programme specifies otherwise.
+Where: Europe and associated countries under EFSD rules
+Next: Verify host status, investigator eligibility and permitted company involvement; do not assume a company-academic consortium is eligible.
+Verified: 2027-01-01. Check the official call before relying on this record.
+https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-novo-nordisk-as-programme-for-diabetes-research-in-europe-call/
+https://www.europeandiabetesfoundation.org/help-and-resources/general-regulations/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:e136382f-0001-5403-8d1e-a321d0864949</id>
+    <title>Vinnova future innovative life science solutions</title>
+    <updated>2027-01-01T07:01:39Z</updated>
+    <link href="https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtidens-innovativa-losningar-inom-2026-01895" />
+    <content type="text">Official registered sources re-read on 1 January; dates unchanged. See dated review for coverage.
+
+Deadline: 2027-02-09T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET).
+Who: At least three parties including a company and a university or university college. Check Swedish establishment and independence rules. Each SME needs net sales or equity of at least 25% of its own total eligible project costs.
+Where: Sweden; check establishment rules for funded parties
+Next: Check the consortium and each SME against the call. If no annual report has been filed, verify the required certificate from an auditor or authorized accounting consultant.
+Verified: 2027-01-01. Check the official call before relying on this record.
+https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtidens-innovativa-losningar-inom-2026-01895</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:e9d6f0d2-bf1b-5df1-918a-da1d8c025246</id>
+    <title>EFSD / Lilly Young Investigator Research Award</title>
+    <updated>2027-01-01T07:01:39Z</updated>
+    <link href="https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-lilly-young-investigator-research-award-programme/" />
+    <content type="text">Official registered sources re-read on 1 January; dates unchanged. See dated review for coverage.
+
+Deadline: 2027-02-15T12:00:00+01:00 (confirmed). 12:00 CET on the call page.
+Who: Early-career scientists and clinicians; check the seven-year qualification window, position requirements, institutional status and existing EFSD awards.
+Where: Europe and associated countries under EFSD rules
+Next: Check the named applicant's career eligibility and institutional conditions. This is not a general company grant.
+Verified: 2027-01-01. Check the official call before relying on this record.
+https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-lilly-young-investigator-research-award-programme/
+https://www.europeandiabetesfoundation.org/help-and-resources/general-regulations/</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:03638d3a-9441-57cd-aeab-9ffbddbcbc8b</id>
+    <title>Forte project grants 2027</title>
+    <updated>2027-01-01T07:01:39Z</updated>
+    <link href="https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027" />
+    <content type="text">60-day reminder on 1 January. Preliminary 2 March cutoff unchanged; lead-applicant restrictions and participation conditions added from expanded call text.
+
+Deadline: 2027-03-02T14:00:00+01:00 (preliminary). 14:00 on Swedish page, interpreted as Europe/Stockholm; all information marked preliminary.
+Who: Health, working life or welfare research. Doctorate by closing; host employment at project start. One lead application; overdue prior final reports must be submitted. No overlapping Forte project/establishment grant at project start (international calls excepted), or simultaneous lead application to the annual establishment call. Other project participants need not hold a doctorate. Conditions remain preliminary.
+Where: Sweden; check administering organization conditions
+Next: Confirm the host in Prisma and recheck the final call at opening. Arrange host signature within seven calendar days after closing.
+Verified: 2027-01-01. Check the official call before relying on this record.
+https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:673bf285-ce6a-52c2-a86c-9a3773cfbb09</id>
+    <title>Forte project grants 2027 — administering organization signature</title>
+    <updated>2027-01-01T07:01:39Z</updated>
+    <link href="https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027" />
+    <content type="text">Official registered sources re-read on 1 January; dates unchanged. See dated review for coverage.
+
+Deadline: 2027-03-09 (preliminary). Preliminary date calculated from the 2 March close plus seven calendar days. No separate signature cutoff time stated..
+Who: Mandatory for submitted proposals. The approved administering organization must sign the application in Prisma.
+Where: Sweden; check administering organization conditions
+Next: Arrange a signatory before submission. Verify the deadline in Prisma and confirm the signature was recorded. Recalculate if the call moves.
+Verified: 2027-01-01. Check the official call before relying on this record.
+https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:4d1fffea-8bd0-5150-988f-223f490a343e</id>
+    <title>EIC Pathfinder Open 2027 — stage 1</title>
+    <updated>2027-01-01T07:01:39Z</updated>
+    <link href="https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf" />
+    <content type="text">Official registered sources re-read on 1 January; dates unchanged. See dated review for coverage.
+
+Deadline: 2027-02-25T17:00:00+01:00 (confirmed). 17h00 Brussels local time in adopted work programme (CET).
+Who: At least three independent entities in three eligible countries, including one EU entity; commitment letters required at stage 1.
+Where: EU / eligible associated countries
+Next: Verify live portal and breakthrough research fit; obtain actual institutional commitments before the first-stage submission.
+Verified: 2027-01-01. Check the official call before relying on this record.
+https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf
+https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:7b424940-1595-5a8a-a890-17261d063a58</id>
+    <title>Vinnova industrial flexible energy control 2027</title>
+    <updated>2027-01-01T07:01:39Z</updated>
+    <link href="https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/industriell-flexibel-energistyrning-med-2026-02019" />
+    <content type="text">Newly registered on 1 January after official call review; 18 days remain. Cross-sector community opportunity, not a general diabetes research grant.
+
+Deadline: 2027-01-19T14:00:00+01:00 (confirmed). 14:00 Swedish time interpreted as Europe/Stockholm CET..
+Who: Industrial research or experimental development for flexible industrial electricity use. At least two legal entities including a Swedish industrial needs-owner/company. Funded foreign entities need a Swedish branch or establishment with costs there. Individuals and sole traders excluded.
+Where: Swedish industry; Swedish coordinator
+Next: For followers working on industrial control: confirm an industrial needs-owner and energy-use case. Full application with project description, shareable summary and CV annex; no LOI listed. Verify aid intensity (maximum 50% overall), 12–24-month duration and start between 19 March and 15 April 2027.
+Verified: 2027-01-01. Check the official call before relying on this record.
+https://www.vinnova.se/e/avancerad-digitalisering-industriell-2024-04161/industriell-flexibel-energistyrning-med-2026-02019</content>
+  </entry>
   <entry>
     <id>urn:uuid:a58e9287-2fea-5d41-a643-e949e2e208cf</id>
     <title>Mozilla Fellowship 2027: mandatory Letter of Intent</title>
@@ -502,83 +621,6 @@ Verified: 2026-12-28. Check the official call before relying on this record.
 https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.pdf</content>
   </entry>
   <entry>
-    <id>urn:uuid:aa6eee77-487c-5d13-ba12-3cb26dd632ee</id>
-    <title>NLnet Restack / CodeSupply January 2027 call</title>
-    <updated>2026-12-27T06:59:42Z</updated>
-    <link href="https://nlnet.nl/propose/" />
-    <content type="text">Seven-day reminder on 27 December. All five registered sources re-read; noon CET deadline and GenAI conditions unchanged.
-
-Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated by funder.
-Who: Open internet infrastructure (Restack) or software supply-chain technology (CodeSupply); assess actual fund scope and European dimension. GenAI policy 2.0 normally prohibits generated proposals and funded artefacts, including code; read-only review is permitted, with an accessibility exception. Restack separately excludes GenAI projects unless they exceed one million active human users and directly concern the stack; non-GenAI automation can be in scope.
-Where: Fund-specific; EU-supported funds require a European dimension
-Next: Check working-method compatibility before writing. Pre-existing AI-generated code is not automatically disqualifying but must be disclosed; do not manufacture a dependency boundary to evade the policy.
-Verified: 2026-12-27. Check the official call before relying on this record.
-https://nlnet.nl/propose/
-https://nlnet.nl/restack/
-https://nlnet.nl/codesupply/
-https://nlnet.nl/foundation/policies/generativeAI/2.0/
-https://nlnet.nl/foundation/policies/generativeAI/faq/</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:6da57a7d-acc8-5d9c-a7ae-decac95fb7ab</id>
-    <title>EFSD / Novo diabetes research in Europe</title>
-    <updated>2026-12-27T06:59:42Z</updated>
-    <link href="https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-novo-nordisk-as-programme-for-diabetes-research-in-europe-call/" />
-    <content type="text">Official registered sources re-read on 27 December. Recorded dates and conditions unchanged; see dated review for coverage.
-
-Deadline: 2027-02-01T12:00:00+01:00 (confirmed). 12:00 CET explicitly stated by funder.
-Who: Eligible investigators at non-profit institutions. General rules exclude industry-employed collaborators unless the programme specifies otherwise.
-Where: Europe and associated countries under EFSD rules
-Next: Verify host status, investigator eligibility and permitted company involvement; do not assume a company-academic consortium is eligible.
-Verified: 2026-12-27. Check the official call before relying on this record.
-https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-novo-nordisk-as-programme-for-diabetes-research-in-europe-call/
-https://www.europeandiabetesfoundation.org/help-and-resources/general-regulations/</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:5ba90de5-5613-54ee-8bde-3ca66802c384</id>
-    <title>Vinnova future innovative life science solutions</title>
-    <updated>2026-12-27T06:59:42Z</updated>
-    <link href="https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtidens-innovativa-losningar-inom-2026-01895" />
-    <content type="text">Official registered sources re-read on 27 December. Recorded dates and conditions unchanged; see dated review for coverage.
-
-Deadline: 2027-02-09T14:00:00+01:00 (confirmed). 14:00 on Swedish call page, interpreted as Europe/Stockholm (CET).
-Who: At least three parties including a company and a university or university college. Check Swedish establishment and independence rules. Each SME needs net sales or equity of at least 25% of its own total eligible project costs.
-Where: Sweden; check establishment rules for funded parties
-Next: Check the consortium and each SME against the call. If no annual report has been filed, verify the required certificate from an auditor or authorized accounting consultant.
-Verified: 2026-12-27. Check the official call before relying on this record.
-https://www.vinnova.se/e/utlysning-for-initiering-av-2026-01816/framtidens-innovativa-losningar-inom-2026-01895</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:71f858c6-3b04-59f3-980e-177bad5bf06c</id>
-    <title>EFSD / Lilly Young Investigator Research Award</title>
-    <updated>2026-12-27T06:59:42Z</updated>
-    <link href="https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-lilly-young-investigator-research-award-programme/" />
-    <content type="text">Official registered sources re-read on 27 December. Recorded dates and conditions unchanged; see dated review for coverage.
-
-Deadline: 2027-02-15T12:00:00+01:00 (confirmed). 12:00 CET on the call page.
-Who: Early-career scientists and clinicians; check the seven-year qualification window, position requirements, institutional status and existing EFSD awards.
-Where: Europe and associated countries under EFSD rules
-Next: Check the named applicant's career eligibility and institutional conditions. This is not a general company grant.
-Verified: 2026-12-27. Check the official call before relying on this record.
-https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-lilly-young-investigator-research-award-programme/
-https://www.europeandiabetesfoundation.org/help-and-resources/general-regulations/</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:f8651e6e-1171-5077-a636-b1409ead9046</id>
-    <title>EIC Pathfinder Open 2027 — stage 1</title>
-    <updated>2026-12-27T06:59:42Z</updated>
-    <link href="https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf" />
-    <content type="text">60-day reminder on 27 December. Current programme and Pathfinder page re-read; first-stage cutoff and commitment-letter prerequisite unchanged.
-
-Deadline: 2027-02-25T17:00:00+01:00 (confirmed). 17h00 Brussels local time in adopted work programme (CET).
-Who: At least three independent entities in three eligible countries, including one EU entity; commitment letters required at stage 1.
-Where: EU / eligible associated countries
-Next: Verify live portal and breakthrough research fit; obtain actual institutional commitments before the first-stage submission.
-Verified: 2026-12-27. Check the official call before relying on this record.
-https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf
-https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en</content>
-  </entry>
-  <entry>
     <id>urn:uuid:8580d752-7664-5409-89af-6aba4df5cae4</id>
     <title>ERA4Health IICS4all 2027 — Swedish host signature</title>
     <updated>2026-12-26T07:00:22Z</updated>
@@ -732,34 +774,6 @@ Next: Arrange PI and institutional legal-representative signatures; confirm the 
 Verified: 2026-12-25. Check the official call before relying on this record.
 https://era4health.eu/calls/docs/ERA4Health_CallText_JTC10.pdf
 https://era4health.eu/calls/docs/ERA4Health_JTC10_guidelines-applicants.pdf</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:5f599c08-6b2c-532a-b556-b3f50c8832b9</id>
-    <title>Forte project grants 2027</title>
-    <updated>2026-12-24T07:00:00Z</updated>
-    <link href="https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027" />
-    <content type="text">Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations.
-
-Deadline: 2027-03-02T14:00:00+01:00 (preliminary). 14:00 on Swedish page, interpreted as Europe/Stockholm; all information marked preliminary.
-Who: Health, working life or welfare research. Principal applicant must hold a doctorate by closing and be employed by an approved administering organization at project start. Final conditions await opening.
-Where: Sweden; check administering organization conditions
-Next: Confirm the host in Prisma and recheck the final call at opening. Arrange host signature within seven calendar days after closing.
-Verified: 2026-12-24. Check the official call before relying on this record.
-https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:d5c0f572-6329-53d3-881e-f6d55e467009</id>
-    <title>Forte project grants 2027 — administering organization signature</title>
-    <updated>2026-12-24T07:00:00Z</updated>
-    <link href="https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027" />
-    <content type="text">Official sources re-read on 24 December; recorded facts unchanged. See the dated review for source scope and unresolved limitations.
-
-Deadline: 2027-03-09 (preliminary). Preliminary date calculated from the 2 March close plus seven calendar days. No separate signature cutoff time stated..
-Who: Mandatory for submitted proposals. The approved administering organization must sign the application in Prisma.
-Where: Sweden; check administering organization conditions
-Next: Arrange a signatory before submission. Verify the deadline in Prisma and confirm the signature was recorded. Recalculate if the call moves.
-Verified: 2026-12-24. Check the official call before relying on this record.
-https://forte.se/sok-finansiering/utlysningar/projektbidrag-2027</content>
   </entry>
   <entry>
     <id>urn:uuid:c072806a-7d32-5bcd-a7d1-c26e1b5f489e</id>
