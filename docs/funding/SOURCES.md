@@ -1,6 +1,6 @@
 # Funding sources and coverage
 
-**Latest source review: 1 January 2027.** The register carries the verification
+**Latest source review: 2 January 2027.** The register carries the verification
 date for each lead. These are discovery sources, not blanket eligibility claims.
 Use official call pages to add deadlines. Never copy a commercial aggregator's
 date without verifying it with the funder.
@@ -66,6 +66,10 @@ rechecked in this pass; Sovereign Tech Fund was rechecked on 23 December:
   displayed a closed 2023 competition. No new call was verified in that review.
 
 ## Source-review record
+
+The [2 January review](reviews/2027-01-02.md) records three reminder thresholds
+and eight renewed checks. Four Horizon checks remain unresolved.
+Draft PR #42 awaits approval; main feeds remain unchanged.
 
 The [1 January review](reviews/2027-01-01.md) records the preliminary Forte
 60-day reminder, seven renewed checks and an industrial energy-control call.

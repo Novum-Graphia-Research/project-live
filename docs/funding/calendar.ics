@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Project LIVE funding opportunities
 BEGIN:VEVENT
 UID:urn:uuid:4d91a426-e05e-5907-be2b-6d6c3a0b91b3
-DTSTAMP:20270101T070139Z
-LAST-MODIFIED:20270101T070139Z
-SEQUENCE:8
+DTSTAMP:20270102T070002Z
+LAST-MODIFIED:20270102T070002Z
+SEQUENCE:9
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:NLnet Restack / CodeSupply January 2027 call — deadline
@@ -22,7 +22,7 @@ DESCRIPTION:Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET expl
   EU-supported funds require a European dimension\nNext: Check working-meth
  od compatibility before writing. Pre-existing AI-generated code is not aut
  omatically disqualifying but must be disclosed\; do not manufacture a depe
- ndency boundary to evade the policy.\nVerified: 2027-01-01. Check the offi
+ ndency boundary to evade the policy.\nVerified: 2027-01-02. Check the offi
  cial call before relying on this record.\nhttps://nlnet.nl/propose/\nhttps
  ://nlnet.nl/restack/\nhttps://nlnet.nl/codesupply/\nhttps://nlnet.nl/found
  ation/policies/generativeAI/2.0/\nhttps://nlnet.nl/foundation/policies/gen
@@ -57,9 +57,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:76a45769-1032-57da-90b5-854f16ba869d
-DTSTAMP:20270101T070139Z
-LAST-MODIFIED:20270101T070139Z
-SEQUENCE:8
+DTSTAMP:20270102T070002Z
+LAST-MODIFIED:20270102T070002Z
+SEQUENCE:9
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:NLnet Restack / CodeSupply January 2027 call — opens
@@ -74,7 +74,7 @@ DESCRIPTION:Deadline: 2027-01-03T12:00:00+01:00 (confirmed). 12:00 CET expl
   EU-supported funds require a European dimension\nNext: Check working-meth
  od compatibility before writing. Pre-existing AI-generated code is not aut
  omatically disqualifying but must be disclosed\; do not manufacture a depe
- ndency boundary to evade the policy.\nVerified: 2027-01-01. Check the offi
+ ndency boundary to evade the policy.\nVerified: 2027-01-02. Check the offi
  cial call before relying on this record.\nhttps://nlnet.nl/propose/\nhttps
  ://nlnet.nl/restack/\nhttps://nlnet.nl/codesupply/\nhttps://nlnet.nl/found
  ation/policies/generativeAI/2.0/\nhttps://nlnet.nl/foundation/policies/gen
@@ -149,9 +149,9 @@ DTEND;VALUE=DATE:20261013
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:614c5b71-e8a5-5c12-87ee-a786f78a0bac
-DTSTAMP:20270101T070139Z
-LAST-MODIFIED:20270101T070139Z
-SEQUENCE:6
+DTSTAMP:20270102T070002Z
+LAST-MODIFIED:20270102T070002Z
+SEQUENCE:7
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:EFSD / Novo diabetes research in Europe — deadline
@@ -161,7 +161,7 @@ DESCRIPTION:Deadline: 2027-02-01T12:00:00+01:00 (confirmed). 12:00 CET expl
  rogramme specifies otherwise.\nWhere: Europe and associated countries unde
  r EFSD rules\nNext: Verify host status\, investigator eligibility and perm
  itted company involvement\; do not assume a company-academic consortium is
-  eligible.\nVerified: 2027-01-01. Check the official call before relying o
+  eligible.\nVerified: 2027-01-02. Check the official call before relying o
  n this record.\nhttps://www.europeandiabetesfoundation.org/programmes/prog
  ramme-calls/efsd-and-novo-nordisk-as-programme-for-diabetes-research-in-eu
  rope-call/\nhttps://www.europeandiabetesfoundation.org/help-and-resources/
@@ -657,9 +657,9 @@ DTEND;VALUE=DATE:20261014
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:10e55fe4-1f4e-5a5c-8955-335552e797ff
-DTSTAMP:20261228T070234Z
-LAST-MODIFIED:20261228T070234Z
-SEQUENCE:5
+DTSTAMP:20270102T070002Z
+LAST-MODIFIED:20270102T070002Z
+SEQUENCE:6
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Breakthrough T1D FY27 Innovative Awards — full proposal — deadl
@@ -672,7 +672,7 @@ DESCRIPTION:Deadline: 2027-01-27T17:00:00-05:00 (confirmed). 17:00 Eastern
  eration alone are excluded.\nWhere: US and foreign non-profit/public organ
  izations\nNext: Submit the full proposal directly in RMS360. The RFA lists
   no separate LOI. Check host eligibility\, templates and extra documentati
- on for human-subject research.\nVerified: 2026-12-28. Check the official c
+ on for human-subject research.\nVerified: 2027-01-02. Check the official c
  all before relying on this record.\nhttps://www.breakthrought1d.org/wp-con
  tent/uploads/2026/12/FY27InnovativeRFA.pdf
 URL:https://www.breakthrought1d.org/wp-content/uploads/2026/12/FY27Innovati
@@ -1743,9 +1743,9 @@ DTEND;VALUE=DATE:20270604
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:056eabc4-832e-5374-909f-c88ce84526a3
-DTSTAMP:20261228T070234Z
-LAST-MODIFIED:20261228T070234Z
-SEQUENCE:5
+DTSTAMP:20270102T070002Z
+LAST-MODIFIED:20270102T070002Z
+SEQUENCE:6
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:TIME UNVERIFIED: Swedish Research Council clinical treatment studie
@@ -1758,7 +1758,7 @@ DESCRIPTION:Deadline: 2027-02-09 (confirmed). Date confirmed by upcoming ca
  7 administering-organization rules await full call\nNext: Prepare institut
  ional and regional support for direct full submission\; recheck full 2027
   eligibility and cutoff clock when the call opens on 5 January.\nVerified:
-  2026-12-28. Check the official call before relying on this record.\nhttps
+  2027-01-02. Check the official call before relying on this record.\nhttps
  ://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-
  studie-inom-behandlingsforskning.html\nhttps://www.vr.se/aktuellt/nyheter/
  nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlings
@@ -1796,9 +1796,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:5c618d38-6a01-5d49-a6d2-7e78e60a9fcf
-DTSTAMP:20261228T070234Z
-LAST-MODIFIED:20261228T070234Z
-SEQUENCE:5
+DTSTAMP:20270102T070002Z
+LAST-MODIFIED:20270102T070002Z
+SEQUENCE:6
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:Swedish Research Council clinical treatment studies 2027 — opens
@@ -1810,7 +1810,7 @@ DESCRIPTION:Deadline: 2027-02-09 (confirmed). Date confirmed by upcoming ca
  7 administering-organization rules await full call\nNext: Prepare institut
  ional and regional support for direct full submission\; recheck full 2027
   eligibility and cutoff clock when the call opens on 5 January.\nVerified:
-  2026-12-28. Check the official call before relying on this record.\nhttps
+  2027-01-02. Check the official call before relying on this record.\nhttps
  ://www.vr.se/soka-finansiering/utlysningar/2026-11-11-bidrag-till-klinisk-
  studie-inom-behandlingsforskning.html\nhttps://www.vr.se/aktuellt/nyheter/
  nyhetsarkiv/2026-08-19-forandringar-i-utlysningar-inom-klinisk-behandlings
@@ -1908,9 +1908,9 @@ DTEND;VALUE=DATE:20261028
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:c1153813-35f4-5e92-8fe9-1bf7b45413c4
-DTSTAMP:20261228T070234Z
-LAST-MODIFIED:20261228T070234Z
-SEQUENCE:4
+DTSTAMP:20270102T070002Z
+LAST-MODIFIED:20270102T070002Z
+SEQUENCE:5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health IICS4all 2027 — Swedish parallel pre-proposal — dead
@@ -1923,7 +1923,7 @@ DESCRIPTION:Deadline: 2027-01-21T14:00:00+01:00 (confirmed). 14:00 Swedish
  e international submission by 14 January. Submit matching Prisma applicati
  on by 21 January. Check responsible-internationalisation attestation and h
  ost guidance\, single-consortium and grant-overlap restrictions.\nVerified
- : 2026-12-28. Check the official call before relying on this record.\nhttp
+ : 2027-01-02. Check the official call before relying on this record.\nhttp
  s://era4health.eu/calls/iics4all2027.php\nhttps://era4health.eu/calls/docs
  /ERA4Health_CallText_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health
  _JTC9_guidelines-applicants.pdf\nhttps://www.vr.se/soka-finansiering/utlys
@@ -1960,9 +1960,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:a49e7d62-c766-5fa7-9528-7a72e9f1c4b2
-DTSTAMP:20261228T070234Z
-LAST-MODIFIED:20261228T070234Z
-SEQUENCE:4
+DTSTAMP:20270102T070002Z
+LAST-MODIFIED:20270102T070002Z
+SEQUENCE:5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:ERA4Health IICS4all 2027 — Swedish parallel pre-proposal — open
@@ -1975,7 +1975,7 @@ DESCRIPTION:Deadline: 2027-01-21T14:00:00+01:00 (confirmed). 14:00 Swedish
  e international submission by 14 January. Submit matching Prisma applicati
  on by 21 January. Check responsible-internationalisation attestation and h
  ost guidance\, single-consortium and grant-overlap restrictions.\nVerified
- : 2026-12-28. Check the official call before relying on this record.\nhttp
+ : 2027-01-02. Check the official call before relying on this record.\nhttp
  s://era4health.eu/calls/iics4all2027.php\nhttps://era4health.eu/calls/docs
  /ERA4Health_CallText_JTC9.pdf\nhttps://era4health.eu/calls/docs/ERA4Health
  _JTC9_guidelines-applicants.pdf\nhttps://www.vr.se/soka-finansiering/utlys
@@ -2446,9 +2446,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:100fc067-3279-5ae7-b65d-fa9c99706f4a
-DTSTAMP:20261228T070234Z
-LAST-MODIFIED:20261228T070234Z
-SEQUENCE:2
+DTSTAMP:20270102T070002Z
+LAST-MODIFIED:20270102T070002Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:NLnet GeoCommons — first call — deadline
@@ -2465,7 +2465,7 @@ DESCRIPTION:Deadline: 2027-03-03T12:00:00+01:00 (confirmed). Funder explici
   dimension and GenAI/provenance restrictions before the January opening. A
  pplications must be human-written in English. Later clarification is invit
  ation-based\; no separate fixed LOI date is published. Generic health AI i
- s not sufficient fit.\nVerified: 2026-12-28. Check the official call befor
+ s not sufficient fit.\nVerified: 2027-01-02. Check the official call befor
  e relying on this record.\nhttps://nlnet.nl/geocommons/\nhttps://nlnet.nl/
  geocommons/eligibility/\nhttps://nlnet.nl/geocommons/guideforapplicants/\n
  https://nlnet.nl/geocommons/faq/\nhttps://nlnet.nl/foundation/policies/gen
@@ -2500,9 +2500,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:f5b88a8c-9c71-534e-853c-c9d08eb252b2
-DTSTAMP:20261228T070234Z
-LAST-MODIFIED:20261228T070234Z
-SEQUENCE:2
+DTSTAMP:20270102T070002Z
+LAST-MODIFIED:20270102T070002Z
+SEQUENCE:3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:NLnet GeoCommons — first call — opens
@@ -2519,7 +2519,7 @@ DESCRIPTION:Deadline: 2027-03-03T12:00:00+01:00 (confirmed). Funder explici
   dimension and GenAI/provenance restrictions before the January opening. A
  pplications must be human-written in English. Later clarification is invit
  ation-based\; no separate fixed LOI date is published. Generic health AI i
- s not sufficient fit.\nVerified: 2026-12-28. Check the official call befor
+ s not sufficient fit.\nVerified: 2027-01-02. Check the official call befor
  e relying on this record.\nhttps://nlnet.nl/geocommons/\nhttps://nlnet.nl/
  geocommons/eligibility/\nhttps://nlnet.nl/geocommons/guideforapplicants/\n
  https://nlnet.nl/geocommons/faq/\nhttps://nlnet.nl/foundation/policies/gen
@@ -3031,9 +3031,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urn:uuid:beb49fcf-c70f-5ca9-9591-00dfa0c017d0
-DTSTAMP:20261228T070234Z
-LAST-MODIFIED:20261228T070234Z
-SEQUENCE:1
+DTSTAMP:20270102T070002Z
+LAST-MODIFIED:20270102T070002Z
+SEQUENCE:2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SUMMARY:TIME UNVERIFIED: ERA4Health IICS4all: optional ECRIN supplement con
@@ -3045,7 +3045,7 @@ DESCRIPTION:Deadline: 2026-11-30 (confirmed). Published contact deadline\;
  ternational clinical-study consortia\nNext: Check whether timely contact o
  ccurred and obtain the signed service letter for the pre-proposal. If miss
  ed\, ask ECRIN about availability\; no exception is assumed. Otherwise des
- cribe alternative trial-management support.\nVerified: 2026-12-28. Check t
+ cribe alternative trial-management support.\nVerified: 2027-01-02. Check t
  he official call before relying on this record.\nhttps://era4health.eu/cal
  ls/docs/ERA4Health_JTC9_guidelines-applicants.pdf
 URL:https://era4health.eu/calls/docs/ERA4Health_JTC9_guidelines-applicants.
